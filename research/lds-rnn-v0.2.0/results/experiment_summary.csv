@@ -1,0 +1,8 @@
+index,experiment_id,status,headline,limitations
+0,FF-TEACHER,source_checkpoint_only,R4 E/I teacher notebook and checkpoint preserved,No command-line rerun; notebook-only source.
+1,COMP-56,completed_with_exploratory_bptt_runs,"Teacher and Dale-constrained student: 24/24 standard, 240/240 jitter, 24/24 long-delay; 24 stable roots reported",Teacher-current matching; partial-state root search is not exhaustive; balanced BPTT exploratory runs interrupted.
+2,S3-ABCD,completed_pilot,"A baseline: compression/decompression 24/24 standard, 240/240 jitter, 24/24 long; B/C/D 128-unit pilots did not reach 100%",A and B-D use different protocols/event detectors; all LDS combinations seen in training.
+3,S3-INTERLEAVED,partially_completed_protocol,C1/C2 six-fold base runs; strict staged follow-up: 3 folds plus one control,Not a complete six-fold staged holdout; reused folds are exploratory.
+4,S3-B2,completed_with_interrupted_perturbation_run,"B2 pretraining: standard decompression events 23/24; B2-P found 12 distinct roots, 11 correct-root assignments",B2-P stopped at 300/400; no LDS combination holdout; B2-P is not a 100% integrated model.
+5,S3-E0-E2,completed,"E0 trajectory max difference 4.33e-19; E2 shared readout 24/24 standard, 240/240 jitter, 24/24 long, 96/96 perturbation",Known LDS combinations only; E2 restricted current regression and non-feedback readout.
+6,S3-E3-E5,completed_with_structural_prior_caveats,"128-unit final model: 24/24 standard, 240/240 jitter, 24/24 long, 24/24 direct-LDS, 96/96 perturbation; 24 roots; 576/576 recoveries",128-unit D/S persistent modulation differs from transient retirement; six-fold prior holdout uses known graph and teacher-current supervision.

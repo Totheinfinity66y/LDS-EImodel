@@ -1,0 +1,216 @@
+[
+  {
+    "id": "F01_learning",
+    "kind": "main",
+    "experiments": [
+      "S3-ABCD",
+      "S3-INTERLEAVED",
+      "S3-B2"
+    ],
+    "question": "How do the training strategies learn the tasks?",
+    "sources": [
+      "experiments/02_stage3_abcd_pilot/B_results.json",
+      "experiments/02_stage3_abcd_pilot/C_results.json",
+      "experiments/02_stage3_abcd_pilot/D_results.json",
+      "experiments/03_stage3_interleaved_holdout/results/large_staged_fold0.json",
+      "experiments/03_stage3_interleaved_holdout/results/large_staged_fold1.json",
+      "experiments/03_stage3_interleaved_holdout/results/large_staged_fold2.json",
+      "experiments/04_stage3_b2_teacher_guided/out/B2_400.json",
+      "experiments/04_stage3_b2_teacher_guided/out/B2_1000.json",
+      "experiments/04_stage3_b2_teacher_guided/out/B2_1600.json",
+      "experiments/04_stage3_b2_teacher_guided/out/B2_pre.json",
+      "experiments/04_stage3_b2_teacher_guided/out/B2_joint.json",
+      "experiments/04_stage3_b2_teacher_guided/out/C2_400.json",
+      "experiments/04_stage3_b2_teacher_guided/out/C2_1000.json",
+      "experiments/04_stage3_b2_teacher_guided/out/C2_1600.json",
+      "experiments/04_stage3_b2_teacher_guided/out/C2_joint.json"
+    ],
+    "reason": "Separate panels for pilot, staged training, dual teacher pretraining and joint training; no pooled loss across objectives.",
+    "caveat": "One seed; three staged folds; phase/segment boundaries retained, optimizer/checkpoint changes; no confidence bands."
+  },
+  {
+    "id": "F02_generalization",
+    "kind": "main",
+    "experiments": [
+      "S3-INTERLEAVED",
+      "S3-E3-E5"
+    ],
+    "question": "Where does held-out performance fail?",
+    "sources": [
+      "experiments/03_stage3_interleaved_holdout/results/C1_fold0_seed42.json",
+      "experiments/03_stage3_interleaved_holdout/results/C1_fold1_seed42.json",
+      "experiments/03_stage3_interleaved_holdout/results/C1_fold2_seed42.json",
+      "experiments/03_stage3_interleaved_holdout/results/C1_fold3_seed42.json",
+      "experiments/03_stage3_interleaved_holdout/results/C1_fold4_seed42.json",
+      "experiments/03_stage3_interleaved_holdout/results/C1_fold5_seed42.json",
+      "experiments/03_stage3_interleaved_holdout/results/C2_fold0_seed42.json",
+      "experiments/03_stage3_interleaved_holdout/results/C2_fold1_seed42.json",
+      "experiments/03_stage3_interleaved_holdout/results/C2_fold2_seed42.json",
+      "experiments/03_stage3_interleaved_holdout/results/C2_fold3_seed42.json",
+      "experiments/03_stage3_interleaved_holdout/results/C2_fold4_seed42.json",
+      "experiments/03_stage3_interleaved_holdout/results/C2_fold5_seed42.json",
+      "experiments/03_stage3_interleaved_holdout/results/large_staged_fold0.json",
+      "experiments/03_stage3_interleaved_holdout/results/large_staged_fold1.json",
+      "experiments/03_stage3_interleaved_holdout/results/large_staged_fold2.json",
+      "experiments/06_stage3_e3_e5_fusion/E3/holdout_readout.json",
+      "experiments/06_stage3_e3_e5_fusion/E3/holdout_tied.json",
+      "experiments/06_stage3_e3_e5_fusion/E3/prior_holdout.json"
+    ],
+    "reason": "Paired fold observations and separate heatmaps distinguish split and provenance; no pooling across protocols.",
+    "caveat": "E5 frozen core saw all conditions; refit uses known graph and teacher currents. No per-condition predictions in aggregate fold logs."
+  },
+  {
+    "id": "F03_dynamics",
+    "kind": "main",
+    "experiments": [
+      "S3-E3-E5",
+      "COMP-56"
+    ],
+    "question": "Does the final network encode and retrieve in causal temporal order?",
+    "sources": [
+      "experiments/06_stage3_e3_e5_fusion/E3/final128_tied.npz",
+      "experiments/06_stage3_e3_e5_fusion/E3/shared128_gate.npz",
+      "experiments/06_stage3_e3_e5_fusion/E3/best.npz",
+      "experiments/06_stage3_e3_e5_fusion/E3/final128_tied.json",
+      "experiments/06_stage3_e3_e5_fusion/E3/shared.py",
+      "experiments/06_stage3_e3_e5_fusion/E3/run.py",
+      "experiments/06_stage3_e3_e5_fusion/fusion.py",
+      "experiments/06_stage3_e3_e5_fusion/compression/train.py",
+      "experiments/06_stage3_e3_e5_fusion/compression/students.npz",
+      "experiments/06_stage3_e3_e5_fusion/compression/source/R4_EI_integrated_rerun.ipynb",
+      "experiments/06_stage3_e3_e5_fusion/compression/source/decompression_weights.npz",
+      "experiments/06_stage3_e3_e5_fusion/E2_candidate.npz"
+    ],
+    "reason": "Actual forward replay, aligned traces and readout probability; representative condition fixed before plotting (L0,D+1,S2).",
+    "caveat": "Recomputed from checkpoint, not newly trained; Y is observer, no causal feedback; retrieval cue lasts 16 units in archived implementation."
+  },
+  {
+    "id": "F04_mechanism",
+    "kind": "main",
+    "experiments": [
+      "S3-ABCD",
+      "S3-B2",
+      "S3-E0-E2",
+      "S3-E3-E5"
+    ],
+    "question": "Are memory states stable, and how does stability change with training?",
+    "sources": [
+      "experiments/02_stage3_abcd_pilot/diagnostics.json",
+      "experiments/02_stage3_abcd_pilot/B_refined_diagnostics.json",
+      "experiments/04_stage3_b2_teacher_guided/out/B2_pre_diag.json",
+      "experiments/04_stage3_b2_teacher_guided/out/B2_joint_diag.json",
+      "experiments/04_stage3_b2_teacher_guided/out/B2P_joint_diag.json",
+      "experiments/04_stage3_b2_teacher_guided/out/C2_joint_diag.json",
+      "experiments/05_stage3_e0_e2_fusion/E2_diagnostics.json",
+      "experiments/06_stage3_e3_e5_fusion/E3/diagnostics132.json",
+      "experiments/06_stage3_e3_e5_fusion/E3/diagnostics128.json",
+      "experiments/04_stage3_b2_teacher_guided/out/B2_pre.json",
+      "experiments/04_stage3_b2_teacher_guided/out/B2_joint.json",
+      "experiments/04_stage3_b2_teacher_guided/out/B2P_joint.json"
+    ],
+    "reason": "Combine root counts, teacher state versus difference fit and replayed PCA/eigenspectrum/recovery; distinct diagnostic definitions labelled.",
+    "caveat": "Finite root searches; PCA is not proof of stability. Recovery replay uses 24 perturbations, archived 576-pair test reported separately."
+  },
+  {
+    "id": "F05_resource_causality",
+    "kind": "main",
+    "experiments": [
+      "S3-E0-E2",
+      "S3-E3-E5"
+    ],
+    "question": "Which resource merges survive and what do shared rules do?",
+    "sources": [
+      "experiments/06_stage3_e3_e5_fusion/E3/results.json",
+      "experiments/06_stage3_e3_e5_fusion/E3/deeper.json",
+      "experiments/06_stage3_e3_e5_fusion/E3/shared_scan.json",
+      "experiments/06_stage3_e3_e5_fusion/E3/diagnostics128.json",
+      "experiments/06_stage3_e3_e5_fusion/E3/final128_tied.json",
+      "experiments/05_stage3_e0_e2_fusion/E2_diagnostics.json"
+    ],
+    "reason": "Candidate size vs internal success, compact intervention matrix and counterfactual table; preserves failure cases.",
+    "caveat": "Failed sizes are direct fusion screens, not fully optimized. Shared D/S constructed; persistent modulation differs from original retirement."
+  },
+  {
+    "id": "S01_teacher",
+    "kind": "supplementary",
+    "experiments": [
+      "FF-TEACHER"
+    ],
+    "question": "Do teacher variants preserve function and respond to inhibition perturbation?",
+    "sources": [
+      "experiments/00_fullforce_teacher/R4_EI_fullforce_clean.ipynb"
+    ],
+    "reason": "Parse archived notebook output, compare parameter response and weight errors; identical curves collapsed.",
+    "caveat": "Stored notebook outputs, not a rerun; partial Dale constraint; not exhaustive stability census."
+  },
+  {
+    "id": "S02_compression",
+    "kind": "supplementary",
+    "experiments": [
+      "COMP-56"
+    ],
+    "question": "Which compression variants recover and where does learning fail?",
+    "sources": [
+      "experiments/01_compression/results.json",
+      "experiments/01_compression/student_training.csv",
+      "experiments/01_compression/bptt_training.csv",
+      "experiments/01_compression/search_LDS.csv",
+      "experiments/01_compression/basin_validation_search.csv"
+    ],
+    "reason": "Parameter sensitivity, convergence and exploratory failure; simple success counts in table.",
+    "caveat": "Parameter grid is not a random sample; BPTT pilots and balanced interrupted runs not conflated."
+  },
+  {
+    "id": "T01_task_metrics",
+    "kind": "table",
+    "experiments": [
+      "FF-TEACHER",
+      "COMP-56",
+      "S3-ABCD",
+      "S3-INTERLEAVED",
+      "S3-B2",
+      "S3-E0-E2",
+      "S3-E3-E5"
+    ],
+    "question": "What are the exact observed task counts?",
+    "sources": [
+      "experiments/00_fullforce_teacher/R4_EI_fullforce_clean.ipynb",
+      "experiments/01_compression/results.json",
+      "experiments/02_stage3_abcd_pilot/a_results.json",
+      "experiments/02_stage3_abcd_pilot/B_refined_results.json",
+      "experiments/02_stage3_abcd_pilot/B_results.json",
+      "experiments/02_stage3_abcd_pilot/C_results.json",
+      "experiments/02_stage3_abcd_pilot/D_results.json",
+      "experiments/03_stage3_interleaved_holdout/results/C1_fold0_seed42.json",
+      "experiments/03_stage3_interleaved_holdout/results/C1_fold1_seed42.json",
+      "experiments/03_stage3_interleaved_holdout/results/C1_fold2_seed42.json",
+      "experiments/03_stage3_interleaved_holdout/results/C1_fold3_seed42.json",
+      "experiments/03_stage3_interleaved_holdout/results/C1_fold4_seed42.json",
+      "experiments/03_stage3_interleaved_holdout/results/C1_fold5_seed42.json",
+      "experiments/03_stage3_interleaved_holdout/results/C2_fold0_seed42.json",
+      "experiments/03_stage3_interleaved_holdout/results/C2_fold1_seed42.json",
+      "experiments/03_stage3_interleaved_holdout/results/C2_fold2_seed42.json",
+      "experiments/03_stage3_interleaved_holdout/results/C2_fold3_seed42.json",
+      "experiments/03_stage3_interleaved_holdout/results/C2_fold4_seed42.json",
+      "experiments/03_stage3_interleaved_holdout/results/C2_fold5_seed42.json",
+      "experiments/03_stage3_interleaved_holdout/results/large_staged_fold0.json",
+      "experiments/03_stage3_interleaved_holdout/results/large_staged_fold1.json",
+      "experiments/03_stage3_interleaved_holdout/results/large_staged_fold2.json",
+      "experiments/03_stage3_interleaved_holdout/results/large_control_fold0.json",
+      "experiments/04_stage3_b2_teacher_guided/out/B2_pre.json",
+      "experiments/04_stage3_b2_teacher_guided/out/B2_joint.json",
+      "experiments/04_stage3_b2_teacher_guided/out/B2P_joint.json",
+      "experiments/04_stage3_b2_teacher_guided/out/C2_joint.json",
+      "experiments/05_stage3_e0_e2_fusion/E2_results.json",
+      "experiments/05_stage3_e0_e2_fusion/E2_diagnostics.json",
+      "experiments/06_stage3_e3_e5_fusion/E3/final.json",
+      "experiments/06_stage3_e3_e5_fusion/E3/final128_tied.json",
+      "experiments/06_stage3_e3_e5_fusion/E3/diagnostics128.json",
+      "experiments/06_stage3_e3_e5_fusion/E3/holdout_readout.json",
+      "experiments/06_stage3_e3_e5_fusion/E3/holdout_tied.json",
+      "experiments/06_stage3_e3_e5_fusion/E3/prior_holdout.json"
+    ],
+    "reason": "Exact n/N and metric definition, not oversized charts.",
+    "caveat": "Different protocols are not interchangeable; no single pooled headline across them."
+  }
+]
