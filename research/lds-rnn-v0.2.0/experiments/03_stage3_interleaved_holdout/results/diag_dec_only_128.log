@@ -1,0 +1,13 @@
+dec_only 128 100 dec 0 1 comp 0
+dec_only 128 200 dec 0 1 comp 4
+dec_only 128 300 dec 6 9 comp 5
+dec_only 128 400 dec 19 32 comp 4
+dec_only 128 500 dec 22 35 comp 4
+dec_only 128 600 dec 30 39 comp 3
+dec_only 128 700 dec 30 40 comp 3
+dec_only 128 800 dec 35 40 comp 3
+dec_only 128 900 dec 35 40 comp 4
+dec_only 128 1000 dec 37 40 comp 3
+dec_only 128 1100 dec 36 40 comp 3
+dec_only 128 1200 dec 38 40 comp 3
+diag_dec_only_128 DONE

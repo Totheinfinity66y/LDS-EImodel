@@ -1,0 +1,41 @@
+{
+  "standard": {
+    "n": 24,
+    "compression": 24,
+    "dec_exact": 24,
+    "position": 96,
+    "shared_winner_exact": 0,
+    "event_median": [
+      5.6000000000000005,
+      9.200000000000001,
+      13.200000000000001,
+      18.400000000000002
+    ]
+  },
+  "jitter": {
+    "n": 240,
+    "compression": 240,
+    "dec_exact": 240,
+    "position": 960,
+    "shared_winner_exact": 0,
+    "event_median": [
+      5.6000000000000005,
+      9.200000000000001,
+      13.200000000000001,
+      18.400000000000002
+    ]
+  },
+  "long_delay": {
+    "n": 24,
+    "compression": 24,
+    "dec_exact": 24,
+    "position": 96,
+    "shared_winner_exact": 0,
+    "event_median": [
+      5.6000000000000005,
+      9.200000000000001,
+      13.200000000000001,
+      18.400000000000002
+    ]
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "path": "out/B2P_joint.pt",
+  "delay_lds": 22,
+  "roots_stable": 22,
+  "distinct_roots": 12,
+  "root_correct": 11,
+  "rows": [
+    {
+      "id": 0,
+      "res": 2.922939668081881e-13,
+      "max_real": -0.037101086676681175,
+      "euler_rho": 0.9869385179162677,
+      "physical": true,
+      "stable": true,
+      "cluster": 0
+    },
+    {
+      "id": 1,
+      "res": 1.8423040870629848e-12,
+      "max_real": -0.037101086676832276,
+      "euler_rho": 0.9869385179161854,
+      "physical": true,
+      "stable": true,
+      "cluster": 0
+    },
+    {
+      "id": 2,
+      "res": 0.003943483332631198,
+      "max_real": 0.0344450383864279,
+      "euler_rho": 1.0270063737099482,
+      "physical": false,
+      "stable": false,
+      "cluster": -1
+    },
+    {
+      "id": 3,
+      "res": 9.820477764321822e-13,
+      "max_real": -0.06834641558563474,
+      "euler_rho": 0.9692441129864644,
+      "physical": true,
+      "stable": true,
+      "cluster": 1
+    },
+    {
+      "id": 4,
+      "res": 2.220446049250313e-16,
+      "max_real": -0.07389151758972828,
+      "euler_rho": 0.9737401731265071,
+      "physical": true,
+      "stable": true,
+      "cluster": 2
+    },
+    {
+      "id": 5,
+      "res": 2.004196808513825e-11,
+      "max_real": 0.060577960800087656,
+      "euler_rho": 1.045453746488232,
+      "physical": true,
+      "stable": false,
+      "cluster": -1
+    },
+    {
+      "id": 6,
+      "res": 1.759703494030873e-14,
+      "max_real": -0.08447426474221417,
+      "euler_rho": 0.9649008674501064,
+      "physical": true,
+      "stable": true,
+      "cluster": 3
+    },
+    {
+      "id": 7,
+      "res": 2.7755575615628914e-16,
+      "max_real": -0.08447426474225639,
+      "euler_rho": 0.964900867450087,
+      "physical": true,
+      "stable": true,
+      "cluster": 3
+    },
+    {
+      "id": 8,
+      "res": 6.661338147750939e-15,
+      "max_real": -0.07389151758973492,
+      "euler_rho": 0.9737401731265038,
+      "physical": true,
+      "stable": true,
+      "cluster": 2
+    },
+    {
+      "id": 9,
+      "res": 2.220446049250313e-16,
+      "max_real": -0.08447426474225997,
+      "euler_rho": 0.9649008674500853,
+      "physical": true,
+      "stable": true,
+      "cluster": 3
+    },
+    {
+      "id": 10,
+      "res": 2.220446049250313e-16,
+      "max_real": -0.2111649819622241,
+      "euler_rho": 0.9159328236636965,
+      "physical": true,
+      "stable": true,
+      "cluster": 4
+    },
+    {
+      "id": 11,
+      "res": 1.6653345369377348e-16,
+      "max_real": -0.21116498196222402,
+      "euler_rho": 0.9159328236636965,
+      "physical": true,
+      "stable": true,
+      "cluster": 4
+    },
+    {
+      "id": 12,
+      "res": 2.7755575615628914e-16,
+      "max_real": -0.06834641558553603,
+      "euler_rho": 0.9692441129865088,
+      "physical": true,
+      "stable": true,
+      "cluster": 1
+    },
+    {
+      "id": 13,
+      "res": 2.7755575615628914e-16,
+      "max_real": -0.06049584466556861,
+      "euler_rho": 0.9731900162658832,
+      "physical": true,
+      "stable": true,
+      "cluster": 5
+    },
+    {
+      "id": 14,
+      "res": 1.2101430968414206e-14,
+      "max_real": -0.03710108667683118,
+      "euler_rho": 0.9869385179161958,
+      "physical": true,
+      "stable": true,
+      "cluster": 0
+    },
+    {
+      "id": 15,
+      "res": 1.83547621546154e-12,
+      "max_real": -0.03710108667627961,
+      "euler_rho": 0.9869385179164277,
+      "physical": true,
+      "stable": true,
+      "cluster": 0
+    },
+    {
+      "id": 16,
+      "res": 3.885780586188048e-16,
+      "max_real": -0.19886559223775147,
+      "euler_rho": 0.9108270170248558,
+      "physical": true,
+      "stable": true,
+      "cluster": 6
+    },
+    {
+      "id": 17,
+      "res": 1.7041923427996153e-14,
+      "max_real": -0.08447426474221727,
+      "euler_rho": 0.9649008674501047,
+      "physical": true,
+      "stable": true,
+      "cluster": 3
+    },
+    {
+      "id": 18,
+      "res": 6.106226635438361e-16,
+      "max_real": -0.06254515288529311,
+      "euler_rho": 0.9718546812016181,
+      "physical": true,
+      "stable": true,
+      "cluster": 7
+    },
+    {
+      "id": 19,
+      "res": 2.220446049250313e-16,
+      "max_real": -0.1394909458467714,
+      "euler_rho": 0.9373128233513677,
+      "physical": true,
+      "stable": true,
+      "cluster": 8
+    },
+    {
+      "id": 20,
+      "res": 3.0531133177191805e-16,
+      "max_real": -0.17552607946386123,
+      "euler_rho": 0.9210132642412624,
+      "physical": true,
+      "stable": true,
+      "cluster": 9
+    },
+    {
+      "id": 21,
+      "res": 3.885780586188048e-16,
+      "max_real": -0.05409721438267699,
+      "euler_rho": 0.9756562535277954,
+      "physical": true,
+      "stable": true,
+      "cluster": 10
+    },
+    {
+      "id": 22,
+      "res": 2.7755575615628914e-16,
+      "max_real": -0.13949094584677285,
+      "euler_rho": 0.937312823351367,
+      "physical": true,
+      "stable": true,
+      "cluster": 8
+    },
+    {
+      "id": 23,
+      "res": 3.3306690738754696e-16,
+      "max_real": -0.22131269672781606,
+      "euler_rho": 0.9012696622446839,
+      "physical": true,
+      "stable": true,
+      "cluster": 11
+    }
+  ],
+  "perturb": {
+    "20": {
+      "clean_lds": 19,
+      "perturbed_lds": 19,
+      "mean_rms_to_clean": 0.006417068009470977
+    },
+    "80": {
+      "clean_lds": 15,
+      "perturbed_lds": 14,
+      "mean_rms_to_clean": 0.016334048352149928
+    },
+    "400": {
+      "clean_lds": 12,
+      "perturbed_lds": 11,
+      "mean_rms_to_clean": 0.005737737183224526
+    }
+  },
+  "rdm_spearman": 0.34596709521839014,
+  "activity_range": [
+    2.9253133106976748e-05,
+    0.49999895691871643
+  ]
+}

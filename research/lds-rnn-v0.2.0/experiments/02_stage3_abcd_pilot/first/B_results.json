@@ -1,0 +1,201 @@
+{
+  "group": "B",
+  "epochs": 250,
+  "seed": 42,
+  "n": 128,
+  "standard": {
+    "n": 24,
+    "slot_exact": 0,
+    "position": 16,
+    "event_exact": 0,
+    "quiet": 24,
+    "lds": 1,
+    "lds_factor": [
+      4,
+      12,
+      12
+    ],
+    "delay_drift": 0.009401282092937367,
+    "example_events": [
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  "jitter": {
+    "n": 96,
+    "slot_exact": 0,
+    "position": 64,
+    "event_exact": 0,
+    "quiet": 96,
+    "lds": 5,
+    "lds_factor": [
+      16,
+      48,
+      48
+    ],
+    "delay_drift": 0.006526744960525903,
+    "example_events": [
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  "long_delay": {
+    "n": 24,
+    "slot_exact": 0,
+    "position": 16,
+    "event_exact": 0,
+    "quiet": 24,
+    "lds": 1,
+    "lds_factor": [
+      4,
+      12,
+      12
+    ],
+    "delay_drift": 0.0005430791571776187,
+    "example_events": [
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  "seconds": 6.209887981414795,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 2.5676608085632324,
+      "n": 24,
+      "slot_exact": 0,
+      "position": 16,
+      "event_exact": 0,
+      "quiet": 24,
+      "lds": 1,
+      "lds_factor": [
+        4,
+        12,
+        12
+      ],
+      "delay_drift": 0.00017598076947963892,
+      "example_events": [
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "epoch": 50,
+      "loss": 2.2885921001434326,
+      "n": 24,
+      "slot_exact": 0,
+      "position": 16,
+      "event_exact": 0,
+      "quiet": 24,
+      "lds": 1,
+      "lds_factor": [
+        4,
+        12,
+        12
+      ],
+      "delay_drift": 0.00032089509966583323,
+      "example_events": [
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "epoch": 100,
+      "loss": 2.1797266006469727,
+      "n": 24,
+      "slot_exact": 0,
+      "position": 16,
+      "event_exact": 0,
+      "quiet": 24,
+      "lds": 1,
+      "lds_factor": [
+        4,
+        12,
+        12
+      ],
+      "delay_drift": 0.004214200834595712,
+      "example_events": [
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "epoch": 150,
+      "loss": 2.140760660171509,
+      "n": 24,
+      "slot_exact": 0,
+      "position": 16,
+      "event_exact": 0,
+      "quiet": 24,
+      "lds": 1,
+      "lds_factor": [
+        4,
+        12,
+        12
+      ],
+      "delay_drift": 0.01118805578078369,
+      "example_events": [
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "epoch": 200,
+      "loss": 2.1336116790771484,
+      "n": 24,
+      "slot_exact": 0,
+      "position": 16,
+      "event_exact": 0,
+      "quiet": 24,
+      "lds": 1,
+      "lds_factor": [
+        4,
+        12,
+        12
+      ],
+      "delay_drift": 0.01085222398446315,
+      "example_events": [
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "epoch": 250,
+      "loss": 2.1305747032165527,
+      "n": 24,
+      "slot_exact": 0,
+      "position": 16,
+      "event_exact": 0,
+      "quiet": 24,
+      "lds": 1,
+      "lds_factor": [
+        4,
+        12,
+        12
+      ],
+      "delay_drift": 0.009401282092937367,
+      "example_events": [
+        [],
+        [],
+        [],
+        []
+      ]
+    }
+  ]
+}

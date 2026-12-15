@@ -1,0 +1,44 @@
+{
+  "id": "E6-example",
+  "title": "New experiment title",
+  "parent": "S3-E3-E5",
+  "status": "planned",
+  "hypothesis": "Write a falsifiable hypothesis.",
+  "independent_variables": [],
+  "dependent_variables": [],
+  "controls": [],
+  "dataset": {
+    "source_experiment_ids": [],
+    "train_split": "",
+    "validation_split": "",
+    "test_split": "",
+    "seed": 42
+  },
+  "model": {
+    "architecture": "",
+    "n_units": null,
+    "constraints": [
+      "rate-based E/I",
+      "no clipping",
+      "no global clock"
+    ]
+  },
+  "training": {
+    "optimizer": "",
+    "losses": [],
+    "learning_rate": null,
+    "steps": null,
+    "device": "cpu"
+  },
+  "evaluation": {
+    "metrics": [],
+    "acceptance_criteria": []
+  },
+  "outputs": {
+    "checkpoints": "outputs/checkpoints",
+    "metrics": "outputs/metrics",
+    "figures": "outputs/figures",
+    "logs": "outputs/logs"
+  },
+  "notes": []
+}

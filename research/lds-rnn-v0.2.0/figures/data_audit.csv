@@ -1,0 +1,255 @@
+experiment,path,format,bytes,status,selected
+FF-TEACHER,experiments/00_fullforce_teacher/R4_EI_checkpoint.npz,.npz,272969,inventoried,False
+FF-TEACHER,experiments/00_fullforce_teacher/R4_EI_fullforce_clean.ipynb,.ipynb,628318,Notebook 20 cells,True
+COMP-56,experiments/01_compression/README.md,.md,1619,inventoried,False
+COMP-56,experiments/01_compression/audit.py,.py,1369,inventoried,False
+COMP-56,experiments/01_compression/basin_validation_search.csv,.csv,3526,CSV 96 data rows,True
+COMP-56,experiments/01_compression/bptt.py,.py,3203,inventoried,False
+COMP-56,experiments/01_compression/bptt_balanced.py,.py,3320,inventoried,False
+COMP-56,experiments/01_compression/bptt_balanced_task_720.npz,.npz,28948,inventoried,False
+COMP-56,experiments/01_compression/bptt_task_only.npz,.npz,28948,inventoried,False
+COMP-56,experiments/01_compression/bptt_task_plus_detector_hints.npz,.npz,28948,inventoried,False
+COMP-56,experiments/01_compression/bptt_training.csv,.csv,1377,CSV 30 data rows,True
+COMP-56,experiments/01_compression/compression_dynamics.png,.png,74039,inventoried,False
+COMP-56,experiments/01_compression/compression_validation.png,.png,89470,inventoried,False
+COMP-56,experiments/01_compression/extra.py,.py,5528,inventoried,False
+COMP-56,experiments/01_compression/mixed_search.csv,.csv,1738,CSV 96 data rows,False
+COMP-56,experiments/01_compression/real_neural_input.png,.png,159070,inventoried,False
+COMP-56,experiments/01_compression/refine.py,.py,1799,inventoried,False
+COMP-56,experiments/01_compression/results.json,.json,7828,JSON parsed,True
+COMP-56,experiments/01_compression/search_LD.csv,.csv,2354,CSV 96 data rows,False
+COMP-56,experiments/01_compression/search_LDS.csv,.csv,4621,CSV 96 data rows,True
+COMP-56,experiments/01_compression/source/R4_EI_integrated_rerun.ipynb,.ipynb,2701550,Notebook 78 cells,False
+COMP-56,experiments/01_compression/source/decompression_weights.npz,.npz,386888,inventoried,False
+COMP-56,experiments/01_compression/student.py,.py,7742,inventoried,False
+COMP-56,experiments/01_compression/student_training.csv,.csv,588,CSV 9 data rows,True
+COMP-56,experiments/01_compression/students.npz,.npz,119476,inventoried,False
+COMP-56,experiments/01_compression/teacher.npz,.npz,3297542,inventoried,False
+COMP-56,experiments/01_compression/train.py,.py,5019,inventoried,False
+S3-ABCD,experiments/02_stage3_abcd_pilot/B_refined_diagnostics.json,.json,446,JSON parsed,True
+S3-ABCD,experiments/02_stage3_abcd_pilot/B_refined_results.json,.json,10797,JSON parsed,True
+S3-ABCD,experiments/02_stage3_abcd_pilot/B_refined_weights.pt,.pt,182067,inventoried,False
+S3-ABCD,experiments/02_stage3_abcd_pilot/B_results.json,.json,11819,JSON parsed,True
+S3-ABCD,experiments/02_stage3_abcd_pilot/B_weights.pt,.pt,181923,inventoried,False
+S3-ABCD,experiments/02_stage3_abcd_pilot/C_results.json,.json,9585,JSON parsed,True
+S3-ABCD,experiments/02_stage3_abcd_pilot/C_weights.pt,.pt,181923,inventoried,False
+S3-ABCD,experiments/02_stage3_abcd_pilot/D_results.json,.json,9119,JSON parsed,True
+S3-ABCD,experiments/02_stage3_abcd_pilot/D_weights.pt,.pt,181923,inventoried,False
+S3-ABCD,experiments/02_stage3_abcd_pilot/README_stage3.md,.md,1942,inventoried,False
+S3-ABCD,experiments/02_stage3_abcd_pilot/a.py,.py,1740,inventoried,False
+S3-ABCD,experiments/02_stage3_abcd_pilot/a_results.json,.json,780,JSON parsed,True
+S3-ABCD,experiments/02_stage3_abcd_pilot/compression/source/R4_EI_integrated_rerun.ipynb,.ipynb,2701550,Notebook 78 cells,False
+S3-ABCD,experiments/02_stage3_abcd_pilot/compression/source/decompression_weights.npz,.npz,386888,inventoried,False
+S3-ABCD,experiments/02_stage3_abcd_pilot/compression/students.npz,.npz,119476,inventoried,False
+S3-ABCD,experiments/02_stage3_abcd_pilot/compression/train.py,.py,5019,inventoried,False
+S3-ABCD,experiments/02_stage3_abcd_pilot/diagnose.py,.py,2221,inventoried,False
+S3-ABCD,experiments/02_stage3_abcd_pilot/diagnose_refined.py,.py,2239,inventoried,False
+S3-ABCD,experiments/02_stage3_abcd_pilot/diagnostics.json,.json,1268,JSON parsed,True
+S3-ABCD,experiments/02_stage3_abcd_pilot/first/B_results.json,.json,3241,JSON parsed,False
+S3-ABCD,experiments/02_stage3_abcd_pilot/first/B_weights.pt,.pt,181923,inventoried,False
+S3-ABCD,experiments/02_stage3_abcd_pilot/first/C_results.json,.json,3237,JSON parsed,False
+S3-ABCD,experiments/02_stage3_abcd_pilot/first/C_weights.pt,.pt,181923,inventoried,False
+S3-ABCD,experiments/02_stage3_abcd_pilot/first/D_results.json,.json,3239,JSON parsed,False
+S3-ABCD,experiments/02_stage3_abcd_pilot/first/D_weights.pt,.pt,181923,inventoried,False
+S3-ABCD,experiments/02_stage3_abcd_pilot/first/unified.py,.py,6141,inventoried,False
+S3-ABCD,experiments/02_stage3_abcd_pilot/refine_B.py,.py,1715,inventoried,False
+S3-ABCD,experiments/02_stage3_abcd_pilot/teachers.npz,.npz,11463730,inventoried,False
+S3-ABCD,experiments/02_stage3_abcd_pilot/unified.py,.py,6222,inventoried,False
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/README_replay.md,.md,2408,inventoried,False
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/pretrain_diagnostic.py,.py,1905,inventoried,False
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/C1_fold0.log,.log,234,inventoried,False
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/C1_fold0_seed42.json,.json,13881,JSON parsed,True
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/C1_fold0_seed42.pt,.pt,28925,inventoried,False
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/C1_fold1.log,.log,236,inventoried,False
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/C1_fold1_seed42.json,.json,13888,JSON parsed,True
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/C1_fold1_seed42.pt,.pt,28925,inventoried,False
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/C1_fold2.log,.log,241,inventoried,False
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/C1_fold2_seed42.json,.json,13904,JSON parsed,True
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/C1_fold2_seed42.pt,.pt,28925,inventoried,False
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/C1_fold3.log,.log,234,inventoried,False
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/C1_fold3_seed42.json,.json,13880,JSON parsed,True
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/C1_fold3_seed42.pt,.pt,28925,inventoried,False
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/C1_fold4.log,.log,237,inventoried,False
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/C1_fold4_seed42.json,.json,13892,JSON parsed,True
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/C1_fold4_seed42.pt,.pt,28925,inventoried,False
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/C1_fold5.log,.log,237,inventoried,False
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/C1_fold5_seed42.json,.json,13900,JSON parsed,True
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/C1_fold5_seed42.pt,.pt,28925,inventoried,False
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/C2_fold0.log,.log,236,inventoried,False
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/C2_fold0_seed42.json,.json,13925,JSON parsed,True
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/C2_fold0_seed42.pt,.pt,28925,inventoried,False
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/C2_fold1.log,.log,238,inventoried,False
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/C2_fold1_seed42.json,.json,13915,JSON parsed,True
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/C2_fold1_seed42.pt,.pt,28925,inventoried,False
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/C2_fold2.log,.log,235,inventoried,False
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/C2_fold2_seed42.json,.json,13914,JSON parsed,True
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/C2_fold2_seed42.pt,.pt,28925,inventoried,False
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/C2_fold3.log,.log,235,inventoried,False
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/C2_fold3_seed42.json,.json,13906,JSON parsed,True
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/C2_fold3_seed42.pt,.pt,28925,inventoried,False
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/C2_fold4.log,.log,237,inventoried,False
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/C2_fold4_seed42.json,.json,13915,JSON parsed,True
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/C2_fold4_seed42.pt,.pt,28925,inventoried,False
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/C2_fold5.log,.log,235,inventoried,False
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/C2_fold5_seed42.json,.json,13917,JSON parsed,True
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/C2_fold5_seed42.pt,.pt,28925,inventoried,False
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/diag_dec_only_128.json,.json,15552,JSON parsed,False
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/diag_dec_only_128.log,.log,428,inventoried,False
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/diag_dec_only_128.pt,.pt,87065,inventoried,False
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/diag_pretrain_128.json,.json,15626,JSON parsed,False
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/diag_pretrain_128.log,.log,441,inventoried,False
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/diag_pretrain_128.pt,.pt,87065,inventoried,False
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/large_control_fold0.json,.json,27160,JSON parsed,True
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/large_control_fold0.log,.log,770,inventoried,False
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/large_control_fold0.pt,.pt,87093,inventoried,False
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/large_staged_fold0.json,.json,27080,JSON parsed,True
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/large_staged_fold0.log,.log,399,inventoried,False
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/large_staged_fold0.pt,.pt,87079,inventoried,False
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/large_staged_fold1.json,.json,29170,JSON parsed,True
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/large_staged_fold1.log,.log,720,inventoried,False
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/large_staged_fold1.pt,.pt,87079,inventoried,False
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/large_staged_fold2.json,.json,31055,JSON parsed,True
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/large_staged_fold2.log,.log,770,inventoried,False
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/large_staged_fold2.pt,.pt,87079,inventoried,False
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/staged_pre_fold0.pt,.pt,87051,inventoried,False
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/staged_pre_fold1.pt,.pt,87051,inventoried,False
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/results/staged_pre_fold2.pt,.pt,87051,inventoried,False
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/staged128.py,.py,3327,inventoried,False
+S3-INTERLEAVED,experiments/03_stage3_interleaved_holdout/train_replay.py,.py,6681,inventoried,False
+S3-B2,experiments/04_stage3_b2_teacher_guided/README.md,.md,2792,inventoried,False
+S3-B2,experiments/04_stage3_b2_teacher_guided/diagnose_b2.py,.py,2319,inventoried,False
+S3-B2,experiments/04_stage3_b2_teacher_guided/old/compression/students.npz,.npz,119476,inventoried,False
+S3-B2,experiments/04_stage3_b2_teacher_guided/out/B2.log,.log,124,inventoried,False
+S3-B2,experiments/04_stage3_b2_teacher_guided/out/B2P.log,.log,86,inventoried,False
+S3-B2,experiments/04_stage3_b2_teacher_guided/out/B2P_joint.json,.json,2846,JSON parsed,True
+S3-B2,experiments/04_stage3_b2_teacher_guided/out/B2P_joint.pt,.pt,187043,inventoried,False
+S3-B2,experiments/04_stage3_b2_teacher_guided/out/B2P_joint_diag.json,.json,5640,JSON parsed,True
+S3-B2,experiments/04_stage3_b2_teacher_guided/out/B2_1000.json,.json,8620,JSON parsed,True
+S3-B2,experiments/04_stage3_b2_teacher_guided/out/B2_1000.pt,.pt,186349,inventoried,False
+S3-B2,experiments/04_stage3_b2_teacher_guided/out/B2_1600.json,.json,8621,JSON parsed,True
+S3-B2,experiments/04_stage3_b2_teacher_guided/out/B2_1600.pt,.pt,186349,inventoried,False
+S3-B2,experiments/04_stage3_b2_teacher_guided/out/B2_400.json,.json,6693,JSON parsed,True
+S3-B2,experiments/04_stage3_b2_teacher_guided/out/B2_400.pt,.pt,186349,inventoried,False
+S3-B2,experiments/04_stage3_b2_teacher_guided/out/B2_400_history.json,.json,1863,JSON parsed,False
+S3-B2,experiments/04_stage3_b2_teacher_guided/out/B2_continue.log,.log,182,inventoried,False
+S3-B2,experiments/04_stage3_b2_teacher_guided/out/B2_continue2.log,.log,182,inventoried,False
+S3-B2,experiments/04_stage3_b2_teacher_guided/out/B2_continue3.log,.log,183,inventoried,False
+S3-B2,experiments/04_stage3_b2_teacher_guided/out/B2_joint.json,.json,8651,JSON parsed,True
+S3-B2,experiments/04_stage3_b2_teacher_guided/out/B2_joint.log,.log,198,inventoried,False
+S3-B2,experiments/04_stage3_b2_teacher_guided/out/B2_joint.pt,.pt,186897,inventoried,False
+S3-B2,experiments/04_stage3_b2_teacher_guided/out/B2_joint_diag.json,.json,5625,JSON parsed,True
+S3-B2,experiments/04_stage3_b2_teacher_guided/out/B2_joint_history.json,.json,2841,JSON parsed,False
+S3-B2,experiments/04_stage3_b2_teacher_guided/out/B2_pre.json,.json,8619,JSON parsed,True
+S3-B2,experiments/04_stage3_b2_teacher_guided/out/B2_pre.pt,.pt,186349,inventoried,False
+S3-B2,experiments/04_stage3_b2_teacher_guided/out/B2_pre_diag.json,.json,5638,JSON parsed,True
+S3-B2,experiments/04_stage3_b2_teacher_guided/out/B2_pre_history.json,.json,2823,JSON parsed,False
+S3-B2,experiments/04_stage3_b2_teacher_guided/out/C2.log,.log,124,inventoried,False
+S3-B2,experiments/04_stage3_b2_teacher_guided/out/C2_1000.json,.json,8229,JSON parsed,True
+S3-B2,experiments/04_stage3_b2_teacher_guided/out/C2_1000.pt,.pt,186349,inventoried,False
+S3-B2,experiments/04_stage3_b2_teacher_guided/out/C2_1600.json,.json,8230,JSON parsed,True
+S3-B2,experiments/04_stage3_b2_teacher_guided/out/C2_1600.pt,.pt,186349,inventoried,False
+S3-B2,experiments/04_stage3_b2_teacher_guided/out/C2_1600_diag.json,.json,5631,JSON parsed,False
+S3-B2,experiments/04_stage3_b2_teacher_guided/out/C2_400.json,.json,6303,JSON parsed,True
+S3-B2,experiments/04_stage3_b2_teacher_guided/out/C2_400.pt,.pt,186349,inventoried,False
+S3-B2,experiments/04_stage3_b2_teacher_guided/out/C2_400_history.json,.json,1861,JSON parsed,False
+S3-B2,experiments/04_stage3_b2_teacher_guided/out/C2_continue.log,.log,181,inventoried,False
+S3-B2,experiments/04_stage3_b2_teacher_guided/out/C2_continue2.log,.log,183,inventoried,False
+S3-B2,experiments/04_stage3_b2_teacher_guided/out/C2_joint.json,.json,8264,JSON parsed,True
+S3-B2,experiments/04_stage3_b2_teacher_guided/out/C2_joint.log,.log,199,inventoried,False
+S3-B2,experiments/04_stage3_b2_teacher_guided/out/C2_joint.pt,.pt,186897,inventoried,False
+S3-B2,experiments/04_stage3_b2_teacher_guided/out/C2_joint_diag.json,.json,5630,JSON parsed,True
+S3-B2,experiments/04_stage3_b2_teacher_guided/out/C2_joint_history.json,.json,2835,JSON parsed,False
+S3-B2,experiments/04_stage3_b2_teacher_guided/out/C2_pre.json,.json,8230,JSON parsed,False
+S3-B2,experiments/04_stage3_b2_teacher_guided/out/C2_pre.pt,.pt,186349,inventoried,False
+S3-B2,experiments/04_stage3_b2_teacher_guided/out/C2_pre_history.json,.json,2813,JSON parsed,False
+S3-B2,experiments/04_stage3_b2_teacher_guided/out/teacher_perturb.npz,.npz,949254,inventoried,False
+S3-B2,experiments/04_stage3_b2_teacher_guided/perturb_train.py,.py,3274,inventoried,False
+S3-B2,experiments/04_stage3_b2_teacher_guided/teachers.npz,.npz,11463730,inventoried,False
+S3-B2,experiments/04_stage3_b2_teacher_guided/train_b2.py,.py,4542,inventoried,False
+S3-B2,experiments/04_stage3_b2_teacher_guided/train_replay.py,.py,6681,inventoried,False
+S3-E0-E2,experiments/05_stage3_e0_e2_fusion/E0.npz,.npz,365226,inventoried,False
+S3-E0-E2,experiments/05_stage3_e0_e2_fusion/E1_continuous_readout.npz,.npz,9228,inventoried,False
+S3-E0-E2,experiments/05_stage3_e0_e2_fusion/E1_interface.npz,.npz,61522,inventoried,False
+S3-E0-E2,experiments/05_stage3_e0_e2_fusion/E1_readout.npz,.npz,8978,inventoried,False
+S3-E0-E2,experiments/05_stage3_e0_e2_fusion/E1_refined_readout.npz,.npz,9228,inventoried,False
+S3-E0-E2,experiments/05_stage3_e0_e2_fusion/E2_candidate.npz,.npz,209404,inventoried,False
+S3-E0-E2,experiments/05_stage3_e0_e2_fusion/E2_diagnostics.json,.json,4943,JSON parsed,True
+S3-E0-E2,experiments/05_stage3_e0_e2_fusion/E2_results.json,.json,61243,JSON parsed,True
+S3-E0-E2,experiments/05_stage3_e0_e2_fusion/README.md,.md,2615,inventoried,False
+S3-E0-E2,experiments/05_stage3_e0_e2_fusion/compression/source/R4_EI_integrated_rerun.ipynb,.ipynb,2701550,Notebook 78 cells,False
+S3-E0-E2,experiments/05_stage3_e0_e2_fusion/compression/source/decompression_weights.npz,.npz,386888,inventoried,False
+S3-E0-E2,experiments/05_stage3_e0_e2_fusion/compression/students.npz,.npz,119476,inventoried,False
+S3-E0-E2,experiments/05_stage3_e0_e2_fusion/compression/train.py,.py,5019,inventoried,False
+S3-E0-E2,experiments/05_stage3_e0_e2_fusion/continuous_readout.py,.py,1744,inventoried,False
+S3-E0-E2,experiments/05_stage3_e0_e2_fusion/continuous_results.json,.json,58665,JSON parsed,False
+S3-E0-E2,experiments/05_stage3_e0_e2_fusion/diagnose.py,.py,2548,inventoried,False
+S3-E0-E2,experiments/05_stage3_e0_e2_fusion/diagnostics.json,.json,8463,JSON parsed,False
+S3-E0-E2,experiments/05_stage3_e0_e2_fusion/e0.json,.json,495,JSON parsed,False
+S3-E0-E2,experiments/05_stage3_e0_e2_fusion/e2.py,.py,3978,inventoried,False
+S3-E0-E2,experiments/05_stage3_e0_e2_fusion/full.py,.py,2453,inventoried,False
+S3-E0-E2,experiments/05_stage3_e0_e2_fusion/full_results.json,.json,111044,JSON parsed,False
+S3-E0-E2,experiments/05_stage3_e0_e2_fusion/fusion.py,.py,3238,inventoried,False
+S3-E0-E2,experiments/05_stage3_e0_e2_fusion/readout.py,.py,1465,inventoried,False
+S3-E0-E2,experiments/05_stage3_e0_e2_fusion/refine.json,.json,199,JSON parsed,False
+S3-E0-E2,experiments/05_stage3_e0_e2_fusion/refine.py,.py,1187,inventoried,False
+S3-E0-E2,experiments/05_stage3_e0_e2_fusion/results.json,.json,61098,JSON parsed,False
+S3-E0-E2,experiments/05_stage3_e0_e2_fusion/verify_e2.py,.py,2256,inventoried,False
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E1_continuous_readout.npz,.npz,9228,inventoried,False
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E2_candidate.npz,.npz,209404,inventoried,True
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E3/README.md,.md,4659,inventoried,False
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E3/best.npz,.npz,91958,inventoried,True
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E3/candidate_132.npz,.npz,91958,inventoried,False
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E3/candidate_138.npz,.npz,102854,inventoried,False
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E3/candidate_144.npz,.npz,114326,inventoried,False
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E3/candidate_156.npz,.npz,138998,inventoried,False
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E3/candidate_168.npz,.npz,165974,inventoried,False
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E3/candidate_180.npz,.npz,195254,inventoried,False
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E3/deeper.json,.json,448,JSON parsed,True
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E3/deeper.py,.py,1300,inventoried,False
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E3/deploy.py,.py,1402,inventoried,False
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E3/diagnostics.py,.py,4271,inventoried,False
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E3/diagnostics128.json,.json,2558,JSON parsed,True
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E3/diagnostics132.json,.json,1248,JSON parsed,True
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E3/final.json,.json,699,JSON parsed,True
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E3/final128_tied.json,.json,1012,JSON parsed,True
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E3/final128_tied.npz,.npz,85014,inventoried,True
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E3/final128_tied_weights.npz,.npz,392,inventoried,False
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E3/full132.py,.py,2980,inventoried,False
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E3/holdout.py,.py,1413,inventoried,False
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E3/holdout_readout.json,.json,1486,JSON parsed,True
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E3/holdout_readout_fold0.npz,.npz,4864,inventoried,False
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E3/holdout_readout_fold1.npz,.npz,4864,inventoried,False
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E3/holdout_readout_fold2.npz,.npz,4864,inventoried,False
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E3/holdout_readout_fold3.npz,.npz,4864,inventoried,False
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E3/holdout_readout_fold4.npz,.npz,4864,inventoried,False
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E3/holdout_readout_fold5.npz,.npz,4864,inventoried,False
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E3/holdout_tied.json,.json,1504,JSON parsed,True
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E3/prior_fold0.npz,.npz,200922,inventoried,False
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E3/prior_fold1.npz,.npz,200922,inventoried,False
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E3/prior_fold2.npz,.npz,200922,inventoried,False
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E3/prior_fold3.npz,.npz,200922,inventoried,False
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E3/prior_fold4.npz,.npz,200922,inventoried,False
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E3/prior_fold5.npz,.npz,200922,inventoried,False
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E3/prior_holdout.json,.json,2381,JSON parsed,True
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E3/prior_holdout.py,.py,4541,inventoried,False
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E3/results.json,.json,5905,JSON parsed,True
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E3/run.log,.log,3318,inventoried,False
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E3/run.py,.py,5541,inventoried,True
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E3/shared.py,.py,4198,inventoried,True
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E3/shared128.npz,.npz,85014,inventoried,False
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E3/shared128_gate.npz,.npz,32762,inventoried,True
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E3/shared_results.json,.json,824,JSON parsed,False
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E3/shared_scan.json,.json,1165,JSON parsed,True
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E3/tied.py,.py,2673,inventoried,False
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E3/tied_readout_fold0.npz,.npz,5234,inventoried,False
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E3/tied_readout_fold1.npz,.npz,5234,inventoried,False
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E3/tied_readout_fold2.npz,.npz,5234,inventoried,False
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E3/tied_readout_fold3.npz,.npz,5234,inventoried,False
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E3/tied_readout_fold4.npz,.npz,5234,inventoried,False
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/E3/tied_readout_fold5.npz,.npz,5234,inventoried,False
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/README.md,.md,2615,inventoried,False
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/compression/source/R4_EI_integrated_rerun.ipynb,.ipynb,2701550,Notebook 78 cells,True
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/compression/source/decompression_weights.npz,.npz,386888,inventoried,True
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/compression/students.npz,.npz,119476,inventoried,True
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/compression/train.py,.py,5019,inventoried,True
+S3-E3-E5,experiments/06_stage3_e3_e5_fusion/fusion.py,.py,3238,inventoried,True

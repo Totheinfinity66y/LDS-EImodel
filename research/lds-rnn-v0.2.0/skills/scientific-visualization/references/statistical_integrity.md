@@ -1,0 +1,8 @@
+# Statistical and visual integrity
+
+- Record dataset source, schema, units, n/N, seed and split. Retain raw data unchanged; log filtering and transformations. Save derived data and code. Never infer unobserved trial-level distributions from means.
+- SD describes spread; SEM describes estimated mean precision under assumptions; CI is an interval constructed by a specified inferential method. Label type and method. A single seed is not a population of independently trained models. Repeated trial/fold measurements may be dependent. No invented confidence bands, significance stars, or p-values.
+- Report missing/failed/incomplete trials explicitly. For unequal denominators distinguish macro and micro averaging. Compare like metrics and protocols. Distinguish held-out readout from a truly held-out core, and task supervision from teacher-current/graph priors.
+- Start bars at zero. Label log scales, transformations, and truncated time windows; do not smooth discrete input or output events into unmeasured values. Prefer nearest-neighbor raster display for categorical/discrete bins. Use perceptually coherent sequential maps for magnitude and diverging maps for signed centered values.
+- PCA: fit on stated states, show variance explained, avoid interpreting overlapping 2-D points as identical full-dimensional states. Distinguish root residual, eigenvalue real part, local stability and basin coverage. Use fixed points and perturbation trajectories as actual numerical evidence; finite sampling is not exhaustive.
+- All claims should trace to saved source and computation. Causal interventions must specify what changed and matched controls; timing alone is not causality. No statistical inference from illustrative diagrams.

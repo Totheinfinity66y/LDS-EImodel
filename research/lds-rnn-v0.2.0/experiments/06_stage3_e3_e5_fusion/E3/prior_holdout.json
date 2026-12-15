@@ -1,0 +1,158 @@
+[
+  {
+    "fold": 0,
+    "hold": [
+      0,
+      5,
+      10,
+      15
+    ],
+    "teacher_train_n": 8160,
+    "train_comp": 60,
+    "validation": [
+      20,
+      20,
+      20
+    ],
+    "test_comp": 20,
+    "test": {
+      "n": 20,
+      "staged": 20,
+      "exact": 20,
+      "timing": 20,
+      "early": 20
+    },
+    "max_current_weight_error": 6.714040990729586e-06,
+    "signs": true
+  },
+  {
+    "fold": 1,
+    "hold": [
+      4,
+      9,
+      14,
+      19
+    ],
+    "teacher_train_n": 8240,
+    "train_comp": 60,
+    "validation": [
+      20,
+      20,
+      20
+    ],
+    "test_comp": 20,
+    "test": {
+      "n": 20,
+      "staged": 20,
+      "exact": 20,
+      "timing": 20,
+      "early": 20
+    },
+    "max_current_weight_error": 6.6909157896422045e-06,
+    "signs": true
+  },
+  {
+    "fold": 2,
+    "hold": [
+      8,
+      13,
+      18,
+      23
+    ],
+    "teacher_train_n": 8240,
+    "train_comp": 60,
+    "validation": [
+      20,
+      20,
+      20
+    ],
+    "test_comp": 20,
+    "test": {
+      "n": 20,
+      "staged": 20,
+      "exact": 20,
+      "timing": 20,
+      "early": 20
+    },
+    "max_current_weight_error": 6.644850629733412e-06,
+    "signs": true
+  },
+  {
+    "fold": 3,
+    "hold": [
+      12,
+      17,
+      22,
+      3
+    ],
+    "teacher_train_n": 8400,
+    "train_comp": 60,
+    "validation": [
+      20,
+      20,
+      20
+    ],
+    "test_comp": 20,
+    "test": {
+      "n": 20,
+      "staged": 20,
+      "exact": 20,
+      "timing": 20,
+      "early": 20
+    },
+    "max_current_weight_error": 6.613308326963718e-06,
+    "signs": true
+  },
+  {
+    "fold": 4,
+    "hold": [
+      16,
+      21,
+      2,
+      7
+    ],
+    "teacher_train_n": 8320,
+    "train_comp": 60,
+    "validation": [
+      20,
+      20,
+      20
+    ],
+    "test_comp": 20,
+    "test": {
+      "n": 20,
+      "staged": 20,
+      "exact": 20,
+      "timing": 20,
+      "early": 20
+    },
+    "max_current_weight_error": 6.682675114610959e-06,
+    "signs": true
+  },
+  {
+    "fold": 5,
+    "hold": [
+      20,
+      1,
+      6,
+      11
+    ],
+    "teacher_train_n": 8160,
+    "train_comp": 60,
+    "validation": [
+      20,
+      20,
+      20
+    ],
+    "test_comp": 20,
+    "test": {
+      "n": 20,
+      "staged": 20,
+      "exact": 20,
+      "timing": 20,
+      "early": 20
+    },
+    "max_current_weight_error": 6.700064791420601e-06,
+    "signs": true
+  }
+]

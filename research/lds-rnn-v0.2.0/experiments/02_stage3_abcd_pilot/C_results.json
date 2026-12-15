@@ -1,0 +1,646 @@
+{
+  "group": "C",
+  "epochs": 800,
+  "seed": 42,
+  "n": 128,
+  "standard": {
+    "n": 24,
+    "slot_exact": 6,
+    "position": 73,
+    "event_exact": 0,
+    "quiet": 13,
+    "lds": 8,
+    "lds_factor": [
+      15,
+      22,
+      15
+    ],
+    "delay_drift": 0.029105819514143563,
+    "example_events": [
+      [
+        5,
+        4,
+        3,
+        3
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        1,
+        4
+      ]
+    ]
+  },
+  "jitter": {
+    "n": 96,
+    "slot_exact": 10,
+    "position": 204,
+    "event_exact": 1,
+    "quiet": 50,
+    "lds": 13,
+    "lds_factor": [
+      36,
+      56,
+      55
+    ],
+    "delay_drift": 0.02224876735748793,
+    "example_events": [
+      [
+        5,
+        2,
+        3,
+        3
+      ],
+      [
+        3,
+        5,
+        1
+      ],
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        4
+      ]
+    ]
+  },
+  "long_delay": {
+    "n": 24,
+    "slot_exact": 0,
+    "position": 12,
+    "event_exact": 0,
+    "quiet": 10,
+    "lds": 1,
+    "lds_factor": [
+      2,
+      12,
+      11
+    ],
+    "delay_drift": 0.00722182618321585,
+    "example_events": [
+      [
+        1,
+        2,
+        4,
+        3,
+        3
+      ],
+      [
+        1,
+        2,
+        4,
+        3,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        1,
+        0
+      ]
+    ]
+  },
+  "seconds": 15.381574153900146,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 3.038684844970703,
+      "n": 24,
+      "slot_exact": 0,
+      "position": 16,
+      "event_exact": 0,
+      "quiet": 24,
+      "lds": 1,
+      "lds_factor": [
+        4,
+        12,
+        12
+      ],
+      "delay_drift": 0.032414480120800004,
+      "example_events": [
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "epoch": 50,
+      "loss": 2.591578245162964,
+      "n": 24,
+      "slot_exact": 0,
+      "position": 28,
+      "event_exact": 0,
+      "quiet": 24,
+      "lds": 0,
+      "lds_factor": [
+        1,
+        12,
+        12
+      ],
+      "delay_drift": 0.034624137300107764,
+      "example_events": [
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "epoch": 100,
+      "loss": 2.243722677230835,
+      "n": 24,
+      "slot_exact": 0,
+      "position": 27,
+      "event_exact": 0,
+      "quiet": 12,
+      "lds": 0,
+      "lds_factor": [
+        2,
+        12,
+        12
+      ],
+      "delay_drift": 0.03758110134793636,
+      "example_events": [
+        [
+          4
+        ],
+        [],
+        [
+          4
+        ],
+        []
+      ]
+    },
+    {
+      "epoch": 150,
+      "loss": 2.2745890617370605,
+      "n": 24,
+      "slot_exact": 0,
+      "position": 32,
+      "event_exact": 0,
+      "quiet": 11,
+      "lds": 0,
+      "lds_factor": [
+        3,
+        13,
+        13
+      ],
+      "delay_drift": 0.036428874929678966,
+      "example_events": [
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "epoch": 200,
+      "loss": 1.847143530845642,
+      "n": 24,
+      "slot_exact": 1,
+      "position": 52,
+      "event_exact": 0,
+      "quiet": 14,
+      "lds": 4,
+      "lds_factor": [
+        9,
+        17,
+        14
+      ],
+      "delay_drift": 0.031778503109925214,
+      "example_events": [
+        [
+          4
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1,
+          4
+        ]
+      ]
+    },
+    {
+      "epoch": 250,
+      "loss": 1.7348626852035522,
+      "n": 24,
+      "slot_exact": 3,
+      "position": 51,
+      "event_exact": 0,
+      "quiet": 14,
+      "lds": 3,
+      "lds_factor": [
+        9,
+        17,
+        13
+      ],
+      "delay_drift": 0.029916720969385146,
+      "example_events": [
+        [
+          4
+        ],
+        [
+          4,
+          5,
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1,
+          1,
+          4,
+          4
+        ]
+      ]
+    },
+    {
+      "epoch": 300,
+      "loss": 1.666917085647583,
+      "n": 24,
+      "slot_exact": 3,
+      "position": 62,
+      "event_exact": 0,
+      "quiet": 14,
+      "lds": 4,
+      "lds_factor": [
+        10,
+        17,
+        15
+      ],
+      "delay_drift": 0.028741329534636238,
+      "example_events": [
+        [],
+        [
+          4,
+          5,
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1,
+          1,
+          4
+        ]
+      ]
+    },
+    {
+      "epoch": 350,
+      "loss": 1.5338104963302612,
+      "n": 24,
+      "slot_exact": 4,
+      "position": 63,
+      "event_exact": 0,
+      "quiet": 14,
+      "lds": 5,
+      "lds_factor": [
+        11,
+        17,
+        15
+      ],
+      "delay_drift": 0.029325560724812422,
+      "example_events": [
+        [
+          4
+        ],
+        [
+          4,
+          4,
+          5,
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1,
+          4
+        ]
+      ]
+    },
+    {
+      "epoch": 400,
+      "loss": 1.4929108619689941,
+      "n": 24,
+      "slot_exact": 2,
+      "position": 59,
+      "event_exact": 0,
+      "quiet": 14,
+      "lds": 6,
+      "lds_factor": [
+        12,
+        14,
+        17
+      ],
+      "delay_drift": 0.03027646409148055,
+      "example_events": [
+        [
+          4
+        ],
+        [
+          4,
+          4,
+          5,
+          1
+        ],
+        [],
+        [
+          1,
+          1,
+          4
+        ]
+      ]
+    },
+    {
+      "epoch": 450,
+      "loss": 1.4817806482315063,
+      "n": 24,
+      "slot_exact": 3,
+      "position": 63,
+      "event_exact": 0,
+      "quiet": 14,
+      "lds": 5,
+      "lds_factor": [
+        12,
+        15,
+        15
+      ],
+      "delay_drift": 0.02997585166703724,
+      "example_events": [
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1,
+          4
+        ]
+      ]
+    },
+    {
+      "epoch": 500,
+      "loss": 1.366150975227356,
+      "n": 24,
+      "slot_exact": 4,
+      "position": 69,
+      "event_exact": 0,
+      "quiet": 14,
+      "lds": 6,
+      "lds_factor": [
+        13,
+        16,
+        16
+      ],
+      "delay_drift": 0.030987399903537105,
+      "example_events": [
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          5,
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1,
+          4
+        ]
+      ]
+    },
+    {
+      "epoch": 550,
+      "loss": 1.3023865222930908,
+      "n": 24,
+      "slot_exact": 2,
+      "position": 65,
+      "event_exact": 0,
+      "quiet": 13,
+      "lds": 4,
+      "lds_factor": [
+        12,
+        15,
+        18
+      ],
+      "delay_drift": 0.03086383928289525,
+      "example_events": [
+        [
+          4
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1,
+          1,
+          4
+        ]
+      ]
+    },
+    {
+      "epoch": 600,
+      "loss": 1.4433112144470215,
+      "n": 24,
+      "slot_exact": 3,
+      "position": 69,
+      "event_exact": 0,
+      "quiet": 14,
+      "lds": 4,
+      "lds_factor": [
+        13,
+        16,
+        17
+      ],
+      "delay_drift": 0.030756331411778373,
+      "example_events": [
+        [
+          4
+        ],
+        [
+          4,
+          5,
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1,
+          4
+        ]
+      ]
+    },
+    {
+      "epoch": 650,
+      "loss": 1.206209659576416,
+      "n": 24,
+      "slot_exact": 6,
+      "position": 72,
+      "event_exact": 0,
+      "quiet": 14,
+      "lds": 6,
+      "lds_factor": [
+        14,
+        18,
+        17
+      ],
+      "delay_drift": 0.030893570797592307,
+      "example_events": [
+        [
+          0,
+          4,
+          3,
+          3
+        ],
+        [
+          5
+        ],
+        [
+          1
+        ],
+        [
+          1,
+          4
+        ]
+      ]
+    },
+    {
+      "epoch": 700,
+      "loss": 1.159972071647644,
+      "n": 24,
+      "slot_exact": 4,
+      "position": 71,
+      "event_exact": 0,
+      "quiet": 14,
+      "lds": 9,
+      "lds_factor": [
+        14,
+        20,
+        16
+      ],
+      "delay_drift": 0.03016658701045845,
+      "example_events": [
+        [
+          4
+        ],
+        [
+          4,
+          5,
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1,
+          4
+        ]
+      ]
+    },
+    {
+      "epoch": 750,
+      "loss": 1.2638180255889893,
+      "n": 24,
+      "slot_exact": 5,
+      "position": 71,
+      "event_exact": 0,
+      "quiet": 13,
+      "lds": 7,
+      "lds_factor": [
+        12,
+        19,
+        17
+      ],
+      "delay_drift": 0.03061502585661957,
+      "example_events": [
+        [
+          4
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1,
+          4
+        ]
+      ]
+    },
+    {
+      "epoch": 800,
+      "loss": 1.0830410718917847,
+      "n": 24,
+      "slot_exact": 6,
+      "position": 73,
+      "event_exact": 0,
+      "quiet": 13,
+      "lds": 8,
+      "lds_factor": [
+        15,
+        22,
+        15
+      ],
+      "delay_drift": 0.029105819514143563,
+      "example_events": [
+        [
+          5,
+          4,
+          3,
+          3
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          1,
+          4
+        ]
+      ]
+    }
+  ]
+}

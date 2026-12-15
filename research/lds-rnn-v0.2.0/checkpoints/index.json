@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0",
+  "checkpoints": [
+    {
+      "name": "R4_EI_checkpoint.npz",
+      "path": "checkpoints/teacher/R4_EI_checkpoint.npz",
+      "source_path": "experiments/00_fullforce_teacher/R4_EI_checkpoint.npz",
+      "sha256": "3e3681555d17452a8949717d38d634af174d9113af90d14ffd06ee37860b61fc",
+      "size_bytes": 272969
+    },
+    {
+      "name": "E0_block_diagonal_192.npz",
+      "path": "checkpoints/stage3/E0_block_diagonal_192.npz",
+      "source_path": "experiments/05_stage3_e0_e2_fusion/E0.npz",
+      "sha256": "73b17a659423f0a8a82e564d9e04ba8698a16953840552941119594c753ab831",
+      "size_bytes": 365226
+    },
+    {
+      "name": "E2_192_candidate.npz",
+      "path": "checkpoints/stage3/E2_192_candidate.npz",
+      "source_path": "experiments/05_stage3_e0_e2_fusion/E2_candidate.npz",
+      "sha256": "3bf8a89bb6570f13a57a3d7aee2aab6fc3b6af0ff15d1f3d6e19f3a03653c871",
+      "size_bytes": 209404
+    },
+    {
+      "name": "E3_132_decoder_candidate.npz",
+      "path": "checkpoints/stage3/E3_132_decoder_candidate.npz",
+      "source_path": "experiments/06_stage3_e3_e5_fusion/E3/best.npz",
+      "sha256": "2bdfaebfc1c2758102edb0b0c5b4ab1b5ffed737c53ead73d73e7dfeb0d42760",
+      "size_bytes": 91958
+    },
+    {
+      "name": "E3_128_shared_decoder.npz",
+      "path": "checkpoints/stage3/E3_128_shared_decoder.npz",
+      "source_path": "experiments/06_stage3_e3_e5_fusion/E3/shared128.npz",
+      "sha256": "4d359f25c490946caa4730c15687682f3122cd98a25ec84df82d064b7a61c03f",
+      "size_bytes": 85014
+    },
+    {
+      "name": "E3_128_shared_gate.npz",
+      "path": "checkpoints/stage3/E3_128_shared_gate.npz",
+      "source_path": "experiments/06_stage3_e3_e5_fusion/E3/shared128_gate.npz",
+      "sha256": "895b72d22404cf6f087b802fa9142eb0dbb854787fcca9f46f2a9a0d0159ab7f",
+      "size_bytes": 32762
+    },
+    {
+      "name": "E3_128_final_tied_decoder.npz",
+      "path": "checkpoints/stage3/E3_128_final_tied_decoder.npz",
+      "source_path": "experiments/06_stage3_e3_e5_fusion/E3/final128_tied.npz",
+      "sha256": "c17eea0538f5d3d2d3c3d827edfcac5c8ced5ac8af156cb03d9dbb9b3239bf0b",
+      "size_bytes": 85014
+    },
+    {
+      "name": "E3_128_final_tied_weights.npz",
+      "path": "checkpoints/stage3/E3_128_final_tied_weights.npz",
+      "source_path": "experiments/06_stage3_e3_e5_fusion/E3/final128_tied_weights.npz",
+      "sha256": "863182d4ac91f063c03cdfdc78be8a39d16bbaa3524d78c64186d0c17231c362",
+      "size_bytes": 392
+    }
+  ]
+}

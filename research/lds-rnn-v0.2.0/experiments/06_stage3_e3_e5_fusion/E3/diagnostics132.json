@@ -1,0 +1,65 @@
+{
+  "tests": {
+    "standard": {
+      "n": 24,
+      "staged": 24,
+      "exact": 24,
+      "timing": 24,
+      "early": 24,
+      "comp": 24,
+      "comp_after": 24,
+      "pre": 1.2822386518656703e-05
+    },
+    "jitter": {
+      "n": 240,
+      "staged": 240,
+      "exact": 240,
+      "timing": 240,
+      "early": 240,
+      "comp": 240,
+      "comp_after": 240,
+      "pre": 1.2822386518656703e-05
+    },
+    "long": {
+      "n": 24,
+      "staged": 24,
+      "exact": 24,
+      "timing": 24,
+      "early": 24,
+      "comp": 24,
+      "comp_after": 24,
+      "pre": 1.2822386518656703e-05
+    },
+    "ind": {
+      "n": 24,
+      "staged": 24,
+      "exact": 24,
+      "timing": 24,
+      "early": 24,
+      "comp": 24,
+      "comp_after": 24,
+      "pre": 1.2822386518656703e-05
+    },
+    "pert": {
+      "n": 96,
+      "staged": 96,
+      "exact": 96,
+      "timing": 96,
+      "early": 96,
+      "comp": 96,
+      "comp_after": 96,
+      "pre": 1.2822386518656703e-05
+    }
+  },
+  "roots": {
+    "correct_stable": 24,
+    "max_residual": 5.625129991434126e-16,
+    "max_real_eigenvalue": -0.09521317332628569,
+    "min_distance": 0.9975335005460413
+  },
+  "recovery": {
+    "correct": 576,
+    "total": 576,
+    "within_1e-3": 576
+  }
+}

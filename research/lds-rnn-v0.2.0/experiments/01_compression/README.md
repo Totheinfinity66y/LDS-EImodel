@@ -1,9 +1,13 @@
-# Stage II — LDS compression (56 rate units)
+# LDS compression experiment
+Run from this directory with Python 3, numpy, scipy, pandas, matplotlib, threadpoolctl, IPython; torch is only needed for BPTT pilots.
 
-Task: sequential neural position input → L/D/S memory. The four positions follow [L,L+D,L+D+DS,L+2D+DS] mod 6. The teacher uses factor-specific memory and local competition.
+```
+python train.py
+python refine.py
+python audit.py
+python student.py
+python extra.py
+python bptt.py
+```
 
-Training source: `student.py`, `train.py` and parameter searches. The sensory projection B is fixed; recurrent J and bias b fitted using teacher-current supervision. Three groups of samples: hinted trajectories, autonomous trajectories and off-trajectory/root-neighborhood states (weights 1,1,2); ridge 1e-8. Three student variants and two student-state refits. Training input seed 19, three repeats per condition, jitter and 0.01 noise. Independent test seed 823, ten repeats, jitter and 0.025 noise, delay 100. The saved teacher trajectory archive has X=(24,273,56), u=(24,273,6), roots=(24,56), W/B and neuron parameters. The student checkpoint includes all three learned J/b pairs. The exact augmented training regression matrix can be regenerated from the source.
-
-[Raw result JSON](results.json), [original student training CSV](student_training.csv), [stage II summary figure](../../figures/stage2_compression_summary.svg). Dale student: 24/24 standard, 240/240 jitter, 24/24 long delay, 24 correct stable roots, zero Dale violations. BPTT pilots failed; illegal sequences not fully rejected. 63 factorwise/partial stable states found by finite search are not an exhaustive census.
-
-Original teacher.npz, students.npz, training scripts, raw plots (compression dynamics, validation, real neural input) and S02 original figure remain pending transfer.
+The first three scripts search teacher parameters and select single-winner competition. `student.py` fits three student variants using teacher current matching; `extra.py` validates input withdrawal, order tests, mixed states and terminal factor geometry. The two source files are the prior decompression notebook and weights, used exclusively for offline neural activity replay. Paths are relative to the script directory. `results.json` contains measured results. The successful student uses fixed input mapping B, trainable J and b; the teacher current supervision includes direct W x on off-trajectory states. It is not task-only learning. The pilot `bptt.py` completed two runs (one initialization each). `bptt_balanced.py` is an additional exploratory script: the first 450-epoch task-only run finished with 0/24 LDS, 12/24 L, and 0/96 jitter LDS; the remaining runs were interrupted by execution timeout and are not reported as completed. The teacher and student contain 63 distinct stable states found from factorwise seeds including partial combinations, not an exhaustive catalog. Two-winner equal-activity challenges lose the conflicted factor rather than resolving to a single winner. Illegal sequences are not fully rejected. No integration of the compressor and decompressor into a common trained network, and no OV neuron analysis.

@@ -1,0 +1,25 @@
+{
+  "seed": 42,
+  "device": "cpu",
+  "model": {
+    "n_units": 128
+  },
+  "training": {
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "steps": 1000
+  },
+  "data": {
+    "source_experiment_ids": [
+      "S3-E3-E5"
+    ]
+  },
+  "evaluation": {
+    "metrics": [
+      "compression_accuracy",
+      "decompression_accuracy",
+      "fixed_points",
+      "perturbation_recovery"
+    ]
+  }
+}

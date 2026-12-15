@@ -1,0 +1,22 @@
+{
+  "B_refined": {
+    "probe_jitter_n": 96,
+    "probe_jitter_factors": [
+      74,
+      96,
+      69
+    ],
+    "probe_jitter_exact": 54,
+    "probe_long_factors": [
+      18,
+      23,
+      16
+    ],
+    "probe_long_exact": 11,
+    "stable_roots_found": 8,
+    "unique_stable_roots": 3,
+    "max_alpha": -0.009639331889090596,
+    "standard_median_pair_distance": 1.4546753339374163,
+    "long_median_pair_distance": 1.5271927352519157
+  }
+}

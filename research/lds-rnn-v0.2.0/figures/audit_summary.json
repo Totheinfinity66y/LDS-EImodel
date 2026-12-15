@@ -1,0 +1,123 @@
+[
+  {
+    "id": "FF-TEACHER",
+    "files": 2,
+    "formats": {
+      ".npz": 1,
+      ".ipynb": 1
+    },
+    "limitations": [
+      "The archived package is a notebook plus checkpoint, not a fully parameterized command-line reproduction pipeline.",
+      "Notebook execution may require the original Jupyter environment and manually selected cells."
+    ]
+  },
+  {
+    "id": "COMP-56",
+    "files": 25,
+    "formats": {
+      ".md": 1,
+      ".py": 7,
+      ".csv": 6,
+      ".npz": 6,
+      ".png": 3,
+      ".json": 1,
+      ".ipynb": 1
+    },
+    "limitations": [
+      "Two-winner equal-activity challenges lose the conflicted factor rather than resolving to one winner.",
+      "Illegal sequences are not fully rejected.",
+      "BPTT balanced exploratory runs were interrupted; do not treat them as completed results.",
+      "The student is trained with teacher-current supervision, not task-only learning."
+    ]
+  },
+  {
+    "id": "S3-ABCD",
+    "files": 29,
+    "formats": {
+      ".json": 10,
+      ".pt": 7,
+      ".md": 1,
+      ".py": 7,
+      ".ipynb": 1,
+      ".npz": 3
+    },
+    "limitations": [
+      "A and B-D use different event detectors and time protocols.",
+      "All 24 LDS combinations were trained; jitter was held out by trial seed, not by LDS combination.",
+      "Fixed-point search starts from 24 trial endpoints and is not exhaustive.",
+      "The recurrent sign constraint does not establish complete Dale compliance for readout connections."
+    ]
+  },
+  {
+    "id": "S3-INTERLEAVED",
+    "files": 61,
+    "formats": {
+      ".md": 1,
+      ".py": 3,
+      ".log": 18,
+      ".json": 18,
+      ".pt": 21
+    },
+    "limitations": [
+      "The strict staged phase was only run for three folds plus one control.",
+      "Checkpoint selection uses seen-condition validation; held-out tests are descriptive and later exploratory work reused the same folds.",
+      "Compact-time protocol is not physically calibrated to the earlier teacher model.",
+      "No attractor stability or OV-neuron mechanism claim is supported by this experiment."
+    ]
+  },
+  {
+    "id": "S3-B2",
+    "files": 51,
+    "formats": {
+      ".md": 1,
+      ".py": 4,
+      ".npz": 3,
+      ".log": 10,
+      ".json": 22,
+      ".pt": 11
+    },
+    "limitations": [
+      "All 24 LDS combinations are used; no unseen-combination holdout.",
+      "Teacher hints are time-aligned activity and first differences, not exact physical vector-field identification.",
+      "B2-P uses compression-teacher perturbations only; no matched continuation control.",
+      "Intermediate chunks restart Adam and RNG schedule; cumulative update count does not imply one uninterrupted optimizer trajectory."
+    ]
+  },
+  {
+    "id": "S3-E0-E2",
+    "files": 27,
+    "formats": {
+      ".npz": 8,
+      ".json": 8,
+      ".md": 1,
+      ".ipynb": 1,
+      ".py": 9
+    },
+    "limitations": [
+      "Known 24 combinations only; no LDS-combination holdout.",
+      "E2 is restricted synaptic-current regression, not end-to-end BPTT or full dual vector-field distillation.",
+      "Compression recurrent core frozen; only selected decoder rows are partially unfrozen.",
+      "Shared readout is non-feedback; temporal precedence is checked but not a causal gate controlling the next module.",
+      "Legacy decoder sign exceptions remain; do not describe the whole network as strictly Dale."
+    ]
+  },
+  {
+    "id": "S3-E3-E5",
+    "files": 59,
+    "formats": {
+      ".npz": 33,
+      ".md": 2,
+      ".json": 11,
+      ".py": 11,
+      ".log": 1,
+      ".ipynb": 1
+    },
+    "limitations": [
+      "The 128-unit model trades the transient D/S retirement mechanism for persistent rule modulation; it is not dynamically identical to the original decoder.",
+      "The 60-neuron reduction from 192 to 132 is decoder-internal structural coalescence; only four further units are shared across compression/decompression rule memory.",
+      "The 120/114/108 candidates failed the archived structural screen and were not fully optimized.",
+      "The six-fold prior holdout uses strong LDS graph/parameter priors and exact teacher-current supervision; it is not de novo rule discovery.",
+      "Readout-only holdout uses a frozen core; prior holdout uses known graph structure. No multi-seed inferential statistics or matched lesion controls."
+    ]
+  }
+]

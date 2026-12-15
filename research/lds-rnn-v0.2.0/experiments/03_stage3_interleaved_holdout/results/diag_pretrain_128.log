@@ -1,0 +1,13 @@
+pretrain 128 100 dec 0 0 comp 12
+pretrain 128 200 dec 0 5 comp 10
+pretrain 128 300 dec 6 14 comp 17
+pretrain 128 400 dec 11 31 comp 25
+pretrain 128 500 dec 15 32 comp 32
+pretrain 128 600 dec 25 34 comp 36
+pretrain 128 700 dec 34 38 comp 38
+pretrain 128 800 dec 33 38 comp 39
+pretrain 128 900 dec 33 40 comp 38
+pretrain 128 1000 dec 34 40 comp 40
+pretrain 128 1100 dec 35 40 comp 38
+pretrain 128 1200 dec 38 40 comp 38
+diag_pretrain_128 DONE

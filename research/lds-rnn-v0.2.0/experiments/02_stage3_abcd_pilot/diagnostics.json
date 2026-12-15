@@ -1,0 +1,62 @@
+{
+  "B": {
+    "probe_jitter_n": 96,
+    "probe_jitter_factors": [
+      58,
+      94,
+      66
+    ],
+    "probe_jitter_exact": 41,
+    "probe_long_factors": [
+      0,
+      8,
+      10
+    ],
+    "probe_long_exact": 0,
+    "stable_roots_found": 0,
+    "unique_stable_roots": 0,
+    "max_alpha": null,
+    "standard_median_pair_distance": 1.628329543742468,
+    "long_median_pair_distance": 1.188750123730379
+  },
+  "C": {
+    "probe_jitter_n": 96,
+    "probe_jitter_factors": [
+      56,
+      67,
+      56
+    ],
+    "probe_jitter_exact": 20,
+    "probe_long_factors": [
+      3,
+      13,
+      13
+    ],
+    "probe_long_exact": 2,
+    "stable_roots_found": 0,
+    "unique_stable_roots": 0,
+    "max_alpha": null,
+    "standard_median_pair_distance": 1.7937792764959775,
+    "long_median_pair_distance": 0.8362309545080302
+  },
+  "D": {
+    "probe_jitter_n": 96,
+    "probe_jitter_factors": [
+      39,
+      62,
+      50
+    ],
+    "probe_jitter_exact": 19,
+    "probe_long_factors": [
+      5,
+      12,
+      12
+    ],
+    "probe_long_exact": 2,
+    "stable_roots_found": 20,
+    "unique_stable_roots": 1,
+    "max_alpha": -0.042761608265380405,
+    "standard_median_pair_distance": 1.7626115535870275,
+    "long_median_pair_distance": 0.5789163172701249
+  }
+}

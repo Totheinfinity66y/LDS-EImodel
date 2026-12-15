@@ -1,0 +1,836 @@
+{
+  "schema_version": 1,
+  "artifacts": [
+    {
+      "id": "F01_learning",
+      "kind": "main",
+      "experiments": [
+        "S3-ABCD",
+        "S3-INTERLEAVED",
+        "S3-B2"
+      ],
+      "question": "How do the training strategies learn the tasks?",
+      "sources": [
+        "experiments/02_stage3_abcd_pilot/B_results.json",
+        "experiments/02_stage3_abcd_pilot/C_results.json",
+        "experiments/02_stage3_abcd_pilot/D_results.json",
+        "experiments/03_stage3_interleaved_holdout/results/large_staged_fold0.json",
+        "experiments/03_stage3_interleaved_holdout/results/large_staged_fold1.json",
+        "experiments/03_stage3_interleaved_holdout/results/large_staged_fold2.json",
+        "experiments/04_stage3_b2_teacher_guided/out/B2_400.json",
+        "experiments/04_stage3_b2_teacher_guided/out/B2_1000.json",
+        "experiments/04_stage3_b2_teacher_guided/out/B2_1600.json",
+        "experiments/04_stage3_b2_teacher_guided/out/B2_pre.json",
+        "experiments/04_stage3_b2_teacher_guided/out/B2_joint.json",
+        "experiments/04_stage3_b2_teacher_guided/out/C2_400.json",
+        "experiments/04_stage3_b2_teacher_guided/out/C2_1000.json",
+        "experiments/04_stage3_b2_teacher_guided/out/C2_1600.json",
+        "experiments/04_stage3_b2_teacher_guided/out/C2_joint.json"
+      ],
+      "reason": "Separate panels for pilot, staged training, dual teacher pretraining and joint training; no pooled loss across objectives.",
+      "caveat": "One seed; three staged folds; phase/segment boundaries retained, optimizer/checkpoint changes; no confidence bands.",
+      "files": [
+        {
+          "path": "main/F01_learning.png",
+          "sha256": "45fb0a9d2b5ecde41869c477871e2a0617d106d9b18d0d22e3bc365246fbe4be",
+          "bytes": 412427
+        },
+        {
+          "path": "main/F01_learning.svg",
+          "sha256": "08889195d8e736bc2de85941ce9215a582517cf00d805c6a7dd8be3241241c83",
+          "bytes": 63060
+        },
+        {
+          "path": "main/F01_learning.pdf",
+          "sha256": "7355f7727815b8924b34ba1212c7fd13f424393ae7f82bfb434117350d7c0b5c",
+          "bytes": 29435
+        }
+      ],
+      "source_hashes": [
+        {
+          "path": "experiments/02_stage3_abcd_pilot/B_results.json",
+          "sha256": "7b402263c8d1230a7e0310bd21c0cf5ee130df2a3d445d310f1fcc57299476c0"
+        },
+        {
+          "path": "experiments/02_stage3_abcd_pilot/C_results.json",
+          "sha256": "3119595a4c50b51824220f815a7df7aeaf07d11ed792d77e1481847389a5b980"
+        },
+        {
+          "path": "experiments/02_stage3_abcd_pilot/D_results.json",
+          "sha256": "bc41c14e36127aca494ea23ee1846bf318f105a405e27278701b0af81add079c"
+        },
+        {
+          "path": "experiments/03_stage3_interleaved_holdout/results/large_staged_fold0.json",
+          "sha256": "85fdf45b4a8cac89831d3c4d21a42baee2ff038a520f069f4fe9a49ef8a426de"
+        },
+        {
+          "path": "experiments/03_stage3_interleaved_holdout/results/large_staged_fold1.json",
+          "sha256": "8728bb54a196accbc7083aea343a1a58914a1001930b603cba54f67379312c25"
+        },
+        {
+          "path": "experiments/03_stage3_interleaved_holdout/results/large_staged_fold2.json",
+          "sha256": "e9f54c36b4d59b304bc107a8fa88b7ba7ab2cc15510f3b1718adad606201d1be"
+        },
+        {
+          "path": "experiments/04_stage3_b2_teacher_guided/out/B2_1000.json",
+          "sha256": "e5e4fd0f2317b1e4d324f9e0e9ef3b4197a8dcc21582a84195266739be236cc3"
+        },
+        {
+          "path": "experiments/04_stage3_b2_teacher_guided/out/B2_1600.json",
+          "sha256": "c55c6dbd81ea40bb62c53dd0fc873837b9591cda1f929647d41a88394525dee3"
+        },
+        {
+          "path": "experiments/04_stage3_b2_teacher_guided/out/B2_400.json",
+          "sha256": "b120ca4f8415684025373787e75c2c8cb382c180e09a9541011c876d21481828"
+        },
+        {
+          "path": "experiments/04_stage3_b2_teacher_guided/out/B2_joint.json",
+          "sha256": "cf1fe71e0e9bb1edb5a80610e22dd4047c7d9cfe81039ad732742c889885806a"
+        },
+        {
+          "path": "experiments/04_stage3_b2_teacher_guided/out/B2_pre.json",
+          "sha256": "446607d94b28d01ec1794a1acc2f1795afd9e2994b17f5945b12d492f61b2f8d"
+        },
+        {
+          "path": "experiments/04_stage3_b2_teacher_guided/out/C2_1000.json",
+          "sha256": "92de000bfeb242c7ac7eb178ca8a5e91a7aeff719104d7ef08bfb7fabd39b71c"
+        },
+        {
+          "path": "experiments/04_stage3_b2_teacher_guided/out/C2_1600.json",
+          "sha256": "6928a697481711c86770854b95bd4340a1aa1b351d127680b757a667a4fbdb69"
+        },
+        {
+          "path": "experiments/04_stage3_b2_teacher_guided/out/C2_400.json",
+          "sha256": "e92e81be99d7cf6977574f004676c7daf789d526188f933ed0984fd64cc5554c"
+        },
+        {
+          "path": "experiments/04_stage3_b2_teacher_guided/out/C2_joint.json",
+          "sha256": "de60939b0e876e343e052ac60fac7a6a68db8ceaafcd23ee5b937447c635ba66"
+        }
+      ]
+    },
+    {
+      "id": "F02_generalization",
+      "kind": "main",
+      "experiments": [
+        "S3-INTERLEAVED",
+        "S3-E3-E5"
+      ],
+      "question": "Where does held-out performance fail?",
+      "sources": [
+        "experiments/03_stage3_interleaved_holdout/results/C1_fold0_seed42.json",
+        "experiments/03_stage3_interleaved_holdout/results/C1_fold1_seed42.json",
+        "experiments/03_stage3_interleaved_holdout/results/C1_fold2_seed42.json",
+        "experiments/03_stage3_interleaved_holdout/results/C1_fold3_seed42.json",
+        "experiments/03_stage3_interleaved_holdout/results/C1_fold4_seed42.json",
+        "experiments/03_stage3_interleaved_holdout/results/C1_fold5_seed42.json",
+        "experiments/03_stage3_interleaved_holdout/results/C2_fold0_seed42.json",
+        "experiments/03_stage3_interleaved_holdout/results/C2_fold1_seed42.json",
+        "experiments/03_stage3_interleaved_holdout/results/C2_fold2_seed42.json",
+        "experiments/03_stage3_interleaved_holdout/results/C2_fold3_seed42.json",
+        "experiments/03_stage3_interleaved_holdout/results/C2_fold4_seed42.json",
+        "experiments/03_stage3_interleaved_holdout/results/C2_fold5_seed42.json",
+        "experiments/03_stage3_interleaved_holdout/results/large_staged_fold0.json",
+        "experiments/03_stage3_interleaved_holdout/results/large_staged_fold1.json",
+        "experiments/03_stage3_interleaved_holdout/results/large_staged_fold2.json",
+        "experiments/06_stage3_e3_e5_fusion/E3/holdout_readout.json",
+        "experiments/06_stage3_e3_e5_fusion/E3/holdout_tied.json",
+        "experiments/06_stage3_e3_e5_fusion/E3/prior_holdout.json"
+      ],
+      "reason": "Paired fold observations and separate heatmaps distinguish split and provenance; no pooling across protocols.",
+      "caveat": "E5 frozen core saw all conditions; refit uses known graph and teacher currents. No per-condition predictions in aggregate fold logs.",
+      "files": [
+        {
+          "path": "main/F02_generalization.png",
+          "sha256": "cb8d81371ea8c35ac204c4d3343c762849e311f497cceaf2752533ebd498b2f1",
+          "bytes": 235753
+        },
+        {
+          "path": "main/F02_generalization.svg",
+          "sha256": "e694b77f1b544e3106eb637a4ffaa06c4c3c0e8ed56fea84185e6de2be2fa344",
+          "bytes": 42605
+        },
+        {
+          "path": "main/F02_generalization.pdf",
+          "sha256": "29592abaf2b031c3f55c5cecb209604c9a58df44afccf7543013121e5cfe116f",
+          "bytes": 29431
+        }
+      ],
+      "source_hashes": [
+        {
+          "path": "experiments/03_stage3_interleaved_holdout/results/C1_fold0_seed42.json",
+          "sha256": "c1e7607bafb48ae26ef7156d2e369fee9f1e9a7e0cc04457053d674ec6402498"
+        },
+        {
+          "path": "experiments/03_stage3_interleaved_holdout/results/C1_fold1_seed42.json",
+          "sha256": "b12af0fcddf7f8b8fe2c516515665f252deced9bd390d3b2a807b9dcb82b6221"
+        },
+        {
+          "path": "experiments/03_stage3_interleaved_holdout/results/C1_fold2_seed42.json",
+          "sha256": "0a65d678a633feeea4f6da79f8bc1775bd531c09e5ff6c9e2931da00308b3391"
+        },
+        {
+          "path": "experiments/03_stage3_interleaved_holdout/results/C1_fold3_seed42.json",
+          "sha256": "241505f412c59d9cbb0e3d9889ee144aaf68f298539f22ccc9a32fbe0b42a29f"
+        },
+        {
+          "path": "experiments/03_stage3_interleaved_holdout/results/C1_fold4_seed42.json",
+          "sha256": "12ee3b5c68594240f71516e4aebc0384cd265d624c887a581470d81cb1b807b1"
+        },
+        {
+          "path": "experiments/03_stage3_interleaved_holdout/results/C1_fold5_seed42.json",
+          "sha256": "b49f02c6ab045f424311859f606b3ac8f8669cc300bf5693090bcc7a720c6a90"
+        },
+        {
+          "path": "experiments/03_stage3_interleaved_holdout/results/C2_fold0_seed42.json",
+          "sha256": "4f4a18e95c0c4ce1e258764cc6b089249145c81721c3825d42f3265a9398918b"
+        },
+        {
+          "path": "experiments/03_stage3_interleaved_holdout/results/C2_fold1_seed42.json",
+          "sha256": "3587b833a9d02f65f902327d7abc1990a12fb641a8beee57219b87312b7ba7ec"
+        },
+        {
+          "path": "experiments/03_stage3_interleaved_holdout/results/C2_fold2_seed42.json",
+          "sha256": "8f72ab4b8bf758740aeceb8e2749c4987bfcc0e8c128c41e77713932d73f4c38"
+        },
+        {
+          "path": "experiments/03_stage3_interleaved_holdout/results/C2_fold3_seed42.json",
+          "sha256": "d794766c849b59f2bbc65cedc4f16d72ea8d93bea5908e1ed7a492135e46afe7"
+        },
+        {
+          "path": "experiments/03_stage3_interleaved_holdout/results/C2_fold4_seed42.json",
+          "sha256": "c7157691a43593d35050cc84dc5584b4653077225d86ac1a9edb8cda5263a9c8"
+        },
+        {
+          "path": "experiments/03_stage3_interleaved_holdout/results/C2_fold5_seed42.json",
+          "sha256": "f053cfdd56215e8594dbda8cf6612214cddb8a1d362bb066b4b308f18dbccf7d"
+        },
+        {
+          "path": "experiments/03_stage3_interleaved_holdout/results/large_staged_fold0.json",
+          "sha256": "85fdf45b4a8cac89831d3c4d21a42baee2ff038a520f069f4fe9a49ef8a426de"
+        },
+        {
+          "path": "experiments/03_stage3_interleaved_holdout/results/large_staged_fold1.json",
+          "sha256": "8728bb54a196accbc7083aea343a1a58914a1001930b603cba54f67379312c25"
+        },
+        {
+          "path": "experiments/03_stage3_interleaved_holdout/results/large_staged_fold2.json",
+          "sha256": "e9f54c36b4d59b304bc107a8fa88b7ba7ab2cc15510f3b1718adad606201d1be"
+        },
+        {
+          "path": "experiments/06_stage3_e3_e5_fusion/E3/holdout_readout.json",
+          "sha256": "d67efcd405de6c82ecdcac0ee9f491e20a4d63dac47c8b1df8417112888e800f"
+        },
+        {
+          "path": "experiments/06_stage3_e3_e5_fusion/E3/holdout_tied.json",
+          "sha256": "286db935b8f4c6695ddc518969ac27d09a78f313163463e8d836b230d93b5f90"
+        },
+        {
+          "path": "experiments/06_stage3_e3_e5_fusion/E3/prior_holdout.json",
+          "sha256": "b66d6b13db82092263854b4b4b48ec242dadec3fefa1b2f6bef0845e00beee43"
+        }
+      ]
+    },
+    {
+      "id": "F03_dynamics",
+      "kind": "main",
+      "experiments": [
+        "S3-E3-E5",
+        "COMP-56"
+      ],
+      "question": "Does the final network encode and retrieve in causal temporal order?",
+      "sources": [
+        "experiments/06_stage3_e3_e5_fusion/E3/final128_tied.npz",
+        "experiments/06_stage3_e3_e5_fusion/E3/shared128_gate.npz",
+        "experiments/06_stage3_e3_e5_fusion/E3/best.npz",
+        "experiments/06_stage3_e3_e5_fusion/E3/final128_tied.json",
+        "experiments/06_stage3_e3_e5_fusion/E3/shared.py",
+        "experiments/06_stage3_e3_e5_fusion/E3/run.py",
+        "experiments/06_stage3_e3_e5_fusion/fusion.py",
+        "experiments/06_stage3_e3_e5_fusion/compression/train.py",
+        "experiments/06_stage3_e3_e5_fusion/compression/students.npz",
+        "experiments/06_stage3_e3_e5_fusion/compression/source/R4_EI_integrated_rerun.ipynb",
+        "experiments/06_stage3_e3_e5_fusion/compression/source/decompression_weights.npz",
+        "experiments/06_stage3_e3_e5_fusion/E2_candidate.npz"
+      ],
+      "reason": "Actual forward replay, aligned traces and readout probability; representative condition fixed before plotting (L0,D+1,S2).",
+      "caveat": "Recomputed from checkpoint, not newly trained; Y is observer, no causal feedback; retrieval cue lasts 16 units in archived implementation.",
+      "files": [
+        {
+          "path": "main/F03_dynamics.png",
+          "sha256": "1144385b4486b44af91f831995c3391e613a43a2251106d2dfb8b2b914e94305",
+          "bytes": 355556
+        },
+        {
+          "path": "main/F03_dynamics.svg",
+          "sha256": "525bee91366cb12f699392b53a24e02dc1443e7527e7504086bdc5638b922b63",
+          "bytes": 68431
+        },
+        {
+          "path": "main/F03_dynamics.pdf",
+          "sha256": "09a281ae5503d18295592a0e54eea4b6f182570beb22bf259262dcd7134596a7",
+          "bytes": 33664
+        },
+        {
+          "path": "derived/final128_replay.npz",
+          "sha256": "94cfc255df0ed7f20f0031b0e1be4debd7709953fbc3ffcea9046fcf428b9fb7",
+          "bytes": 24155661
+        }
+      ],
+      "source_hashes": [
+        {
+          "path": "experiments/06_stage3_e3_e5_fusion/E2_candidate.npz",
+          "sha256": "3bf8a89bb6570f13a57a3d7aee2aab6fc3b6af0ff15d1f3d6e19f3a03653c871"
+        },
+        {
+          "path": "experiments/06_stage3_e3_e5_fusion/E3/best.npz",
+          "sha256": "2bdfaebfc1c2758102edb0b0c5b4ab1b5ffed737c53ead73d73e7dfeb0d42760"
+        },
+        {
+          "path": "experiments/06_stage3_e3_e5_fusion/E3/final128_tied.json",
+          "sha256": "d7792ffe923fac87a476494ad459a25ac8c2b8820f242700c30a6b077cfee2c5"
+        },
+        {
+          "path": "experiments/06_stage3_e3_e5_fusion/E3/final128_tied.npz",
+          "sha256": "c17eea0538f5d3d2d3c3d827edfcac5c8ced5ac8af156cb03d9dbb9b3239bf0b"
+        },
+        {
+          "path": "experiments/06_stage3_e3_e5_fusion/E3/run.py",
+          "sha256": "9e9cc125cade0f02d815978b26f4c14aa86ed7fb3eca15b5c77cd599d00d9ead"
+        },
+        {
+          "path": "experiments/06_stage3_e3_e5_fusion/E3/shared.py",
+          "sha256": "ebe22f0ebe32dd16d67ce39bae0a014bead525ab4f943888eaf156a8d4c99265"
+        },
+        {
+          "path": "experiments/06_stage3_e3_e5_fusion/E3/shared128_gate.npz",
+          "sha256": "895b72d22404cf6f087b802fa9142eb0dbb854787fcca9f46f2a9a0d0159ab7f"
+        },
+        {
+          "path": "experiments/06_stage3_e3_e5_fusion/compression/source/R4_EI_integrated_rerun.ipynb",
+          "sha256": "853e8d52051a4a9bf79d8077bd7d5c1f970fa809182475df525b20804a9f28e1"
+        },
+        {
+          "path": "experiments/06_stage3_e3_e5_fusion/compression/source/decompression_weights.npz",
+          "sha256": "578d73fb2de51da1000b4c2b2728b3b5a03b3ad41be22e22b01ad2a52c9360bd"
+        },
+        {
+          "path": "experiments/06_stage3_e3_e5_fusion/compression/students.npz",
+          "sha256": "499382708e765a04f4ba2154f1b4eb3afb7e94c6c105613ac3ff054354280873"
+        },
+        {
+          "path": "experiments/06_stage3_e3_e5_fusion/compression/train.py",
+          "sha256": "5405e29e81ec2697f5472bbaa00ac10b65b8eb367db207666ecb5755b18a399c"
+        },
+        {
+          "path": "experiments/06_stage3_e3_e5_fusion/fusion.py",
+          "sha256": "f796220982e0f64a220d6da8fb38009db572ddfd27fd8bfb186a666274fff39d"
+        }
+      ]
+    },
+    {
+      "id": "F04_mechanism",
+      "kind": "main",
+      "experiments": [
+        "S3-ABCD",
+        "S3-B2",
+        "S3-E0-E2",
+        "S3-E3-E5"
+      ],
+      "question": "Are memory states stable, and how does stability change with training?",
+      "sources": [
+        "experiments/02_stage3_abcd_pilot/diagnostics.json",
+        "experiments/02_stage3_abcd_pilot/B_refined_diagnostics.json",
+        "experiments/04_stage3_b2_teacher_guided/out/B2_pre_diag.json",
+        "experiments/04_stage3_b2_teacher_guided/out/B2_joint_diag.json",
+        "experiments/04_stage3_b2_teacher_guided/out/B2P_joint_diag.json",
+        "experiments/04_stage3_b2_teacher_guided/out/C2_joint_diag.json",
+        "experiments/05_stage3_e0_e2_fusion/E2_diagnostics.json",
+        "experiments/06_stage3_e3_e5_fusion/E3/diagnostics132.json",
+        "experiments/06_stage3_e3_e5_fusion/E3/diagnostics128.json",
+        "experiments/04_stage3_b2_teacher_guided/out/B2_pre.json",
+        "experiments/04_stage3_b2_teacher_guided/out/B2_joint.json",
+        "experiments/04_stage3_b2_teacher_guided/out/B2P_joint.json"
+      ],
+      "reason": "Combine root counts, teacher state versus difference fit and replayed PCA/eigenspectrum/recovery; distinct diagnostic definitions labelled.",
+      "caveat": "Finite root searches; PCA is not proof of stability. Recovery replay uses 24 perturbations, archived 576-pair test reported separately.",
+      "files": [
+        {
+          "path": "main/F04_mechanism.png",
+          "sha256": "0d682ca50946655df182ff1735486e9ed910cc954d85bfd0452d3b55d1c725da",
+          "bytes": 519550
+        },
+        {
+          "path": "main/F04_mechanism.svg",
+          "sha256": "6c87e2c7b920c654235f07171e9048b30908219227b93f2f59864b9818ad350d",
+          "bytes": 92593
+        },
+        {
+          "path": "main/F04_mechanism.pdf",
+          "sha256": "7da02bbc71971616b197d29c1715bdd71d25ee17b0740cb98916f8139ca0ebc1",
+          "bytes": 39642
+        },
+        {
+          "path": "derived/final128_replay.npz",
+          "sha256": "94cfc255df0ed7f20f0031b0e1be4debd7709953fbc3ffcea9046fcf428b9fb7",
+          "bytes": 24155661
+        }
+      ],
+      "source_hashes": [
+        {
+          "path": "experiments/02_stage3_abcd_pilot/B_refined_diagnostics.json",
+          "sha256": "276ab463e4ec5a91c51125540f7e5aa10a8628aa62f3f75cb5869707e5984f52"
+        },
+        {
+          "path": "experiments/02_stage3_abcd_pilot/diagnostics.json",
+          "sha256": "2a4eba8192c1c22f65e7e2893566a7724d418c95563e927b0ae8da32ce3b0afa"
+        },
+        {
+          "path": "experiments/04_stage3_b2_teacher_guided/out/B2P_joint.json",
+          "sha256": "1ec6d054d24cd7506a13fc557b5107eb57159c85d422bc49d11e9e9a910423c9"
+        },
+        {
+          "path": "experiments/04_stage3_b2_teacher_guided/out/B2P_joint_diag.json",
+          "sha256": "0ccabbc3400199b001e4a5bc4e137b7d23da72787ff29397745321ec99cd98f6"
+        },
+        {
+          "path": "experiments/04_stage3_b2_teacher_guided/out/B2_joint.json",
+          "sha256": "cf1fe71e0e9bb1edb5a80610e22dd4047c7d9cfe81039ad732742c889885806a"
+        },
+        {
+          "path": "experiments/04_stage3_b2_teacher_guided/out/B2_joint_diag.json",
+          "sha256": "b01c828124081b564c87ff351096c9542541990ea9cdec110145e60d3f5f16fe"
+        },
+        {
+          "path": "experiments/04_stage3_b2_teacher_guided/out/B2_pre.json",
+          "sha256": "446607d94b28d01ec1794a1acc2f1795afd9e2994b17f5945b12d492f61b2f8d"
+        },
+        {
+          "path": "experiments/04_stage3_b2_teacher_guided/out/B2_pre_diag.json",
+          "sha256": "30088bb1fe8f64fcc84fafb792d3ee794fec89039602298de08ad03e4201f479"
+        },
+        {
+          "path": "experiments/04_stage3_b2_teacher_guided/out/C2_joint_diag.json",
+          "sha256": "34775328fd394f9f68f5446b6eb01dd2860b64b0f7555b97dbb20eb2ad77fd76"
+        },
+        {
+          "path": "experiments/05_stage3_e0_e2_fusion/E2_diagnostics.json",
+          "sha256": "78728275bcaed0cd5025200e73a9cddbf96feba01e9b50ab95d4d7b2e149f72f"
+        },
+        {
+          "path": "experiments/06_stage3_e3_e5_fusion/E2_candidate.npz",
+          "sha256": "3bf8a89bb6570f13a57a3d7aee2aab6fc3b6af0ff15d1f3d6e19f3a03653c871"
+        },
+        {
+          "path": "experiments/06_stage3_e3_e5_fusion/E3/best.npz",
+          "sha256": "2bdfaebfc1c2758102edb0b0c5b4ab1b5ffed737c53ead73d73e7dfeb0d42760"
+        },
+        {
+          "path": "experiments/06_stage3_e3_e5_fusion/E3/diagnostics128.json",
+          "sha256": "f56291f713e565902b029c03895585df6f094b5fdba17b1153a7bbae9acc6549"
+        },
+        {
+          "path": "experiments/06_stage3_e3_e5_fusion/E3/diagnostics132.json",
+          "sha256": "33e8b43fe2b8bb565b0443523b7804c2003e578b11a84fb46f2670b38e4f9e05"
+        },
+        {
+          "path": "experiments/06_stage3_e3_e5_fusion/E3/final128_tied.json",
+          "sha256": "d7792ffe923fac87a476494ad459a25ac8c2b8820f242700c30a6b077cfee2c5"
+        },
+        {
+          "path": "experiments/06_stage3_e3_e5_fusion/E3/final128_tied.npz",
+          "sha256": "c17eea0538f5d3d2d3c3d827edfcac5c8ced5ac8af156cb03d9dbb9b3239bf0b"
+        },
+        {
+          "path": "experiments/06_stage3_e3_e5_fusion/E3/run.py",
+          "sha256": "9e9cc125cade0f02d815978b26f4c14aa86ed7fb3eca15b5c77cd599d00d9ead"
+        },
+        {
+          "path": "experiments/06_stage3_e3_e5_fusion/E3/shared.py",
+          "sha256": "ebe22f0ebe32dd16d67ce39bae0a014bead525ab4f943888eaf156a8d4c99265"
+        },
+        {
+          "path": "experiments/06_stage3_e3_e5_fusion/E3/shared128_gate.npz",
+          "sha256": "895b72d22404cf6f087b802fa9142eb0dbb854787fcca9f46f2a9a0d0159ab7f"
+        },
+        {
+          "path": "experiments/06_stage3_e3_e5_fusion/compression/source/R4_EI_integrated_rerun.ipynb",
+          "sha256": "853e8d52051a4a9bf79d8077bd7d5c1f970fa809182475df525b20804a9f28e1"
+        },
+        {
+          "path": "experiments/06_stage3_e3_e5_fusion/compression/source/decompression_weights.npz",
+          "sha256": "578d73fb2de51da1000b4c2b2728b3b5a03b3ad41be22e22b01ad2a52c9360bd"
+        },
+        {
+          "path": "experiments/06_stage3_e3_e5_fusion/compression/students.npz",
+          "sha256": "499382708e765a04f4ba2154f1b4eb3afb7e94c6c105613ac3ff054354280873"
+        },
+        {
+          "path": "experiments/06_stage3_e3_e5_fusion/compression/train.py",
+          "sha256": "5405e29e81ec2697f5472bbaa00ac10b65b8eb367db207666ecb5755b18a399c"
+        },
+        {
+          "path": "experiments/06_stage3_e3_e5_fusion/fusion.py",
+          "sha256": "f796220982e0f64a220d6da8fb38009db572ddfd27fd8bfb186a666274fff39d"
+        }
+      ]
+    },
+    {
+      "id": "F05_resource_causality",
+      "kind": "main",
+      "experiments": [
+        "S3-E0-E2",
+        "S3-E3-E5"
+      ],
+      "question": "Which resource merges survive and what do shared rules do?",
+      "sources": [
+        "experiments/06_stage3_e3_e5_fusion/E3/results.json",
+        "experiments/06_stage3_e3_e5_fusion/E3/deeper.json",
+        "experiments/06_stage3_e3_e5_fusion/E3/shared_scan.json",
+        "experiments/06_stage3_e3_e5_fusion/E3/diagnostics128.json",
+        "experiments/06_stage3_e3_e5_fusion/E3/final128_tied.json",
+        "experiments/05_stage3_e0_e2_fusion/E2_diagnostics.json"
+      ],
+      "reason": "Candidate size vs internal success, compact intervention matrix and counterfactual table; preserves failure cases.",
+      "caveat": "Failed sizes are direct fusion screens, not fully optimized. Shared D/S constructed; persistent modulation differs from original retirement.",
+      "files": [
+        {
+          "path": "main/F05_resource_causality.png",
+          "sha256": "9fe66815f08184361cfba7f5b5b02684c83497b7434be9b63a32ba42c49ffa69",
+          "bytes": 238459
+        },
+        {
+          "path": "main/F05_resource_causality.svg",
+          "sha256": "023069e3b58d373ed2a241c5ad23ee77d96eed161ebcc8ae05e5a7ac0a7aa498",
+          "bytes": 33673
+        },
+        {
+          "path": "main/F05_resource_causality.pdf",
+          "sha256": "c54d8ed627ac433e221a6b3ef0cfa697104461dfe387caec3b93e2559f4304b2",
+          "bytes": 27221
+        }
+      ],
+      "source_hashes": [
+        {
+          "path": "experiments/05_stage3_e0_e2_fusion/E2_diagnostics.json",
+          "sha256": "78728275bcaed0cd5025200e73a9cddbf96feba01e9b50ab95d4d7b2e149f72f"
+        },
+        {
+          "path": "experiments/06_stage3_e3_e5_fusion/E3/deeper.json",
+          "sha256": "6fda0f2928ecaee792c33c209ee77fc8cda808ed0e5cab0037a9a95c2cb95033"
+        },
+        {
+          "path": "experiments/06_stage3_e3_e5_fusion/E3/diagnostics128.json",
+          "sha256": "f56291f713e565902b029c03895585df6f094b5fdba17b1153a7bbae9acc6549"
+        },
+        {
+          "path": "experiments/06_stage3_e3_e5_fusion/E3/final128_tied.json",
+          "sha256": "d7792ffe923fac87a476494ad459a25ac8c2b8820f242700c30a6b077cfee2c5"
+        },
+        {
+          "path": "experiments/06_stage3_e3_e5_fusion/E3/results.json",
+          "sha256": "331b210561b78a5d97807fcbec9c7f7f110d7c96e1abc33213a2783c5429b8cd"
+        },
+        {
+          "path": "experiments/06_stage3_e3_e5_fusion/E3/shared_scan.json",
+          "sha256": "203015e455b778cab566c4da7502c9a5f8d179b8fc6d454c44dd5869936d819c"
+        }
+      ]
+    },
+    {
+      "id": "S01_teacher",
+      "kind": "supplementary",
+      "experiments": [
+        "FF-TEACHER"
+      ],
+      "question": "Do teacher variants preserve function and respond to inhibition perturbation?",
+      "sources": [
+        "experiments/00_fullforce_teacher/R4_EI_fullforce_clean.ipynb"
+      ],
+      "reason": "Parse archived notebook output, compare parameter response and weight errors; identical curves collapsed.",
+      "caveat": "Stored notebook outputs, not a rerun; partial Dale constraint; not exhaustive stability census.",
+      "files": [
+        {
+          "path": "supplementary/S01_teacher.png",
+          "sha256": "481b1cfabc32781ef62be6e09bb6e0e5b79cd387ab81676fa6c9e95bad91037b",
+          "bytes": 200857
+        },
+        {
+          "path": "supplementary/S01_teacher.svg",
+          "sha256": "d4e170a96527ef4375259f612559545d7c5d25d4a1a13f72aebf0cadcfc409b3",
+          "bytes": 27453
+        },
+        {
+          "path": "supplementary/S01_teacher.pdf",
+          "sha256": "4d0f23de26a086b5631980d9cdcb78bb8ac236075c37f61b0fc5b3cbd43dd756",
+          "bytes": 24397
+        }
+      ],
+      "source_hashes": [
+        {
+          "path": "experiments/00_fullforce_teacher/R4_EI_fullforce_clean.ipynb",
+          "sha256": "778cb4146623cc72253c7179a0823c408258d7574155101d6a544af4bad2c8f9"
+        }
+      ]
+    },
+    {
+      "id": "S02_compression",
+      "kind": "supplementary",
+      "experiments": [
+        "COMP-56"
+      ],
+      "question": "Which compression variants recover and where does learning fail?",
+      "sources": [
+        "experiments/01_compression/results.json",
+        "experiments/01_compression/student_training.csv",
+        "experiments/01_compression/bptt_training.csv",
+        "experiments/01_compression/search_LDS.csv",
+        "experiments/01_compression/basin_validation_search.csv"
+      ],
+      "reason": "Parameter sensitivity, convergence and exploratory failure; simple success counts in table.",
+      "caveat": "Parameter grid is not a random sample; BPTT pilots and balanced interrupted runs not conflated.",
+      "files": [
+        {
+          "path": "supplementary/S02_compression.png",
+          "sha256": "2db8db7844b6aa51a7fd76ad23c8466ec8c7c2f9e6b6b4f1db925c0df8a4d78b",
+          "bytes": 310430
+        },
+        {
+          "path": "supplementary/S02_compression.svg",
+          "sha256": "1b9f12592a3df904d4e5dd14e3c9412c619cdcef93a5195f136524f0de99fe01",
+          "bytes": 45830
+        },
+        {
+          "path": "supplementary/S02_compression.pdf",
+          "sha256": "00bee636be413d6ea04f78a38e7e3f51bf705484ceb62aa8bc8355271406a128",
+          "bytes": 28522
+        }
+      ],
+      "source_hashes": [
+        {
+          "path": "experiments/01_compression/basin_validation_search.csv",
+          "sha256": "18f54c745ce0dc8b1b661aa88e98350006d66e4a1474ebb7a698a1335df7a40e"
+        },
+        {
+          "path": "experiments/01_compression/bptt_training.csv",
+          "sha256": "5ef92c5947a7164bc8677d0f5ea88e0db82ac55fe9317498b73d411593d44523"
+        },
+        {
+          "path": "experiments/01_compression/results.json",
+          "sha256": "efe3d5b1ed5bbfb0e1eee07fbdf89f06930b36521a6e33a0baa0741b72859a09"
+        },
+        {
+          "path": "experiments/01_compression/search_LDS.csv",
+          "sha256": "eadf50baab77ef4b2457361fb6c57f5430e116774371e42fc62e04da85e73b38"
+        },
+        {
+          "path": "experiments/01_compression/student_training.csv",
+          "sha256": "385913843def7d5c04223ed32c017deec93b2acd75782cf6a931301e2f9d9dda"
+        }
+      ]
+    },
+    {
+      "id": "T01_task_metrics",
+      "kind": "table",
+      "experiments": [
+        "FF-TEACHER",
+        "COMP-56",
+        "S3-ABCD",
+        "S3-INTERLEAVED",
+        "S3-B2",
+        "S3-E0-E2",
+        "S3-E3-E5"
+      ],
+      "question": "What are the exact observed task counts?",
+      "sources": [
+        "experiments/00_fullforce_teacher/R4_EI_fullforce_clean.ipynb",
+        "experiments/01_compression/results.json",
+        "experiments/02_stage3_abcd_pilot/a_results.json",
+        "experiments/02_stage3_abcd_pilot/B_refined_results.json",
+        "experiments/02_stage3_abcd_pilot/B_results.json",
+        "experiments/02_stage3_abcd_pilot/C_results.json",
+        "experiments/02_stage3_abcd_pilot/D_results.json",
+        "experiments/03_stage3_interleaved_holdout/results/C1_fold0_seed42.json",
+        "experiments/03_stage3_interleaved_holdout/results/C1_fold1_seed42.json",
+        "experiments/03_stage3_interleaved_holdout/results/C1_fold2_seed42.json",
+        "experiments/03_stage3_interleaved_holdout/results/C1_fold3_seed42.json",
+        "experiments/03_stage3_interleaved_holdout/results/C1_fold4_seed42.json",
+        "experiments/03_stage3_interleaved_holdout/results/C1_fold5_seed42.json",
+        "experiments/03_stage3_interleaved_holdout/results/C2_fold0_seed42.json",
+        "experiments/03_stage3_interleaved_holdout/results/C2_fold1_seed42.json",
+        "experiments/03_stage3_interleaved_holdout/results/C2_fold2_seed42.json",
+        "experiments/03_stage3_interleaved_holdout/results/C2_fold3_seed42.json",
+        "experiments/03_stage3_interleaved_holdout/results/C2_fold4_seed42.json",
+        "experiments/03_stage3_interleaved_holdout/results/C2_fold5_seed42.json",
+        "experiments/03_stage3_interleaved_holdout/results/large_staged_fold0.json",
+        "experiments/03_stage3_interleaved_holdout/results/large_staged_fold1.json",
+        "experiments/03_stage3_interleaved_holdout/results/large_staged_fold2.json",
+        "experiments/03_stage3_interleaved_holdout/results/large_control_fold0.json",
+        "experiments/04_stage3_b2_teacher_guided/out/B2_pre.json",
+        "experiments/04_stage3_b2_teacher_guided/out/B2_joint.json",
+        "experiments/04_stage3_b2_teacher_guided/out/B2P_joint.json",
+        "experiments/04_stage3_b2_teacher_guided/out/C2_joint.json",
+        "experiments/05_stage3_e0_e2_fusion/E2_results.json",
+        "experiments/05_stage3_e0_e2_fusion/E2_diagnostics.json",
+        "experiments/06_stage3_e3_e5_fusion/E3/final.json",
+        "experiments/06_stage3_e3_e5_fusion/E3/final128_tied.json",
+        "experiments/06_stage3_e3_e5_fusion/E3/diagnostics128.json",
+        "experiments/06_stage3_e3_e5_fusion/E3/holdout_readout.json",
+        "experiments/06_stage3_e3_e5_fusion/E3/holdout_tied.json",
+        "experiments/06_stage3_e3_e5_fusion/E3/prior_holdout.json"
+      ],
+      "reason": "Exact n/N and metric definition, not oversized charts.",
+      "caveat": "Different protocols are not interchangeable; no single pooled headline across them.",
+      "files": [
+        {
+          "path": "tables/T01_task_metrics.csv",
+          "sha256": "5459399d4cc97fc48e632652b1d6643a01394cc21cddcbdba3ed886bebb388af",
+          "bytes": 72280
+        }
+      ],
+      "source_hashes": [
+        {
+          "path": "experiments/00_fullforce_teacher/R4_EI_fullforce_clean.ipynb",
+          "sha256": "778cb4146623cc72253c7179a0823c408258d7574155101d6a544af4bad2c8f9"
+        },
+        {
+          "path": "experiments/01_compression/results.json",
+          "sha256": "efe3d5b1ed5bbfb0e1eee07fbdf89f06930b36521a6e33a0baa0741b72859a09"
+        },
+        {
+          "path": "experiments/02_stage3_abcd_pilot/B_refined_results.json",
+          "sha256": "dfcbb83ab346b250ddc28643acbb9b5e943151d520265b12b4bcbde402aa7923"
+        },
+        {
+          "path": "experiments/02_stage3_abcd_pilot/B_results.json",
+          "sha256": "7b402263c8d1230a7e0310bd21c0cf5ee130df2a3d445d310f1fcc57299476c0"
+        },
+        {
+          "path": "experiments/02_stage3_abcd_pilot/C_results.json",
+          "sha256": "3119595a4c50b51824220f815a7df7aeaf07d11ed792d77e1481847389a5b980"
+        },
+        {
+          "path": "experiments/02_stage3_abcd_pilot/D_results.json",
+          "sha256": "bc41c14e36127aca494ea23ee1846bf318f105a405e27278701b0af81add079c"
+        },
+        {
+          "path": "experiments/02_stage3_abcd_pilot/a_results.json",
+          "sha256": "b5d42aedcbc0aefc707449d62f09e309f24f473b45aa39a0e927129e6104633e"
+        },
+        {
+          "path": "experiments/03_stage3_interleaved_holdout/results/C1_fold0_seed42.json",
+          "sha256": "c1e7607bafb48ae26ef7156d2e369fee9f1e9a7e0cc04457053d674ec6402498"
+        },
+        {
+          "path": "experiments/03_stage3_interleaved_holdout/results/C1_fold1_seed42.json",
+          "sha256": "b12af0fcddf7f8b8fe2c516515665f252deced9bd390d3b2a807b9dcb82b6221"
+        },
+        {
+          "path": "experiments/03_stage3_interleaved_holdout/results/C1_fold2_seed42.json",
+          "sha256": "0a65d678a633feeea4f6da79f8bc1775bd531c09e5ff6c9e2931da00308b3391"
+        },
+        {
+          "path": "experiments/03_stage3_interleaved_holdout/results/C1_fold3_seed42.json",
+          "sha256": "241505f412c59d9cbb0e3d9889ee144aaf68f298539f22ccc9a32fbe0b42a29f"
+        },
+        {
+          "path": "experiments/03_stage3_interleaved_holdout/results/C1_fold4_seed42.json",
+          "sha256": "12ee3b5c68594240f71516e4aebc0384cd265d624c887a581470d81cb1b807b1"
+        },
+        {
+          "path": "experiments/03_stage3_interleaved_holdout/results/C1_fold5_seed42.json",
+          "sha256": "b49f02c6ab045f424311859f606b3ac8f8669cc300bf5693090bcc7a720c6a90"
+        },
+        {
+          "path": "experiments/03_stage3_interleaved_holdout/results/C2_fold0_seed42.json",
+          "sha256": "4f4a18e95c0c4ce1e258764cc6b089249145c81721c3825d42f3265a9398918b"
+        },
+        {
+          "path": "experiments/03_stage3_interleaved_holdout/results/C2_fold1_seed42.json",
+          "sha256": "3587b833a9d02f65f902327d7abc1990a12fb641a8beee57219b87312b7ba7ec"
+        },
+        {
+          "path": "experiments/03_stage3_interleaved_holdout/results/C2_fold2_seed42.json",
+          "sha256": "8f72ab4b8bf758740aeceb8e2749c4987bfcc0e8c128c41e77713932d73f4c38"
+        },
+        {
+          "path": "experiments/03_stage3_interleaved_holdout/results/C2_fold3_seed42.json",
+          "sha256": "d794766c849b59f2bbc65cedc4f16d72ea8d93bea5908e1ed7a492135e46afe7"
+        },
+        {
+          "path": "experiments/03_stage3_interleaved_holdout/results/C2_fold4_seed42.json",
+          "sha256": "c7157691a43593d35050cc84dc5584b4653077225d86ac1a9edb8cda5263a9c8"
+        },
+        {
+          "path": "experiments/03_stage3_interleaved_holdout/results/C2_fold5_seed42.json",
+          "sha256": "f053cfdd56215e8594dbda8cf6612214cddb8a1d362bb066b4b308f18dbccf7d"
+        },
+        {
+          "path": "experiments/03_stage3_interleaved_holdout/results/large_control_fold0.json",
+          "sha256": "e40c5070e0aaa9c7036acfd7653e52950a19c0669599027356ec88286cd5991f"
+        },
+        {
+          "path": "experiments/03_stage3_interleaved_holdout/results/large_staged_fold0.json",
+          "sha256": "85fdf45b4a8cac89831d3c4d21a42baee2ff038a520f069f4fe9a49ef8a426de"
+        },
+        {
+          "path": "experiments/03_stage3_interleaved_holdout/results/large_staged_fold1.json",
+          "sha256": "8728bb54a196accbc7083aea343a1a58914a1001930b603cba54f67379312c25"
+        },
+        {
+          "path": "experiments/03_stage3_interleaved_holdout/results/large_staged_fold2.json",
+          "sha256": "e9f54c36b4d59b304bc107a8fa88b7ba7ab2cc15510f3b1718adad606201d1be"
+        },
+        {
+          "path": "experiments/04_stage3_b2_teacher_guided/out/B2P_joint.json",
+          "sha256": "1ec6d054d24cd7506a13fc557b5107eb57159c85d422bc49d11e9e9a910423c9"
+        },
+        {
+          "path": "experiments/04_stage3_b2_teacher_guided/out/B2_joint.json",
+          "sha256": "cf1fe71e0e9bb1edb5a80610e22dd4047c7d9cfe81039ad732742c889885806a"
+        },
+        {
+          "path": "experiments/04_stage3_b2_teacher_guided/out/B2_pre.json",
+          "sha256": "446607d94b28d01ec1794a1acc2f1795afd9e2994b17f5945b12d492f61b2f8d"
+        },
+        {
+          "path": "experiments/04_stage3_b2_teacher_guided/out/C2_joint.json",
+          "sha256": "de60939b0e876e343e052ac60fac7a6a68db8ceaafcd23ee5b937447c635ba66"
+        },
+        {
+          "path": "experiments/05_stage3_e0_e2_fusion/E2_diagnostics.json",
+          "sha256": "78728275bcaed0cd5025200e73a9cddbf96feba01e9b50ab95d4d7b2e149f72f"
+        },
+        {
+          "path": "experiments/05_stage3_e0_e2_fusion/E2_results.json",
+          "sha256": "ffa4d7be2d6efb77ced8d9c65a1bf90eecf4175e0a3b105cdd46f6c4b1d983eb"
+        },
+        {
+          "path": "experiments/06_stage3_e3_e5_fusion/E3/diagnostics128.json",
+          "sha256": "f56291f713e565902b029c03895585df6f094b5fdba17b1153a7bbae9acc6549"
+        },
+        {
+          "path": "experiments/06_stage3_e3_e5_fusion/E3/final.json",
+          "sha256": "ee07b670579d1d00606521e948b31720627fba889a301caa00684ff13f6f4f9f"
+        },
+        {
+          "path": "experiments/06_stage3_e3_e5_fusion/E3/final128_tied.json",
+          "sha256": "d7792ffe923fac87a476494ad459a25ac8c2b8820f242700c30a6b077cfee2c5"
+        },
+        {
+          "path": "experiments/06_stage3_e3_e5_fusion/E3/holdout_readout.json",
+          "sha256": "d67efcd405de6c82ecdcac0ee9f491e20a4d63dac47c8b1df8417112888e800f"
+        },
+        {
+          "path": "experiments/06_stage3_e3_e5_fusion/E3/holdout_tied.json",
+          "sha256": "286db935b8f4c6695ddc518969ac27d09a78f313163463e8d836b230d93b5f90"
+        },
+        {
+          "path": "experiments/06_stage3_e3_e5_fusion/E3/prior_holdout.json",
+          "sha256": "b66d6b13db82092263854b4b4b48ec242dadec3fefa1b2f6bef0845e00beee43"
+        }
+      ]
+    }
+  ],
+  "note": "Archive immutable; replay is new evaluation, not training. No statistical inference implied."
+}

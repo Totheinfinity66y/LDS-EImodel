@@ -1,0 +1,143 @@
+{
+  "tests": {
+    "standard": {
+      "n": 24,
+      "staged": 24,
+      "exact": 24,
+      "timing": 24,
+      "early": 24,
+      "comp": 24,
+      "comp_after": 24,
+      "pre": 8.737390503482122e-05
+    },
+    "jitter": {
+      "n": 240,
+      "staged": 240,
+      "exact": 240,
+      "timing": 240,
+      "early": 240,
+      "comp": 240,
+      "comp_after": 240,
+      "pre": 8.81661169457436e-05
+    },
+    "long": {
+      "n": 24,
+      "staged": 24,
+      "exact": 24,
+      "timing": 24,
+      "early": 24,
+      "comp": 24,
+      "comp_after": 24,
+      "pre": 8.737390503482122e-05
+    },
+    "ind": {
+      "n": 24,
+      "staged": 24,
+      "exact": 24,
+      "timing": 24,
+      "early": 24,
+      "comp": 24,
+      "comp_after": 24,
+      "pre": 0
+    },
+    "pert": {
+      "n": 96,
+      "staged": 96,
+      "exact": 96,
+      "timing": 96,
+      "early": 96,
+      "comp": 96,
+      "comp_after": 96,
+      "pre": 8.805623465165478e-05
+    }
+  },
+  "roots": {
+    "correct_stable": 24,
+    "max_residual": 5.408107449693554e-13,
+    "max_real_eigenvalue": -0.09461936614245448,
+    "min_distance": 0.997533506814712
+  },
+  "recovery": {
+    "correct": 576,
+    "total": 576,
+    "within_1e-3": 576
+  },
+  "disconnect": {
+    "D_channels": {
+      "n": 24,
+      "staged": 0,
+      "exact": 0,
+      "timing": 0,
+      "early": 0,
+      "comp": 24,
+      "comp_after": 24
+    },
+    "S_channels": {
+      "n": 24,
+      "staged": 0,
+      "exact": 0,
+      "timing": 0,
+      "early": 0,
+      "comp": 24,
+      "comp_after": 24
+    },
+    "all_rules": {
+      "n": 24,
+      "staged": 0,
+      "exact": 0,
+      "timing": 0,
+      "early": 0,
+      "comp": 24,
+      "comp_after": 24
+    },
+    "control_C_inhibitory": {
+      "n": 24,
+      "staged": 24,
+      "exact": 24,
+      "timing": 24,
+      "early": 24,
+      "comp": 24,
+      "comp_after": 24
+    }
+  },
+  "counterfactual": {
+    "reverse_D": {
+      "correct": 24,
+      "total": 24,
+      "original_memory_correct": 24,
+      "original_seq_correct": 0
+    },
+    "flip_S": {
+      "correct": 24,
+      "total": 24,
+      "original_memory_correct": 24,
+      "original_seq_correct": 0
+    }
+  },
+  "encoding_lesion": {
+    "D_cells": {
+      "LDS_correct": 0,
+      "factor_correct": [
+        24,
+        12,
+        12
+      ]
+    },
+    "S_cells": {
+      "LDS_correct": 0,
+      "factor_correct": [
+        24,
+        24,
+        12
+      ]
+    },
+    "control_E": {
+      "LDS_correct": 20,
+      "factor_correct": [
+        24,
+        22,
+        22
+      ]
+    }
+  }
+}
