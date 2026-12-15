@@ -1,1 +1,1 @@
-"""Fixed, untrained E/I decompression from explicitly supplied L/D/S currents."""
+"""Canonical 136-state Stage I handcrafted teacher."""
