@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "assets": [
+    {
+      "name": "compression_teacher.npz",
+      "path": "data/canonical/compression_teacher.npz",
+      "source_path": "experiments/01_compression/teacher.npz",
+      "sha256": "fe18e52944b3dbdd0fa83204c4951265d14af5cda4110657757d3f1c1900b682",
+      "size_bytes": 3297542
+    },
+    {
+      "name": "compression_students.npz",
+      "path": "data/canonical/compression_students.npz",
+      "source_path": "experiments/01_compression/students.npz",
+      "sha256": "499382708e765a04f4ba2154f1b4eb3afb7e94c6c105613ac3ff054354280873",
+      "size_bytes": 119476
+    },
+    {
+      "name": "decompression_teacher_weights.npz",
+      "path": "data/canonical/decompression_teacher_weights.npz",
+      "source_path": "experiments/01_compression/source/decompression_weights.npz",
+      "sha256": "578d73fb2de51da1000b4c2b2728b3b5a03b3ad41be22e22b01ad2a52c9360bd",
+      "size_bytes": 386888
+    },
+    {
+      "name": "stage3_teacher_trajectories.npz",
+      "path": "data/canonical/stage3_teacher_trajectories.npz",
+      "source_path": "experiments/02_stage3_abcd_pilot/teachers.npz",
+      "sha256": "54d3ef05ac7a615d9e2b484edeb93cdd0f6fb692467181fdd36be2e459776bae",
+      "size_bytes": 11463730
+    },
+    {
+      "name": "compression_teacher_perturbation_trajectories.npz",
+      "path": "data/canonical/compression_teacher_perturbation_trajectories.npz",
+      "source_path": "experiments/04_stage3_b2_teacher_guided/out/teacher_perturb.npz",
+      "sha256": "fd6b38678a40bd43bcdc69bd889ebac5732eb77a1a2616d297690159831311f4",
+      "size_bytes": 949254
+    }
+  ]
+}

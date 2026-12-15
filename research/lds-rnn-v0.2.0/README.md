@@ -2,6 +2,13 @@
 
 This directory is an **incremental public results index**, separate from the older handcrafted E/I project at the repository root. It includes archived aggregate measurements and a newly rendered compact summary; it is not yet the full research archive.
 
+## Stage-by-stage navigation
+
+- [Stage I — decompression](experiments/00_fullforce_teacher/README.md)
+- [Stage II — compression](experiments/01_compression/README.md)
+- [Stage III — integration and neuron reduction](experiments/06_stage3_e3_e5_fusion/README.md)
+- [Publication coverage audit](docs/PUBLICATION_COVERAGE.md)
+
 ## Evidence and data
 
 - [Historical experiment summary](results/experiment_summary.csv): seven experiment groups, including unsuccessful and interrupted training.

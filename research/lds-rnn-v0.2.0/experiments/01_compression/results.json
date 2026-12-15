@@ -1,0 +1,567 @@
+{
+  "Teacher": {
+    "standard": 24,
+    "causal": [
+      24,
+      24,
+      24
+    ],
+    "premature": [
+      0,
+      0,
+      0
+    ],
+    "jitter": 240,
+    "jitter_causal": [
+      240,
+      240,
+      240
+    ],
+    "jitter_premature": [
+      0,
+      0,
+      0
+    ],
+    "stable_roots": 24,
+    "max_residual": 4.4408920985006264e-17,
+    "worst_alpha": -0.19999999999999932,
+    "long_delay": 24,
+    "basin": [
+      480,
+      480,
+      261,
+      6
+    ],
+    "weight_error": 0.0,
+    "dale_violations": 0,
+    "extra_edges_01": 0,
+    "rmse": 0.0,
+    "partial_stable_unique": 63,
+    "prefix": [
+      [
+        24,
+        0
+      ],
+      [
+        24,
+        0
+      ],
+      [
+        24,
+        0
+      ]
+    ]
+  },
+  "trajectory_only": {
+    "standard": 24,
+    "causal": [
+      24,
+      24,
+      24
+    ],
+    "premature": [
+      0,
+      0,
+      0
+    ],
+    "jitter": 240,
+    "jitter_causal": [
+      240,
+      240,
+      240
+    ],
+    "jitter_premature": [
+      0,
+      0,
+      0
+    ],
+    "stable_roots": 24,
+    "max_residual": 4.4408920985006264e-17,
+    "worst_alpha": -0.19999999999999923,
+    "long_delay": 24,
+    "basin": [
+      480,
+      480,
+      263,
+      6
+    ],
+    "weight_error": 0.0010430459022774982,
+    "dale_violations": 1785,
+    "extra_edges_01": 0,
+    "rmse": 4.142663399224039e-06
+  },
+  "unconstrained": {
+    "standard": 24,
+    "causal": [
+      24,
+      24,
+      24
+    ],
+    "premature": [
+      0,
+      0,
+      0
+    ],
+    "jitter": 240,
+    "jitter_causal": [
+      240,
+      240,
+      240
+    ],
+    "jitter_premature": [
+      0,
+      0,
+      0
+    ],
+    "stable_roots": 24,
+    "max_residual": 4.4408920985006264e-17,
+    "worst_alpha": -0.1999999999999995,
+    "long_delay": 24,
+    "basin": [
+      480,
+      480,
+      262,
+      6
+    ],
+    "weight_error": 0.0003319469044920079,
+    "dale_violations": 2453,
+    "extra_edges_01": 0,
+    "rmse": 5.149123898912993e-06
+  },
+  "Dale": {
+    "standard": 24,
+    "causal": [
+      24,
+      24,
+      24
+    ],
+    "premature": [
+      0,
+      0,
+      0
+    ],
+    "jitter": 240,
+    "jitter_causal": [
+      240,
+      240,
+      240
+    ],
+    "jitter_premature": [
+      0,
+      0,
+      0
+    ],
+    "stable_roots": 24,
+    "max_residual": 4.4408920985006264e-17,
+    "worst_alpha": -0.19999999999999915,
+    "long_delay": 24,
+    "basin": [
+      480,
+      480,
+      262,
+      6
+    ],
+    "weight_error": 0.0004059285776567652,
+    "dale_violations": 0,
+    "extra_edges_01": 0,
+    "rmse": 6.526480694818757e-06,
+    "partial_stable_unique": 63,
+    "prefix": [
+      [
+        24,
+        0
+      ],
+      [
+        24,
+        0
+      ],
+      [
+        24,
+        0
+      ]
+    ]
+  },
+  "raw_direct": [
+    [
+      1,
+      1.5,
+      0
+    ],
+    [
+      1,
+      2.0,
+      24
+    ],
+    [
+      1,
+      2.5,
+      24
+    ],
+    [
+      1,
+      3.0,
+      24
+    ],
+    [
+      2,
+      1.5,
+      0
+    ],
+    [
+      2,
+      2.0,
+      24
+    ],
+    [
+      2,
+      2.5,
+      24
+    ],
+    [
+      2,
+      3.0,
+      24
+    ],
+    [
+      4,
+      1.5,
+      24
+    ],
+    [
+      4,
+      2.0,
+      24
+    ],
+    [
+      4,
+      2.5,
+      24
+    ],
+    [
+      4,
+      3.0,
+      24
+    ],
+    [
+      8,
+      1.5,
+      24
+    ],
+    [
+      8,
+      2.0,
+      24
+    ],
+    [
+      8,
+      2.5,
+      24
+    ],
+    [
+      8,
+      3.0,
+      24
+    ]
+  ],
+  "raw_winner_sequences": [
+    [
+      0,
+      4,
+      3
+    ],
+    [
+      0,
+      3,
+      2
+    ],
+    [
+      0,
+      2,
+      3
+    ],
+    [
+      0,
+      3,
+      4
+    ],
+    [
+      1,
+      5,
+      4
+    ],
+    [
+      1,
+      4,
+      3
+    ],
+    [
+      1,
+      3,
+      4
+    ],
+    [
+      1,
+      4,
+      5
+    ],
+    [
+      2,
+      0,
+      5
+    ],
+    [
+      2,
+      5,
+      4
+    ],
+    [
+      2,
+      4,
+      5
+    ],
+    [
+      2,
+      5,
+      0
+    ],
+    [
+      3,
+      1,
+      0
+    ],
+    [
+      3,
+      0,
+      5
+    ],
+    [
+      3,
+      5,
+      0
+    ],
+    [
+      3,
+      0,
+      1
+    ],
+    [
+      4,
+      2,
+      1
+    ],
+    [
+      4,
+      1,
+      0
+    ],
+    [
+      4,
+      0,
+      1
+    ],
+    [
+      4,
+      1,
+      2
+    ],
+    [
+      5,
+      3,
+      2
+    ],
+    [
+      5,
+      2,
+      1
+    ],
+    [
+      5,
+      1,
+      2
+    ],
+    [
+      5,
+      2,
+      3
+    ]
+  ],
+  "raw_winner_exact": 0,
+  "raw_cue_tests": [
+    {
+      "duration": 16,
+      "amplitude": 11,
+      "decomp_correct": 24,
+      "compression_at_end": 24,
+      "compression_after_withdrawal": 24,
+      "stable_correct_roots": 24
+    },
+    {
+      "duration": 14,
+      "amplitude": 10,
+      "decomp_correct": 24,
+      "compression_at_end": 24,
+      "compression_after_withdrawal": 24,
+      "stable_correct_roots": 24
+    },
+    {
+      "duration": 13.6,
+      "amplitude": 11.2,
+      "decomp_correct": 24,
+      "compression_at_end": 24,
+      "compression_after_withdrawal": 24,
+      "stable_correct_roots": 24
+    },
+    {
+      "duration": 15.2,
+      "amplitude": 10.2,
+      "decomp_correct": 24,
+      "compression_at_end": 24,
+      "compression_after_withdrawal": 24,
+      "stable_correct_roots": 24
+    },
+    {
+      "duration": 12,
+      "amplitude": 12,
+      "decomp_correct": 24,
+      "compression_at_end": 24,
+      "compression_after_withdrawal": 24,
+      "stable_correct_roots": 24
+    },
+    {
+      "duration": 18,
+      "amplitude": 12,
+      "decomp_correct": 24,
+      "compression_at_end": 24,
+      "compression_after_withdrawal": 24,
+      "stable_correct_roots": 24
+    }
+  ],
+  "raw_prefix": [
+    {
+      "stage": 1,
+      "L": 24,
+      "LD": 0,
+      "LDS": 0,
+      "D_active": 0,
+      "S_active": 0
+    },
+    {
+      "stage": 2,
+      "L": 24,
+      "LD": 0,
+      "LDS": 0,
+      "D_active": 0,
+      "S_active": 0
+    },
+    {
+      "stage": 3,
+      "L": 24,
+      "LD": 24,
+      "LDS": 0,
+      "D_active": 24,
+      "S_active": 0
+    },
+    {
+      "stage": 4,
+      "L": 24,
+      "LD": 24,
+      "LDS": 24,
+      "D_active": 24,
+      "S_active": 24
+    }
+  ],
+  "order_tests": [
+    {
+      "name": "reverse",
+      "original_correct": 0,
+      "legal": 24,
+      "legal_correct": 24,
+      "complete": 24
+    },
+    {
+      "name": "swap12",
+      "original_correct": 0,
+      "legal": 0,
+      "legal_correct": 0,
+      "complete": 12
+    },
+    {
+      "name": "swap23",
+      "original_correct": 0,
+      "legal": 0,
+      "legal_correct": 0,
+      "complete": 12
+    },
+    {
+      "name": "swap34",
+      "original_correct": 12,
+      "legal": 0,
+      "legal_correct": 0,
+      "complete": 24
+    }
+  ],
+  "mixed_challenge": {
+    "Teacher": {
+      "total": 84,
+      "multi_terminal": 0,
+      "complete_terminal": 0,
+      "stable_multi_root": 0,
+      "stable_root": 84
+    },
+    "Dale": {
+      "total": 84,
+      "multi_terminal": 0,
+      "complete_terminal": 0,
+      "stable_multi_root": 0,
+      "stable_root": 84
+    }
+  },
+  "geometry": {
+    "L_pct": 45.454623084498984,
+    "D_pct": 27.27267599833557,
+    "S_pct": 27.2726730254581,
+    "interaction_pct": 2.789170733077119e-05
+  },
+  "bptt_pilot": {
+    "task_only": {
+      "standard": 0,
+      "jitter": 0,
+      "L": 1,
+      "LD": 0,
+      "stable_correct_roots": 0,
+      "causal": [
+        [
+          24,
+          0,
+          0
+        ],
+        [
+          0,
+          24,
+          24
+        ]
+      ],
+      "seconds": 7.005697011947632
+    },
+    "task_plus_detector_hints": {
+      "standard": 0,
+      "jitter": 0,
+      "L": 2,
+      "LD": 0,
+      "stable_correct_roots": 0,
+      "causal": [
+        [
+          20,
+          0,
+          0
+        ],
+        [
+          0,
+          20,
+          24
+        ]
+      ],
+      "seconds": 7.117093086242676
+    }
+  }
+}
