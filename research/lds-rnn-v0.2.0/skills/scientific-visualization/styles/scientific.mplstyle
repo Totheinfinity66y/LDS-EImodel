@@ -1,0 +1,25 @@
+font.family: DejaVu Sans
+font.size: 9
+axes.titlesize: 10
+axes.titleweight: medium
+axes.labelsize: 9
+axes.spines.top: False
+axes.spines.right: False
+axes.linewidth: 0.7
+axes.labelcolor: 30343a
+xtick.color: 30343a
+ytick.color: 30343a
+xtick.labelsize: 8
+ytick.labelsize: 8
+xtick.major.width: 0.6
+ytick.major.width: 0.6
+lines.linewidth: 1.65
+lines.markersize: 4
+legend.frameon: False
+legend.fontsize: 8
+figure.facecolor: white
+axes.facecolor: white
+savefig.facecolor: white
+savefig.dpi: 300
+pdf.fonttype: 42
+svg.fonttype: none

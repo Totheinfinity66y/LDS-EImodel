@@ -1,0 +1,1000 @@
+{
+  "schema_version": "1.0",
+  "project": "LDS-EI-RNN working-memory compression/decompression research",
+  "created_at": "2026-12-10",
+  "invariants": [
+    "Rate-based E/I dynamics; no np.clip or equivalent hard state clipping in the archived experiment scripts.",
+    "No central global clock or per-item t_on/t_off scheduler in the intended task; retrieval uses one cue where specified.",
+    "Readout/event timing must be evaluated separately from sequence-content accuracy.",
+    "Keep raw historical outputs immutable; new runs belong under runs/."
+  ],
+  "experiments": [
+    {
+      "id": "FF-TEACHER",
+      "title": "R4 E/I Full-FORCE teacher source",
+      "stage": "teacher_reference",
+      "date": "2026-12-04",
+      "path": "experiments/00_fullforce_teacher",
+      "archive": "archive/source_archives/R4_EI_fullforce_clean.zip",
+      "status": "source_checkpoint_only",
+      "parent": null,
+      "purpose": "Preserve the earlier R4 E/I teacher notebook and checkpoint used as a decompression reference.",
+      "key_results": [
+        "Contains R4_EI_fullforce_clean.ipynb and R4_EI_checkpoint.npz."
+      ],
+      "limitations": [
+        "The archived package is a notebook plus checkpoint, not a fully parameterized command-line reproduction pipeline.",
+        "Notebook execution may require the original Jupyter environment and manually selected cells."
+      ],
+      "required_files": [
+        "R4_EI_fullforce_clean.ipynb",
+        "R4_EI_checkpoint.npz"
+      ],
+      "reproduction": {
+        "mode": "notebook_only",
+        "steps": [],
+        "notes": "Open the notebook and execute its documented cells in order; this is retained as historical teacher provenance."
+      }
+    },
+    {
+      "id": "COMP-56",
+      "title": "56-unit LDS compression attractor model",
+      "stage": "compression_teacher_and_student",
+      "date": "2026-12-06",
+      "path": "experiments/01_compression",
+      "archive": "archive/source_archives/LDS_compression_experiment.zip",
+      "status": "completed_with_exploratory_bptt_runs",
+      "parent": "FF-TEACHER",
+      "purpose": "Build and validate a six-position, factorized LDS compression network and student approximations.",
+      "key_results": [
+        "Teacher: standard 24/24, jitter 240/240, long-delay 24/24; 24 stable roots reported in results.json.",
+        "Dale-constrained student current-matching variant: standard 24/24, jitter 240/240, long-delay 24/24; zero reported Dale violations in the stored summary.",
+        "Partial/factorwise root search reports 63 distinct stable states; this is not an exhaustive attractor census."
+      ],
+      "limitations": [
+        "Two-winner equal-activity challenges lose the conflicted factor rather than resolving to one winner.",
+        "Illegal sequences are not fully rejected.",
+        "BPTT balanced exploratory runs were interrupted; do not treat them as completed results.",
+        "The student is trained with teacher-current supervision, not task-only learning."
+      ],
+      "required_files": [
+        "train.py",
+        "refine.py",
+        "audit.py",
+        "student.py",
+        "extra.py",
+        "results.json",
+        "teacher.npz",
+        "students.npz"
+      ],
+      "reproduction": {
+        "mode": "commands",
+        "clean_before": [
+          "teacher.npz",
+          "students.npz",
+          "results.json",
+          "search_*.csv",
+          "mixed_search.csv",
+          "basin_validation_search.csv",
+          "bptt_training.csv",
+          "bptt_*.npz",
+          "compression_validation.png",
+          "compression_dynamics.png",
+          "student_training.csv"
+        ],
+        "steps": [
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "train.py"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "refine.py"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "audit.py"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "student.py"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "extra.py"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "bptt.py"
+            ],
+            "cwd": "."
+          }
+        ],
+        "notes": "bptt_balanced.py is exploratory and intentionally not included in the default recipe."
+      }
+    },
+    {
+      "id": "S3-ABCD",
+      "title": "Stage III A/B/C/D unified-RNN pilot",
+      "stage": "unified_rnn_pilot",
+      "date": "2026-12-07",
+      "path": "experiments/02_stage3_abcd_pilot",
+      "archive": "archive/source_archives/StageIII_ABCD_pilot.zip",
+      "status": "completed_pilot",
+      "parent": "COMP-56",
+      "purpose": "Compare independent/shared RNN student variants and initial teacher-guided or task-only training strategies.",
+      "key_results": [
+        "A: compression and original staged decompression each pass 24/24 standard, 240/240 jitter, and 24/24 long-delay trials.",
+        "B/C/D are 128-unit compact-time pilots; their stored results are below the later E2/E3 models and are not 100% task solutions.",
+        "B_refined is an extension and not a matched-budget comparison."
+      ],
+      "limitations": [
+        "A and B-D use different event detectors and time protocols.",
+        "All 24 LDS combinations were trained; jitter was held out by trial seed, not by LDS combination.",
+        "Fixed-point search starts from 24 trial endpoints and is not exhaustive.",
+        "The recurrent sign constraint does not establish complete Dale compliance for readout connections."
+      ],
+      "required_files": [
+        "a.py",
+        "unified.py",
+        "diagnose.py",
+        "refine_B.py",
+        "diagnose_refined.py",
+        "teachers.npz",
+        "B_results.json",
+        "C_results.json",
+        "D_results.json"
+      ],
+      "reproduction": {
+        "mode": "commands",
+        "clean_before": [
+          "teachers.npz",
+          "a_results.json",
+          "B_results.json",
+          "C_results.json",
+          "D_results.json",
+          "B_refined_results.json",
+          "B_weights.pt",
+          "C_weights.pt",
+          "D_weights.pt",
+          "B_refined_weights.pt",
+          "diagnostics.json",
+          "B_refined_diagnostics.json"
+        ],
+        "steps": [
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "../a.py"
+            ],
+            "cwd": "compression"
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "unified.py",
+              "B",
+              "800"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "unified.py",
+              "C",
+              "800"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "unified.py",
+              "D",
+              "800"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "diagnose.py"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "refine_B.py"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "diagnose_refined.py"
+            ],
+            "cwd": "."
+          }
+        ],
+        "notes": "The first/ subfolder preserves the earlier weak-initialization run. Reproduction is performed in an isolated copy."
+      }
+    },
+    {
+      "id": "S3-INTERLEAVED",
+      "title": "Task-interleaved training and LDS-combination holdout pilot",
+      "stage": "combination_holdout_pilot",
+      "date": "2026-12-07",
+      "path": "experiments/03_stage3_interleaved_holdout",
+      "archive": "archive/source_archives/StageIII_interleaved_holdout.zip",
+      "status": "partially_completed_protocol",
+      "parent": "S3-ABCD",
+      "purpose": "Evaluate C1/C2 task-interleaved training and a small strict staged-training holdout study.",
+      "key_results": [
+        "C1 and C2: six folds of base training are archived.",
+        "The strict staged follow-up includes folds 0, 1, 2 and one fold-0 control; it is not a complete six-fold staged experiment.",
+        "Held-out LDS combinations are explicitly listed in each JSON result."
+      ],
+      "limitations": [
+        "The strict staged phase was only run for three folds plus one control.",
+        "Checkpoint selection uses seen-condition validation; held-out tests are descriptive and later exploratory work reused the same folds.",
+        "Compact-time protocol is not physically calibrated to the earlier teacher model.",
+        "No attractor stability or OV-neuron mechanism claim is supported by this experiment."
+      ],
+      "required_files": [
+        "train_replay.py",
+        "pretrain_diagnostic.py",
+        "staged128.py",
+        "results"
+      ],
+      "reproduction": {
+        "mode": "partial",
+        "clean_before": [
+          "results"
+        ],
+        "steps": [
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "train_replay.py",
+              "--group",
+              "C1",
+              "--fold",
+              "0",
+              "--steps",
+              "1000",
+              "--n",
+              "64"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "train_replay.py",
+              "--group",
+              "C1",
+              "--fold",
+              "1",
+              "--steps",
+              "1000",
+              "--n",
+              "64"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "train_replay.py",
+              "--group",
+              "C1",
+              "--fold",
+              "2",
+              "--steps",
+              "1000",
+              "--n",
+              "64"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "train_replay.py",
+              "--group",
+              "C1",
+              "--fold",
+              "3",
+              "--steps",
+              "1000",
+              "--n",
+              "64"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "train_replay.py",
+              "--group",
+              "C1",
+              "--fold",
+              "4",
+              "--steps",
+              "1000",
+              "--n",
+              "64"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "train_replay.py",
+              "--group",
+              "C1",
+              "--fold",
+              "5",
+              "--steps",
+              "1000",
+              "--n",
+              "64"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "train_replay.py",
+              "--group",
+              "C2",
+              "--fold",
+              "0",
+              "--steps",
+              "1000",
+              "--n",
+              "64"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "train_replay.py",
+              "--group",
+              "C2",
+              "--fold",
+              "1",
+              "--steps",
+              "1000",
+              "--n",
+              "64"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "train_replay.py",
+              "--group",
+              "C2",
+              "--fold",
+              "2",
+              "--steps",
+              "1000",
+              "--n",
+              "64"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "train_replay.py",
+              "--group",
+              "C2",
+              "--fold",
+              "3",
+              "--steps",
+              "1000",
+              "--n",
+              "64"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "train_replay.py",
+              "--group",
+              "C2",
+              "--fold",
+              "4",
+              "--steps",
+              "1000",
+              "--n",
+              "64"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "train_replay.py",
+              "--group",
+              "C2",
+              "--fold",
+              "5",
+              "--steps",
+              "1000",
+              "--n",
+              "64"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "pretrain_diagnostic.py",
+              "pretrain",
+              "128",
+              "2200"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "pretrain_diagnostic.py",
+              "dec_only",
+              "128",
+              "2200"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "staged128.py",
+              "0",
+              "staged"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "staged128.py",
+              "1",
+              "staged"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "staged128.py",
+              "2",
+              "staged"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "staged128.py",
+              "0",
+              "control"
+            ],
+            "cwd": "."
+          }
+        ],
+        "notes": "The recipe includes the full base C1/C2 fold sweep and the historically executed subset of strict staged folds. Use --allow-partial to execute."
+      }
+    },
+    {
+      "id": "S3-B2",
+      "title": "B2 dual-teacher trajectory hints and perturbation training",
+      "stage": "teacher_guided_student",
+      "date": "2026-12-09",
+      "path": "experiments/04_stage3_b2_teacher_guided",
+      "archive": "archive/source_archives/StageIII_B2_teacher_guided.zip",
+      "status": "completed_with_interrupted_perturbation_run",
+      "parent": "S3-ABCD",
+      "purpose": "Compare teacher-guided B2 with task-only C2; add aligned activity and first-difference hints, then perturbation/recovery supervision.",
+      "key_results": [
+        "B2 pretraining result file records a 95% validation gate after warm-started continuation; standard independent decompression test is 23/24 events and jitter test 93/96.",
+        "B2 joint stage is exploratory; its joint exact-event result is 15/24 standard and 53/96 jitter.",
+        "B2-P planned 400 updates but only 300 logged updates completed; it is interrupted, not a completed 400-step run.",
+        "B2 pre diagnostic finds 2 distinct stable roots; B2-P diagnostic finds 12, with 11 initial conditions mapping to correct stable roots."
+      ],
+      "limitations": [
+        "All 24 LDS combinations are used; no unseen-combination holdout.",
+        "Teacher hints are time-aligned activity and first differences, not exact physical vector-field identification.",
+        "B2-P uses compression-teacher perturbations only; no matched continuation control.",
+        "Intermediate chunks restart Adam and RNG schedule; cumulative update count does not imply one uninterrupted optimizer trajectory."
+      ],
+      "required_files": [
+        "train_b2.py",
+        "train_replay.py",
+        "diagnose_b2.py",
+        "perturb_train.py",
+        "teachers.npz",
+        "out/B2_pre.json",
+        "out/B2_joint.json",
+        "out/B2P_joint.json"
+      ],
+      "reproduction": {
+        "mode": "partial",
+        "clean_before": [
+          "out"
+        ],
+        "steps": [
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "train_b2.py",
+              "B2",
+              "400"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "copy",
+            "src": "out/B2_pre.pt",
+            "dst": "out/B2_400.pt",
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "train_b2.py",
+              "B2",
+              "600",
+              "pre",
+              "out/B2_400.pt"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "copy",
+            "src": "out/B2_pre.pt",
+            "dst": "out/B2_1000.pt",
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "train_b2.py",
+              "B2",
+              "600",
+              "pre",
+              "out/B2_1000.pt"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "copy",
+            "src": "out/B2_pre.pt",
+            "dst": "out/B2_1600.pt",
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "train_b2.py",
+              "B2",
+              "600",
+              "pre",
+              "out/B2_1600.pt"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "diagnose_b2.py",
+              "out/B2_pre.pt"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "train_b2.py",
+              "B2",
+              "600",
+              "joint",
+              "out/B2_pre.pt"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "diagnose_b2.py",
+              "out/B2_joint.pt"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "train_replay.py",
+              "C2",
+              "400"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "copy",
+            "src": "out/C2_pre.pt",
+            "dst": "out/C2_400.pt",
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "train_replay.py",
+              "C2",
+              "600",
+              "pre",
+              "out/C2_400.pt"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "copy",
+            "src": "out/C2_pre.pt",
+            "dst": "out/C2_1000.pt",
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "train_replay.py",
+              "C2",
+              "600",
+              "pre",
+              "out/C2_1000.pt"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "copy",
+            "src": "out/C2_pre.pt",
+            "dst": "out/C2_1600.pt",
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "train_replay.py",
+              "C2",
+              "600",
+              "joint",
+              "out/C2_1600.pt"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "diagnose_b2.py",
+              "out/C2_joint.pt"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "perturb_train.py"
+            ],
+            "cwd": "."
+          }
+        ],
+        "notes": "This reproduces the recorded workflow; the historical B2-P run stopped at 300/400 because of execution timeout. The recipe may complete or time out differently on another machine."
+      }
+    },
+    {
+      "id": "S3-E0-E2",
+      "title": "Weight-preserving 192-unit fusion and shared readout",
+      "stage": "weight_preserving_fusion",
+      "date": "2026-12-09",
+      "path": "experiments/05_stage3_e0_e2_fusion",
+      "archive": "archive/source_archives/StageIII_E0_E2_fusion.zip",
+      "status": "completed",
+      "parent": "S3-B2",
+      "purpose": "Assemble original compression/decompression weights block-diagonally, train shared readout and refine a restricted cross-population interface.",
+      "key_results": [
+        "E0 block-diagonal model preserves original decompression trajectories to max absolute difference 4.33e-19.",
+        "E2 records 24/24 standard, 240/240 jitter, 24/24 long-delay shared-readout reconstruction and 96/96 perturbation tests.",
+        "E2 diagnostic records 24 stable memory roots, 576/576 mixture recoveries, and readout-before-next-activation on 24/24 standard trials."
+      ],
+      "limitations": [
+        "Known 24 combinations only; no LDS-combination holdout.",
+        "E2 is restricted synaptic-current regression, not end-to-end BPTT or full dual vector-field distillation.",
+        "Compression recurrent core frozen; only selected decoder rows are partially unfrozen.",
+        "Shared readout is non-feedback; temporal precedence is checked but not a causal gate controlling the next module.",
+        "Legacy decoder sign exceptions remain; do not describe the whole network as strictly Dale."
+      ],
+      "required_files": [
+        "fusion.py",
+        "readout.py",
+        "refine.py",
+        "full.py",
+        "continuous_readout.py",
+        "diagnose.py",
+        "e2.py",
+        "verify_e2.py",
+        "E2_candidate.npz",
+        "E2_results.json"
+      ],
+      "reproduction": {
+        "mode": "commands",
+        "clean_before": [
+          "E0.npz",
+          "train_val.npz",
+          "e0.json",
+          "results.json",
+          "full_results.json",
+          "E1_*.npz",
+          "E2_*.npz",
+          "E2_*.json",
+          "diagnostics.json",
+          "continuous_results.json",
+          "refine.json",
+          "refine.json"
+        ],
+        "steps": [
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "fusion.py"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "readout.py"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "refine.py"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "full.py"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "continuous_readout.py"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "diagnose.py"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "e2.py"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "verify_e2.py"
+            ],
+            "cwd": "."
+          }
+        ],
+        "notes": "The regenerated train_val.npz is intentionally treated as a generated intermediate and will be recreated."
+      }
+    },
+    {
+      "id": "S3-E3-E5",
+      "title": "Progressive neuron fusion, shared D/S memory and holdout studies",
+      "stage": "structural_fusion_and_holdout",
+      "date": "2026-12-09",
+      "path": "experiments/06_stage3_e3_e5_fusion",
+      "archive": "archive/source_archives/StageIII_E3_E5_results.zip",
+      "status": "completed_with_structural_prior_caveats",
+      "parent": "S3-E0-E2",
+      "purpose": "Screen structural decoder-population merges, construct a 128-unit persistent D/S reuse candidate, test perturbation/counterfactual effects and evaluate readout/known-graph holdouts.",
+      "key_results": [
+        "132-unit conservative candidate passes its stored test suite; 128-unit shared D/S candidate final128_tied.json records 24/24 standard, 240/240 jitter, 24/24 long, 24/24 direct-LDS, and 96/96 perturbation trials.",
+        "128-unit diagnostics record 24 stable roots and 576/576 mixture recoveries.",
+        "D/S output-channel disconnection prevents retrieval while compression memory remains correct; D/S channel swaps generate the specified counterfactual sequences in 24/24 trials.",
+        "Six-fold prior_holdout records 20/20 held-out test trials per fold (120/120 total) under a manually specified LDS rule graph and teacher-current supervision."
+      ],
+      "limitations": [
+        "The 128-unit model trades the transient D/S retirement mechanism for persistent rule modulation; it is not dynamically identical to the original decoder.",
+        "The 60-neuron reduction from 192 to 132 is decoder-internal structural coalescence; only four further units are shared across compression/decompression rule memory.",
+        "The 120/114/108 candidates failed the archived structural screen and were not fully optimized.",
+        "The six-fold prior holdout uses strong LDS graph/parameter priors and exact teacher-current supervision; it is not de novo rule discovery.",
+        "Readout-only holdout uses a frozen core; prior holdout uses known graph structure. No multi-seed inferential statistics or matched lesion controls."
+      ],
+      "required_files": [
+        "fusion.py",
+        "E2_candidate.npz",
+        "E3/run.py",
+        "E3/shared.py",
+        "E3/diagnostics.py",
+        "E3/holdout.py",
+        "E3/tied.py",
+        "E3/prior_holdout.py",
+        "E3/deploy.py",
+        "E3/final128_tied.npz",
+        "E3/final128_tied.json"
+      ],
+      "reproduction": {
+        "mode": "commands",
+        "clean_before": [
+          "E3/*.json",
+          "E3/*.npz"
+        ],
+        "steps": [
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "E3/run.py"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "E3/deeper.py"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "E3/full132.py"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "E3/shared.py"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "E3/diagnostics.py"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "E3/holdout.py"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "E3/tied.py"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "E3/prior_holdout.py"
+            ],
+            "cwd": "."
+          },
+          {
+            "type": "command",
+            "argv": [
+              "{python}",
+              "E3/deploy.py"
+            ],
+            "cwd": "."
+          }
+        ],
+        "notes": "Run in an isolated copy. prior_holdout.py resumes from prior_holdout.json if present; the manager removes generated E3 result/checkpoint files before execution while retaining source scripts and parent weights."
+      }
+    }
+  ]
+}

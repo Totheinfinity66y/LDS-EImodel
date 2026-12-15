@@ -1,0 +1,12 @@
+[project]
+name = "lds-ei-rnn-research"
+version = "0.2.0"
+description = "Consolidated research archive and experiment manager for LDS E/I RNN compression and decompression"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+legacy = ["numpy", "scipy", "pandas", "matplotlib", "threadpoolctl", "ipython", "torch", "scikit-learn", "jupyter", "nbformat"]
+
+[tool.ruff]
+line-length = 100
