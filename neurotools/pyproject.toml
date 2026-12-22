@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lds-neurotools"
+version = "0.1.0"
+description = "Neural dynamics, serial geometry and local FastMCP tools"
+requires-python = ">=3.11"
+dependencies = ["numpy>=2.0,<3", "scipy>=1.13,<2", "matplotlib>=3.9,<4","fastmcp==4.2.11","threadpoolctl>=3.5","scikit-learn>=1.5"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+papers = ["torch>=2.6", "seaborn>=0.13","h5py>=3.11"]
+
+[project.scripts]
+lds-mcp = "lds_tools.server:main"
+lds-analyze = "lds_tools.cli:main"
+
+[tool.setuptools]
+packages = ["lds_tools"]

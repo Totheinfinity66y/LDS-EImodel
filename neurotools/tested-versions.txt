@@ -1,0 +1,13 @@
+# Reference environment. Install the base package and desired extras with -c tested-versions.txt
+# Python 3.12.16, Linux CPU
+numpy==2.3.5
+scipy==1.17.0
+matplotlib==3.10.8
+scikit-learn==1.8.0
+threadpoolctl==3.6.0
+fastmcp==4.2.11
+fastmcp-slim==4.2.11
+mcp==2.4.0
+torch==2.6.0
+seaborn==0.13.2
+pytest==9.2.0
