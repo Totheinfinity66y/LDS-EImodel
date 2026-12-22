@@ -12,6 +12,20 @@ The sole active handcrafted reference is the **136-state Current R4 teacher** us
 
 [Full published results index](research/lds-rnn-v0.2.0/README.md) · [Task metric CSV](research/lds-rnn-v0.2.0/results/T01_task_metrics.csv) · [Figure index](research/lds-rnn-v0.2.0/figures/) · [Publication coverage](research/lds-rnn-v0.2.0/docs/PUBLICATION_COVERAGE.md).
 
+## Low-rank RNN experiments · v0.3.0
+
+[Training and Slurm guide](research/lowrank-v0.3.0/README.md) · [Protocol](research/lowrank-v0.3.0/PROTOCOL.md) · [80 development configurations](research/lowrank-v0.3.0/plans/dev80.csv) · [720 rank and initialization configurations](research/lowrank-v0.3.0/plans/rank720.csv)
+
+This separate experiment trains 90-unit recurrent networks from scratch on all 24 LDS combinations and evaluates delay extrapolation on seen combinations. The manifests describe planned jobs. No new training results are reported here.
+
+To check the configuration and preview Slurm commands without submitting jobs, install the dependencies listed in the guide and run these commands from the repository root.
+
+```bash
+cd research/lowrank-v0.3.0
+bash run.sh check
+bash run.sh dry all
+```
+
 ## Teacher verification
 
 ```sh
