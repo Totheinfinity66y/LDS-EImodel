@@ -4,9 +4,21 @@ from pathlib import Path
 import os, uuid, hashlib, json, zipfile, inspect, functools, threading
 import numpy as np
 from threadpoolctl import threadpool_limits
-from .dynamics import Model, fixed_points, linearize, transient, sweep, perturb
+from .dynamics import Model, fixed_points, linearize, sweep, perturb
 from .structure import spectrum, reduced, populations, mean_field
 from .geometry import sequence_geometry, trajectories, fit_weights, harmonic_weights
+
+from .diagnostics import (
+    ismap,
+    leaky,
+    spectrum_map,
+    classify,
+    direct,
+    gain_paths,
+    root_space,
+    task_gain,
+)
+from .enhance import enhance
 
 _lock = threading.RLock()
 
@@ -44,6 +56,8 @@ def _model(d):
         raise ValueError("missing EI parameters")
     if len(d["W"]) > 2048:
         raise ValueError("MCP limit 2048 states")
+    if ismap(d):
+        return leaky(d)
     return Model(
         d["W"],
         d.get("b", 0),
@@ -129,6 +143,16 @@ def job(fn):
             params = dict(bind.arguments)
             bind.arguments["checkpoint"] = d
             a, s = fn(*bind.args, **bind.kwargs)
+            enhance(fn.__name__, d, a, s, params)
+            for key, arr in a.items():
+                if (
+                    key != "timescales"
+                    and np.asarray(arr).dtype.kind in "fc"
+                    and not np.isfinite(arr).all()
+                ):
+                    raise ValueError(
+                        f"non-finite output {key}, reduce the horizon or check dynamics"
+                    )
             return _save(p, fn.__name__, params, a, s)
 
     return run
@@ -155,6 +179,8 @@ def analyze_fixed_points(
     )
     for key in ("W", "b", "kind", "gain", "theta", "rho", "tau"):
         a[key] = getattr(m, key)
+    classify(a, d)
+    root_space(a, d)
     for key in ("delta", "delta_W", "direction"):
         if key in d:
             a[key] = d[key]
@@ -171,6 +197,11 @@ def analyze_fixed_points(
 def local_linearization(checkpoint: str, index: int = 0) -> dict:
     """Jacobian, complex modes, stable timescales and nonzero drift at a point in arrays.npz."""
     d = checkpoint
+    if ismap(d):
+        a = spectrum_map(_model(d), _state(d, index))
+        return a, dict(
+            spectral_radius=a["spectral_radius"], drift_norm=np.linalg.norm(a["drift"])
+        )
     a = linearize(_model(d), _state(d, index))
     return a, dict(
         alpha=a["eigenvalues"][0].real, drift_norm=np.linalg.norm(a["drift"])
@@ -181,13 +212,30 @@ def local_linearization(checkpoint: str, index: int = 0) -> dict:
 def transient_gain(
     checkpoint: str, index: int = 0, horizon: float = 10, samples: int = 51
 ) -> dict:
-    """Sample the largest singular value of exp(tJ) at a frozen state. Returns peak directions."""
+    """Frozen state gain and fixed input response. Maps use all integer steps through horizon, flows use samples."""
     if not 2 <= samples <= 501 or not 0 < horizon <= 1e5:
         raise ValueError("invalid time grid")
     d = checkpoint
     m = _model(d)
     x = _state(d, index)
-    a = transient(m.jac(x), np.linspace(0, horizon, samples))
+    J = m.jac(x)
+    a = gain_paths(
+        J + np.eye(len(x)) if ismap(d) else J,
+        np.linspace(0, horizon, samples),
+        ismap(d),
+    )
+    a["drift_norm"] = np.linalg.norm(m.f(x))
+    if ismap(d):
+        return a, {
+            k: a[k]
+            for k in (
+                "spectral_radius",
+                "one_step",
+                "peak_gain",
+                "peak_time",
+                "drift_norm",
+            )
+        }
     return a, {k: a[k] for k in ("peak_gain", "peak_time", "omega", "alpha")} | dict(
         drift_norm=np.linalg.norm(m.f(x))
     )
@@ -257,6 +305,8 @@ def parameter_sweep(
     d = checkpoint
     m = _model(d)
     rows = sweep(m, _seeds(d, m, n_initializations, seed), values, d.get("direction"))
+    for r in rows:
+        classify(r, d)
     a = {f"{i}_{key}": v for i, r in enumerate(rows) for key, v in r.items()}
     a["values"] = np.asarray(values)
     return a, dict(
@@ -280,7 +330,12 @@ def perturbation(
     delta = d.get("delta", np.zeros_like(x))
     if delta.shape != x.shape or ("delta_W" in d and d["delta_W"].shape != m.W.shape):
         raise ValueError("perturbation shape")
-    a = perturb(m, x, delta, np.linspace(0, horizon, samples), d.get("delta_W"))
+    if ismap(d):
+        if horizon != int(horizon) or horizon > 500:
+            raise ValueError("map horizon must be 1..500 integer steps")
+        a = direct(m, x, delta, int(horizon), d.get("delta_W"))
+    else:
+        a = perturb(m, x, delta, np.linspace(0, horizon, samples), d.get("delta_W"))
     return a, dict(peak_distance=a["distance"].max(), final_distance=a["distance"][-1])
 
 
@@ -316,6 +371,21 @@ def trajectory_pca(
     return a, dict(explained=a["explained"][:2].tolist(), trials=len(a["scores"]))
 
 
+@job
+def time_varying_gain(
+    checkpoint: str, trial: int = 0, start: int = 0, steps: int = 10
+) -> dict:
+    """Ordered leaky-map Jacobians under task input, frozen comparison and nonlinear replay. State h[start] precedes stimulus u[start]."""
+    a = task_gain(checkpoint, trial, start, steps)
+    a.update(trial=trial)
+    return a, dict(
+        peak_gain=max(a["gain"]),
+        peak_step=a["time"][np.argmax(a["gain"])],
+        fd_error=a["fd_error"],
+        replay_error=a["replay_error"],
+    )
+
+
 TOOLS = [
     analyze_fixed_points,
     local_linearization,
@@ -327,4 +397,5 @@ TOOLS = [
     perturbation,
     serial_geometry,
     trajectory_pca,
+    time_varying_gain,
 ]

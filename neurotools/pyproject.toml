@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "lds-neurotools"
-version = "0.1.0"
+version = "0.2.0"
 description = "Neural dynamics, serial geometry and local FastMCP tools"
 requires-python = ">=3.11"
 dependencies = ["numpy>=2.0,<3", "scipy>=1.13,<2", "matplotlib>=3.9,<4","fastmcp==4.2.11","threadpoolctl>=3.5","scikit-learn>=1.5"]

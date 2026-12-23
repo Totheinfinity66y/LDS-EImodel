@@ -83,6 +83,10 @@ def matrix(ax, arr, title, maxval):
 
 def render(name, a, path):
     configure()
+    from .paperplots import improved
+
+    if improved(name, a, path):
+        return
     columns = (
         2
         if name
@@ -104,8 +108,13 @@ def render(name, a, path):
         ax.set(xlabel="Start index", ylabel="Final drift norm (floor 1e−18)")
         for lab in np.unique(a["stability"]):
             i = np.flatnonzero(a["stability"] == lab)
-            other.scatter(i, a["spectral_abscissa"][i], s=16, label=lab)
-        other.axhline(0, c="0.6", lw=1)
+            other.scatter(
+                i,
+                a["spectral_radius" if a.get("discrete") else "spectral_abscissa"][i],
+                s=16,
+                label=lab,
+            )
+        other.axhline(1 if a.get("discrete") else 0, c="0.6", lw=1)
         if len(a["points"]):
             other.legend()
         else:
@@ -116,7 +125,10 @@ def render(name, a, path):
                 transform=other.transAxes,
                 ha="center",
             )
-        other.set(xlabel="Candidate index", ylabel="Max Re λ")
+        other.set(
+            xlabel="Candidate index",
+            ylabel="Spectral radius" if a.get("discrete") else "Max Re λ",
+        )
     elif name == "local_linearization":
         v = a["eigenvalues"]
         ax.scatter(v.real, v.imag, color=blue, s=12)

@@ -64,6 +64,18 @@ def test_stdio(tmp_path):
                     kw.update(values=[0.3, 1.0], n_initializations=3)
                 if f.__name__ == "local_linearization":
                     kw["checkpoint"] = chain
+                if f.__name__ == "time_varying_gain":
+                    np.savez(
+                        tmp_path / "map.npz",
+                        kind="leaky_map",
+                        alpha=0.8,
+                        W=np.eye(2),
+                        b=np.zeros(2),
+                        U=np.eye(2),
+                        states=np.zeros((1, 11, 2)),
+                        stimuli=np.zeros((1, 10, 2)),
+                    )
+                    kw["checkpoint"] = "map.npz"
                 result = await client.call_tool(f.__name__, kw)
                 data = result.data
                 assert not result.is_error and "summary" in data

@@ -4,6 +4,10 @@
 
 [论文与复现记录](REPRODUCTION.md) · [接口与数组约定](API.md) · [具体数值](figures/metrics.json) · [上游版本](examples/sources.json) · [绘图计划](PLAN.md)
 
+## 0.2 版
+
+11 个工具共用 Python、CLI 和 FastMCP 接口。增加离散网络映射、时变 Jacobian 连乘及差分校验。固定点图核查高维距离，序位图分开原始条件均值和先验约束。参见[离散模型示例与论文图对照](VALIDATION.md)。
+
 ## 从 R4 开始
 
 以下命令适用于 Windows PowerShell。在已有仓库中可以直接切换到分支并进入 neurotools。建议使用 Python 3.12。常规分析无需安装 PyTorch。
