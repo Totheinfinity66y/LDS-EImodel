@@ -4,6 +4,10 @@
 
 [论文与复现记录](REPRODUCTION.md) · [接口与数组约定](API.md) · [具体数值](figures/metrics.json) · [上游版本](examples/sources.json) · [绘图计划](PLAN.md)
 
+## 0.3 版
+
+新增第 12 个工具 [paper_panels](API.md)，输出 Xie Fig. 2 与 Bondanelli Fig. 1 的独立面板。另附六篇论文的[离线脚本和证据边界](PANELS.md)。公开目录只含代码与说明，本轮原图与网络输出保留在本地。
+
 ## 0.2 版
 
 11 个工具共用 Python、CLI 和 FastMCP 接口。增加离散网络映射、时变 Jacobian 连乘及差分校验。固定点图核查高维距离，序位图分开原始条件均值和先验约束。参见[离散模型示例与论文图对照](VALIDATION.md)。

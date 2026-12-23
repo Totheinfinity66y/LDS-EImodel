@@ -45,6 +45,7 @@ def test_stdio(tmp_path):
             delta=[0.05, 0],
             states=rng.normal(size=(4, 6, 2)),
             weights_pool=rng.normal(size=(5, 18)),
+            weights_pool0=rng.normal(size=(5, 18, 2, 3)),
             features=rng.normal(size=(100, 4)),
             sigma=np.eye(2) * 1.4,
         )
@@ -80,6 +81,11 @@ def test_stdio(tmp_path):
                 data = result.data
                 assert not result.is_error and "summary" in data
                 folder = tmp_path / data["directory"]
+                if f.__name__ in ("paper_panels", "serial_geometry"):
+                    assert (folder / "plot.png").read_bytes() == (
+                        folder / "Fig2C_VAF.png"
+                    ).read_bytes()
+                    assert len((folder / "Fig2C.csv").read_text().splitlines()) == 1801
                 for ext in [
                     "plot.pdf",
                     "plot.png",

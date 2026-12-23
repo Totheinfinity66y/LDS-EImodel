@@ -386,7 +386,63 @@ def time_varying_gain(
     )
 
 
+def paper_panels(
+    checkpoint: str, protocol: str = "weights3", repeats: int = 100, seed: int = 42
+) -> dict:
+    """Export independent Xie Fig 2 or Bondanelli Fig 1 panels. Protocols: weights3, trial3, probe3 (off-task), harmonic4 (constrained), response."""
+    import shutil
+    from .panels import serial, response
+    import matplotlib as mpl
+
+    with _lock, threadpool_limits(limits=1), mpl.rc_context(mpl.rcParamsDefault):
+        d, p = _load(checkpoint)
+        folder = (root() / "runs" / "lds-tools").resolve()
+        if not folder.is_relative_to(root()):
+            raise ValueError("output escapes root")
+        path = folder / uuid.uuid4().hex
+        path.mkdir(parents=True)
+        try:
+            if protocol == "probe3":
+                _model(d)
+                if len(d["W"]) * (16 + int(d["delay"])) > 200000:
+                    raise ValueError("probe state budget")
+            if protocol == "response":
+                summary = response(d, path)
+                primary = "LDS_1C"
+                arrays = "LDS_1.npz"
+            else:
+                summary = serial(d, path, protocol, repeats, seed)
+                primary = "Fig2C_VAF"
+                arrays = "analysis.npz"
+            for ext in (".png", ".pdf", ".svg"):
+                shutil.copyfile(path / (primary + ext), path / ("plot" + ext))
+            (path / arrays).rename(path / "arrays.npz")
+
+            def digest(file):
+                with file.open("rb") as stream:
+                    return hashlib.file_digest(stream, "sha256").hexdigest()
+
+            result = dict(
+                tool="paper_panels",
+                parameters=dict(
+                    checkpoint=checkpoint, protocol=protocol, repeats=repeats, seed=seed
+                ),
+                source_sha256=digest(p),
+                directory=path.relative_to(root()).as_posix(),
+                summary=summary,
+                files={f.name: digest(f) for f in sorted(path.iterdir())},
+            )
+            (path / "report.json").write_text(
+                json.dumps(result, allow_nan=False, indent=2), encoding="utf8"
+            )
+            return result
+        except Exception:
+            shutil.rmtree(path, ignore_errors=True)
+            raise
+
+
 TOOLS = [
+    paper_panels,
     analyze_fixed_points,
     local_linearization,
     transient_gain,

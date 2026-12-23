@@ -1,3 +1,25 @@
+## 0.3 · paper_panels
+
+FastMCP、CLI、Python 共用 `paper_panels(checkpoint, protocol="weights3", repeats=100, seed=42)`。每张图单独输出 PNG、PDF、SVG。plot.* 是 Fig2C_VAF 或 LDS_1C 的兼容别名。report.json 记录输入校验值、参数和文件清单。
+
+| protocol | 本地 NPZ 输入 | 解释 |
+| --- | --- | --- |
+| weights3 | weights_pool[N,18]、weights_pool0[N,18,2,B]，可选 onset_weights[N,18] | B 由档案决定，2 至 500。需传入独立半样本权重。 |
+| trial3 | activity[T,N]、labels[T,3]，可选 onset_activity[T,N] | 位置用 0 至 5。使用者事先筛选有效试次。检查整组和两半设计秩。 |
+| probe3 | C 或 I 的 17 输入 leaky_map 档案，含 W、b、U、alpha、mode、delay | 120 个不重复三项排列，第四槽空白，GO 前最后四个状态取均值。仅测探针反应。 |
+| harmonic4 | activity[T,N]、labels[T,4] | 四序位一起拟合一阶谐波，图中仅展示前三位。不估计共享模板。 |
+| response | response[time,N] 或 fixed_response，或 control 与 perturbed，可选 time | 同一位移生成响应、PC 轨迹、范数，按幅值取前十个单元。 |
+
+每组 VAF 分母为该序位前两主成分重建能量。跨序位取第一半样本的有向投影。同序位比较第一半和第二半。200 个箱分别归一化，最后一箱含 1。跨组落在同一箱时并排显示。只有空白区才允许断轴。Fig 2B 使用第一主角度，误差为样本标准差。Fig 2D 采用联合模板数值解，在原始坐标尺度下以第一序位固定公共尺度，任一优化未收敛即省略图并记录。无 onset 不补画中心点。
+
+```python
+from lds_tools.api import paper_panels
+r = paper_panels("data/trials.npz", protocol="trial3", repeats=100)
+print(r["directory"], r["summary"])
+```
+
+旧 serial_geometry 在收到三序位六项目和至少两次半样本权重时，同样按上述规则输出 Fig 2A–C。缺少半样本的热图仅用于诊断。逐图来源和脚本见 [PANELS.md](PANELS.md)。
+
 # 调用和数据约定
 
 ## 一个模型，三种入口

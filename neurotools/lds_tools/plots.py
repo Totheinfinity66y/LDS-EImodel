@@ -85,6 +85,29 @@ def render(name, a, path):
     configure()
     from .paperplots import improved
 
+    if (
+        name == "serial_geometry"
+        and "within" in a
+        and len(a["within"]) >= 2
+        and a["scores"].shape == (3, 6, 2)
+        and not a["ambiguous_plane"].any()
+    ):
+        import shutil
+        from . import xie_panels as xp
+        import matplotlib as mpl
+
+        with mpl.rc_context(mpl.rcParamsDefault):
+            vaf = a["between"][..., 2].copy()
+            ang = a["between"][..., 0].copy()
+            for i in range(3):
+                vaf[:, i, i] = a["within"][:, i, 2]
+                ang[:, i, i] = a["within"][:, i, 0]
+            xp.draw_bc(vaf, ang, path)
+            xp.draw_a(a["scores"], None, path)
+            for ext in (".png", ".pdf", ".svg"):
+                shutil.copyfile(path / ("Fig2C_VAF" + ext), path / ("plot" + ext))
+        return
+
     if improved(name, a, path):
         return
     columns = (
