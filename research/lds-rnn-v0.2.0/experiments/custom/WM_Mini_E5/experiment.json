@@ -1,0 +1,26 @@
+{
+  "id": "WM_Mini_E5",
+  "title": "Projecting E5 dynamics into small recurrent students",
+  "parent": "",
+  "status": "completed",
+  "created_at": "2026-12-25T02:18:08.544387+00:00",
+  "hypothesis": "Can a structured rate student learn 24 delay attractors and replay from E5?",
+  "independent_variables": [
+    "architecture",
+    "cue delay"
+  ],
+  "dependent_variables": [
+    "recall",
+    "stability",
+    "attractor count"
+  ],
+  "controls": [
+    "E5",
+    "S17",
+    "S17R"
+  ],
+  "protocol": "README.md",
+  "notes": [
+    "Original E5 is required. Use the included data for a fresh audit."
+  ]
+}

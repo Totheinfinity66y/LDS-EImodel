@@ -1,0 +1,240 @@
+{
+  "tag": "E5",
+  "n": 128,
+  "params": 3872,
+  "minimum_distance": 0.9975335068147119,
+  "stable": 24,
+  "max_alpha": -0.09461936614209604,
+  "max_residual": 4.4408920985006264e-17,
+  "max_dist40": 5.412898396072615e-07,
+  "fp_labels": 24,
+  "max_dist1000": 7.005226624443917e-16,
+  "returns": 96,
+  "tests": [
+    {
+      "test": "root",
+      "total": 24,
+      "memory": 24,
+      "silent": 24,
+      "fine": 24,
+      "coarse": 24,
+      "strict": 24,
+      "median_onset": [
+        5.6,
+        12.2,
+        21.0,
+        26.2
+      ]
+    },
+    {
+      "test": "20",
+      "total": 24,
+      "memory": 24,
+      "silent": 24,
+      "fine": 24,
+      "coarse": 24,
+      "strict": 24,
+      "median_onset": [
+        5.6,
+        12.2,
+        21.0,
+        26.2
+      ]
+    },
+    {
+      "test": "40",
+      "total": 24,
+      "memory": 24,
+      "silent": 24,
+      "fine": 24,
+      "coarse": 24,
+      "strict": 24,
+      "median_onset": [
+        5.6,
+        12.2,
+        21.0,
+        26.2
+      ]
+    },
+    {
+      "test": "42",
+      "total": 24,
+      "memory": 24,
+      "silent": 24,
+      "fine": 24,
+      "coarse": 24,
+      "strict": 24,
+      "median_onset": [
+        5.6,
+        12.2,
+        21.0,
+        26.2
+      ]
+    },
+    {
+      "test": "44",
+      "total": 24,
+      "memory": 24,
+      "silent": 24,
+      "fine": 24,
+      "coarse": 24,
+      "strict": 24,
+      "median_onset": [
+        5.6,
+        12.2,
+        21.0,
+        26.2
+      ]
+    },
+    {
+      "test": "60",
+      "total": 24,
+      "memory": 24,
+      "silent": 24,
+      "fine": 24,
+      "coarse": 24,
+      "strict": 24,
+      "median_onset": [
+        5.6,
+        12.2,
+        21.0,
+        26.2
+      ]
+    },
+    {
+      "test": "80",
+      "total": 24,
+      "memory": 24,
+      "silent": 24,
+      "fine": 24,
+      "coarse": 24,
+      "strict": 24,
+      "median_onset": [
+        5.6,
+        12.2,
+        21.0,
+        26.2
+      ]
+    },
+    {
+      "test": "100",
+      "total": 24,
+      "memory": 24,
+      "silent": 24,
+      "fine": 24,
+      "coarse": 24,
+      "strict": 24,
+      "median_onset": [
+        5.6,
+        12.2,
+        21.0,
+        26.2
+      ]
+    },
+    {
+      "test": "200",
+      "total": 24,
+      "memory": 24,
+      "silent": 24,
+      "fine": 24,
+      "coarse": 24,
+      "strict": 24,
+      "median_onset": [
+        5.6,
+        12.2,
+        21.0,
+        26.2
+      ]
+    },
+    {
+      "test": "400",
+      "total": 24,
+      "memory": 24,
+      "silent": 24,
+      "fine": 24,
+      "coarse": 24,
+      "strict": 24,
+      "median_onset": [
+        5.6,
+        12.2,
+        21.0,
+        26.2
+      ]
+    },
+    {
+      "test": "512",
+      "total": 24,
+      "memory": 24,
+      "silent": 24,
+      "fine": 24,
+      "coarse": 24,
+      "strict": 24,
+      "median_onset": [
+        5.6,
+        12.2,
+        21.0,
+        26.2
+      ]
+    },
+    {
+      "test": "1000",
+      "total": 24,
+      "memory": 24,
+      "silent": 24,
+      "fine": 24,
+      "coarse": 24,
+      "strict": 24,
+      "median_onset": [
+        5.6,
+        12.2,
+        21.0,
+        26.2
+      ]
+    },
+    {
+      "test": "jitter",
+      "total": 240,
+      "memory": 240,
+      "silent": 240,
+      "fine": 240,
+      "coarse": 240,
+      "strict": 240,
+      "median_onset": [
+        5.6,
+        12.2,
+        21.0,
+        26.2
+      ]
+    },
+    {
+      "test": "dt0.1",
+      "total": 24,
+      "memory": 24,
+      "silent": 24,
+      "fine": 24,
+      "coarse": 24,
+      "strict": 24,
+      "median_onset": [
+        5.6,
+        12.2,
+        20.9,
+        26.2
+      ]
+    },
+    {
+      "test": "mix_recovery",
+      "total": 96,
+      "memory": 96,
+      "silent": 96,
+      "fine": 96,
+      "coarse": 96,
+      "strict": 96,
+      "median_onset": [
+        5.6,
+        12.2,
+        21.0,
+        26.2
+      ]
+    }
+  ]
+}
