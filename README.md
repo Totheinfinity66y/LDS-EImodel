@@ -2,6 +2,28 @@
 
 The sole active handcrafted reference is the **136-state Current R4 teacher** used in Stage I decompression training. The previously published 132-state clock-driven model used a different architecture and is removed from the active source tree, along with its identified model-specific analysis folders. Historical commits remain intact; unrelated reference/utility materials were not removed.
 
+## 17-unit working memory pilots
+
+[Matched pilot and protocol](research/lds-rnn-v0.2.0/experiments/custom/WM_Plain_v11/README.md) · [Locked results](research/lds-rnn-v0.2.0/experiments/custom/WM_Plain_v11/data/locked/joint/summary.csv) · [Student weights](research/lds-rnn-v0.2.0/experiments/custom/WM_Plain_v11/data/students.npz) · [Trial records](research/lds-rnn-v0.2.0/experiments/custom/WM_Plain_v11/data/records.tar.xz)
+
+The four arms share 17 state variables, 36 learned scalars and a common estimated arithmetic budget. A/B use symbol-equivariant additive inputs with fixed time scales. C/D use the S17T spatial features and multiplicative routing. B/D receive a representation loss from the [frozen E5 network](research/lds-rnn-v0.2.0/experiments/custom/WM_Mini_E5/README.md). The historical E5 target is distinct from the Current R4 handcrafted reference.
+
+At training delay 40, all three fresh seeds per arm recalled all 24 seen sequences with a silent delay and exactly four ordered events. At delays 80 and 1000, A/B each passed 0/72 trials and C/D each passed 72/72 at step size 1. On the 336 other four-distinct-symbol strings at delay 40, each A/B model passed 336/336 and each C/D model passed 0/336. Symbol symmetry relates those strings by relabeling. These small pilots test task-specific retention and do not establish a general teacher advantage. CPU time and development search effort differed.
+
+The [earlier scale study](research/lds-rnn-v0.2.0/experiments/custom/WM_ABCD_Scale/README.md) contains the shared backend, two pilot archives and the original random-sharing controls. Its Slurm plans predate the revised A/B design. The [locked twelve-model plan](research/lds-rnn-v0.2.0/experiments/custom/WM_Plain_v11/data/locked/base/plan.csv) uses the later design. Development and confirmation data are separate.
+
+### Frozen verification
+
+From the repository root with Python 3.10+, NumPy and SciPy, choose unused output directories. Both commands run offline without optimization or scheduling.
+
+```bash
+exp=research/lds-rnn-v0.2.0/experiments/custom
+python "$exp/WM_ABCD_Scale/experiment.py" --config "$exp/WM_ABCD_Scale/config.json" --output runs/scale_audit
+python "$exp/WM_Plain_v11/experiment.py" --config "$exp/WM_Plain_v11/config.json" --output runs/plain_audit
+```
+
+The first check verifies the two historical pilot archives. The second verifies file hashes, parameter sensitivity rank and frozen delay-40 recall for the twelve locked models. The compressed records include trial-level outputs at the other delays.
+
 ## Start here
 
 | Stage | Experiment | Entry |

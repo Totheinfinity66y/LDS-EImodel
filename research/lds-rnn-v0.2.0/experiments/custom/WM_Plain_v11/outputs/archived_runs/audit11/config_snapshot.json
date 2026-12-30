@@ -1,0 +1,34 @@
+{
+  "mode": "frozen_audit",
+  "seeds": [
+    43001,
+    43002,
+    43003
+  ],
+  "arms": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "n_units": 17,
+  "trainable": 36,
+  "delay": 40,
+  "step": 1,
+  "plans": [
+    "data/locked/base/plan.csv"
+  ],
+  "budget": [
+    5400000000,
+    3600000000
+  ],
+  "base_optimizer": "Adam40+LBFGSB",
+  "joint_steps": [
+    1.0,
+    0.2
+  ],
+  "evaluation_steps": [
+    0.5,
+    0.1
+  ]
+}

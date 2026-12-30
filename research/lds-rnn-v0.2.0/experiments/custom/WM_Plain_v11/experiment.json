@@ -1,0 +1,35 @@
+{
+  "id": "WM_Plain_v11",
+  "title": "Ordinary RNN convergence under matched budgets",
+  "parent": "WM_ABCD_Scale",
+  "status": "planned",
+  "created_at": "2026-12-25T03:22:02.001814+00:00",
+  "hypothesis": "Can additive symbol-equivariant RNNs learn ordered recall under matched budgets?",
+  "independent_variables": [
+    "architecture",
+    "teacher",
+    "seed"
+  ],
+  "dependent_variables": [
+    "strict40",
+    "delay extrapolation"
+  ],
+  "controls": [
+    "hashA",
+    "hashB",
+    "C",
+    "D"
+  ],
+  "protocol": "README.md",
+  "notes": [
+    "Convergence pilot only."
+  ],
+  "archived_runs": [
+    {
+      "name": "audit11",
+      "path": "experiments\\custom\\WM_Plain_v11\\outputs\\archived_runs\\audit11",
+      "status": "completed",
+      "archived_at": "2026-12-25T03:33:30.620984+00:00"
+    }
+  ]
+}
