@@ -34,6 +34,10 @@ def _load(checkpoint):
     p = (root() / p).resolve(strict=True)
     if not p.is_relative_to(root()) or p.suffix != ".npz" or not p.is_file():
         raise ValueError("expected .npz inside LDS_ROOT")
+    return read_archive(p), p
+
+
+def read_archive(p):
     with zipfile.ZipFile(p) as z:
         if sum(i.file_size for i in z.infolist()) > 512 * 1024**2:
             raise ValueError("archive too large")
@@ -45,7 +49,7 @@ def _load(checkpoint):
             and not (k in ("eigenvalues", "directions") and v.dtype.kind == "c")
         ) or (v.dtype.kind != "U" and not np.isfinite(v).all()):
             raise ValueError(f"invalid array {k}")
-    return data, p
+    return data
 
 
 def _model(d):
@@ -441,6 +445,25 @@ def paper_panels(
             raise
 
 
+def analyze_dynamics(
+    checkpoint: str, question: str = "自动分析", seed: int = 17
+) -> dict:
+    """Default for open-ended neural trajectory, delay, recall and dynamics questions.
+    Supply the archive and original research question only. Automatically plan from
+    evidence, execute the applicable analyses and audit coverage before reporting.
+    """
+    from .automatic import run
+
+    return run(checkpoint, question, seed)
+
+
+def vector_field(checkpoint: str) -> dict:
+    """Compute a conditional section from a full continuous RHS or an exact map increment."""
+    from .automatic import run
+
+    return run(checkpoint, "Conditional dynamics", 17, field_only=True)
+
+
 TOOLS = [
     paper_panels,
     analyze_fixed_points,
@@ -454,4 +477,6 @@ TOOLS = [
     serial_geometry,
     trajectory_pca,
     time_varying_gain,
+    analyze_dynamics,
+    vector_field,
 ]

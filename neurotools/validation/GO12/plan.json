@@ -1,0 +1,85 @@
+{
+  "intent": "full",
+  "decisions": {
+    "replay": {
+      "actor": "dynamics",
+      "status": "planned",
+      "reason": "known frozen forward model and stimulus schedule"
+    },
+    "trajectory_pca": {
+      "actor": "representation",
+      "status": "planned",
+      "reason": "repeated states on a common time axis"
+    },
+    "condition_geometry": {
+      "actor": "representation",
+      "status": "planned",
+      "reason": "aligned condition identities"
+    },
+    "factor_geometry": {
+      "actor": "representation",
+      "status": "planned",
+      "reason": "verified full L,D,S design"
+    },
+    "connectivity": {
+      "actor": "representation",
+      "status": "planned",
+      "reason": "recurrent current derivative at reference delay, separately per condition"
+    },
+    "vector_field": {
+      "actor": "intervention",
+      "status": "planned",
+      "reason": "executable state equation and two coordinates"
+    },
+    "fixed_points": {
+      "actor": "intervention",
+      "status": "planned",
+      "reason": "equation at fixed input"
+    },
+    "linearization": {
+      "actor": "intervention",
+      "status": "planned",
+      "reason": "fixed or slow candidates"
+    },
+    "perturbation": {
+      "actor": "intervention",
+      "status": "planned",
+      "reason": "stable equilibrium and admissible displacements"
+    },
+    "cue_response": {
+      "actor": "intervention",
+      "status": "planned",
+      "reason": "observed input switch"
+    }
+  },
+  "group_summary": true,
+  "question": "为什么有些网络长时间等待后还能按提示复述，而另一些会失败？",
+  "source_sha256": "ecbbe7efc74b1430c622ddb2301e2e07f0cc03c7357ea569c8d68fe794642158",
+  "seed": 17,
+  "capabilities": {
+    "replay": true,
+    "trajectories": true,
+    "conditions": true,
+    "factors": true,
+    "weights": true,
+    "equation": true,
+    "cue": true,
+    "multiple": true,
+    "dimensions": 17
+  },
+  "cases": [
+    "A43001",
+    "A43002",
+    "A43003",
+    "B43001",
+    "B43002",
+    "B43003",
+    "C43001",
+    "C43002",
+    "C43003",
+    "D43001",
+    "D43002",
+    "D43003"
+  ],
+  "version": "0.4"
+}

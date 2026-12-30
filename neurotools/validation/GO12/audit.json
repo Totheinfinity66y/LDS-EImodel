@@ -1,0 +1,1282 @@
+{
+  "status": "ok",
+  "plan_sha256": "6349af080aed8024ff7bfe10e067b62f4e864f68797e162db66ff2ed92e674de",
+  "models": 12,
+  "verified": 120,
+  "failed": [],
+  "missing": [],
+  "results": {
+    "A43001": {
+      "replay": {
+        "actor": "dynamics",
+        "status": "completed",
+        "reason": "known frozen forward model and stimulus schedule",
+        "sha256": "7e58bf17f1cc5dee8e41d1ddef9df1caf1f78d331df665711fd4ca1ae505e133",
+        "checks": {
+          "successes": [
+            24,
+            0,
+            0
+          ]
+        }
+      },
+      "trajectory_pca": {
+        "actor": "representation",
+        "status": "completed",
+        "reason": "repeated states on a common time axis",
+        "sha256": "702aecb4cd04d68a883e8f21eeec21502701529add818f78ccae9ff65db55cad",
+        "checks": {
+          "pc12": 0.5609613813659295
+        }
+      },
+      "condition_geometry": {
+        "actor": "representation",
+        "status": "completed",
+        "reason": "aligned condition identities",
+        "sha256": "b9e0ecdc84337acef2381c98360fd44ae77dce73ac3ae19b93f5e2f16b6d429e",
+        "checks": {
+          "pc12": 0.6111673350530102
+        }
+      },
+      "factor_geometry": {
+        "actor": "representation",
+        "status": "completed",
+        "reason": "verified full L,D,S design",
+        "sha256": "64860717742696e9da88b835a47c51c9bd8649ad77ace8819704df609ba44f76",
+        "checks": {
+          "L_rank": 2,
+          "D_rank": 1,
+          "S_rank": 1
+        }
+      },
+      "connectivity": {
+        "actor": "representation",
+        "status": "completed",
+        "reason": "recurrent current derivative at reference delay, separately per condition",
+        "sha256": "5757245fa1b7e3564f46891a835ff9487ec92120e60773be29ab8c66c4cb1087",
+        "checks": {
+          "quantity": "current derivative dI/dx at delay 40"
+        }
+      },
+      "vector_field": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "executable state equation and two coordinates",
+        "sha256": "c2cd031764bf8b0a4a009af32f2ce959197c79147a4f9a1383cb884a1ae22b69",
+        "checks": {
+          "grid_rhs_checks": 1323,
+          "scalar_checks": 15,
+          "offplane": [
+            0.999611346212605,
+            0.9997700964338689,
+            0.9995440187132923
+          ]
+        }
+      },
+      "fixed_points": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "equation at fixed input",
+        "sha256": "bbe178e466d7acb5a4bd0e898c91448d03f19d8f290016907a7b2d21e2e01950",
+        "checks": {
+          "reached": 1,
+          "projected_sites": 1
+        }
+      },
+      "linearization": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "fixed or slow candidates",
+        "sha256": "e55a770396030e83347a101e53d7f7790a9c4836f6d66e6fc86c6a59f5dbe6c4",
+        "checks": {
+          "max_fd": 3.734960401052462e-12
+        }
+      },
+      "perturbation": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "stable equilibrium and admissible displacements",
+        "sha256": "7358a409331531bc24e73258e1626c58e49349d696e1edf68818ffe36309c364",
+        "checks": {
+          "returns": 4,
+          "trials": 4
+        }
+      },
+      "cue_response": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "observed input switch",
+        "sha256": "53a3c6a5acae44f5ad558c5e60176c93d0679115a836b15c96153cc82055e2ce",
+        "checks": {
+          "cue_fd": 1.0973591977859746e-09
+        }
+      }
+    },
+    "A43002": {
+      "replay": {
+        "actor": "dynamics",
+        "status": "completed",
+        "reason": "known frozen forward model and stimulus schedule",
+        "sha256": "fb8c0ab2029c6a00ddd4a81f5a847bdbba0353506be6dabd6712af9c750bd0d8",
+        "checks": {
+          "successes": [
+            24,
+            0,
+            0
+          ]
+        }
+      },
+      "trajectory_pca": {
+        "actor": "representation",
+        "status": "completed",
+        "reason": "repeated states on a common time axis",
+        "sha256": "7a4d8ce8111677fe064a5883115f37c62bc61ee5740209281609fc4372ab27f4",
+        "checks": {
+          "pc12": 0.5655106340994364
+        }
+      },
+      "condition_geometry": {
+        "actor": "representation",
+        "status": "completed",
+        "reason": "aligned condition identities",
+        "sha256": "4f9f32bad62936bafdca90a01c5fde480ac1876b9311fb9d77c74c5febfd27d2",
+        "checks": {
+          "pc12": 0.47521056986194987
+        }
+      },
+      "factor_geometry": {
+        "actor": "representation",
+        "status": "completed",
+        "reason": "verified full L,D,S design",
+        "sha256": "479b5c37ea67c932a073cdf16ba48a2d5e787813b0ffca1f651d4557d1f9d62c",
+        "checks": {
+          "L_rank": 2,
+          "D_rank": 0,
+          "S_rank": 0
+        }
+      },
+      "connectivity": {
+        "actor": "representation",
+        "status": "completed",
+        "reason": "recurrent current derivative at reference delay, separately per condition",
+        "sha256": "54fb99deaa8dfb4983ff05b9a4ea7d87d0d971ae1e1a03fcb9f7d4ae90488a9f",
+        "checks": {
+          "quantity": "current derivative dI/dx at delay 40"
+        }
+      },
+      "vector_field": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "executable state equation and two coordinates",
+        "sha256": "859c01546693a4922ccc59119449232c2f11a6ffd632980e6d219f2762f766d6",
+        "checks": {
+          "grid_rhs_checks": 1323,
+          "scalar_checks": 15,
+          "offplane": [
+            0.9999166521919862,
+            0.9991626529171652,
+            0.9995671415591159
+          ]
+        }
+      },
+      "fixed_points": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "equation at fixed input",
+        "sha256": "c457a28c232b423406067cf683d686b825a2290b35024d231ef09615c73b4167",
+        "checks": {
+          "reached": 1,
+          "projected_sites": 1
+        }
+      },
+      "linearization": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "fixed or slow candidates",
+        "sha256": "ef1e0a18c14ad87f25d4ac196815b46ce52c3be75df97a1d7db5930e81c8e3d4",
+        "checks": {
+          "max_fd": 4.749518872152754e-13
+        }
+      },
+      "perturbation": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "stable equilibrium and admissible displacements",
+        "sha256": "89379068bfa9efc656e966527993eb8a8be8a7b59b7d6bec2808d5b833f15915",
+        "checks": {
+          "returns": 4,
+          "trials": 4
+        }
+      },
+      "cue_response": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "observed input switch",
+        "sha256": "24f07b4d8a493268ea4afc7b85664b095f00c7906458831b55a28cb79bd5ba30",
+        "checks": {
+          "cue_fd": 8.027203689334082e-10
+        }
+      }
+    },
+    "A43003": {
+      "replay": {
+        "actor": "dynamics",
+        "status": "completed",
+        "reason": "known frozen forward model and stimulus schedule",
+        "sha256": "f7909fa0bc858d8a301a9516dc706deb7a10e2831ff2a818ab3f54450b0e91df",
+        "checks": {
+          "successes": [
+            24,
+            0,
+            0
+          ]
+        }
+      },
+      "trajectory_pca": {
+        "actor": "representation",
+        "status": "completed",
+        "reason": "repeated states on a common time axis",
+        "sha256": "e3cc874227d109fd18ccb351111a9e0872e66625a3b8ba64102a6012cf60a5f7",
+        "checks": {
+          "pc12": 0.5922260824157621
+        }
+      },
+      "condition_geometry": {
+        "actor": "representation",
+        "status": "completed",
+        "reason": "aligned condition identities",
+        "sha256": "05810d85b79d1e76fdcaf8a0204c5dbbdc4d7983ac694ff26f8a5a875618f873",
+        "checks": {
+          "pc12": 0.6086306149234879
+        }
+      },
+      "factor_geometry": {
+        "actor": "representation",
+        "status": "completed",
+        "reason": "verified full L,D,S design",
+        "sha256": "38d0cfd6fe2a1c1dd61c373aeb1224ecd1120196a8c59d6efd1dc86094c02ada",
+        "checks": {
+          "L_rank": 2,
+          "D_rank": 0,
+          "S_rank": 0
+        }
+      },
+      "connectivity": {
+        "actor": "representation",
+        "status": "completed",
+        "reason": "recurrent current derivative at reference delay, separately per condition",
+        "sha256": "1e58477d044b3240ae71051170bc4458eb0e3473813393c7cf0ca0cff1f865d2",
+        "checks": {
+          "quantity": "current derivative dI/dx at delay 40"
+        }
+      },
+      "vector_field": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "executable state equation and two coordinates",
+        "sha256": "c05da224617cbd01d8aad321801b5d50093f6c48392ff4af88659e14a57c2709",
+        "checks": {
+          "grid_rhs_checks": 1323,
+          "scalar_checks": 15,
+          "offplane": [
+            0.999154233548312,
+            0.9996862601422497,
+            0.9996206113414402
+          ]
+        }
+      },
+      "fixed_points": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "equation at fixed input",
+        "sha256": "8bf4e53fd1c3a9cb45138f918f569f368db5bed71653748abdc4ed86836356e3",
+        "checks": {
+          "reached": 1,
+          "projected_sites": 1
+        }
+      },
+      "linearization": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "fixed or slow candidates",
+        "sha256": "b9a5d0768fc531e67f3fa78d7406250f4a21fb6c2e64288a1639bedab1103633",
+        "checks": {
+          "max_fd": 2.915939511711904e-12
+        }
+      },
+      "perturbation": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "stable equilibrium and admissible displacements",
+        "sha256": "0cb349a4fa2c459cfc0c9864dafb42edb28ce07f398c379cb1a7de964177ce58",
+        "checks": {
+          "returns": 4,
+          "trials": 4
+        }
+      },
+      "cue_response": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "observed input switch",
+        "sha256": "4a4933afa177f0231e267da4872b5111ac487f5fe1fcdbca000fdf107a3cc631",
+        "checks": {
+          "cue_fd": 1.234411976494976e-09
+        }
+      }
+    },
+    "B43001": {
+      "replay": {
+        "actor": "dynamics",
+        "status": "completed",
+        "reason": "known frozen forward model and stimulus schedule",
+        "sha256": "803eea913705fdb10d1d48594d76c93cd38d5d88f28dc0f9fa39147c5a0925b2",
+        "checks": {
+          "successes": [
+            24,
+            0,
+            0
+          ]
+        }
+      },
+      "trajectory_pca": {
+        "actor": "representation",
+        "status": "completed",
+        "reason": "repeated states on a common time axis",
+        "sha256": "fccfbea07095aeecb1eb1c64d3000f0f2954759ddf34ae39e86046a6b21bfbf3",
+        "checks": {
+          "pc12": 0.5623568876286424
+        }
+      },
+      "condition_geometry": {
+        "actor": "representation",
+        "status": "completed",
+        "reason": "aligned condition identities",
+        "sha256": "63495ec8a0dce7ac9cc0f4129a868b58d929a1cd72f474fd27f88a7673d5f921",
+        "checks": {
+          "pc12": 0.4860539126826565
+        }
+      },
+      "factor_geometry": {
+        "actor": "representation",
+        "status": "completed",
+        "reason": "verified full L,D,S design",
+        "sha256": "745ebc3b3adeb1aae07fff1a36c9eb2987ad048c9d54ddd2a9e275f00698819c",
+        "checks": {
+          "L_rank": 2,
+          "D_rank": 0,
+          "S_rank": 0
+        }
+      },
+      "connectivity": {
+        "actor": "representation",
+        "status": "completed",
+        "reason": "recurrent current derivative at reference delay, separately per condition",
+        "sha256": "2caae9eaaec1ebd7349f35a9e5a711e8dbdb70d2f0f0ea95de35e657aad39e82",
+        "checks": {
+          "quantity": "current derivative dI/dx at delay 40"
+        }
+      },
+      "vector_field": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "executable state equation and two coordinates",
+        "sha256": "c2f1f3b9035a51f12c3fb09e883ba66e5defa75aab3b6b2fe5b786dfbe0f9a85",
+        "checks": {
+          "grid_rhs_checks": 1323,
+          "scalar_checks": 15,
+          "offplane": [
+            0.9998771004784196,
+            0.9996839354349121,
+            0.999619546184406
+          ]
+        }
+      },
+      "fixed_points": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "equation at fixed input",
+        "sha256": "abbd1dce076fedb6864b57246c95991ec0572d9c8a0feaf18e4fe2d9f545b4b5",
+        "checks": {
+          "reached": 1,
+          "projected_sites": 1
+        }
+      },
+      "linearization": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "fixed or slow candidates",
+        "sha256": "6c930503ee3877573d80176bbffbe2c5e5f502827ff9ab01fa3c0ca2fbadd1cc",
+        "checks": {
+          "max_fd": 3.9517503873406245e-13
+        }
+      },
+      "perturbation": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "stable equilibrium and admissible displacements",
+        "sha256": "d9cc4f97a880b20794fc5f9966efc33f0fa6693df904fab1f2eeba75a556a04e",
+        "checks": {
+          "returns": 4,
+          "trials": 4
+        }
+      },
+      "cue_response": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "observed input switch",
+        "sha256": "48c6b5cdce54cdf32d8fe1cbf4af262372b1ee2ac7a7d65cd8bf8f28af091b17",
+        "checks": {
+          "cue_fd": 2.5337000316756514e-08
+        }
+      }
+    },
+    "B43002": {
+      "replay": {
+        "actor": "dynamics",
+        "status": "completed",
+        "reason": "known frozen forward model and stimulus schedule",
+        "sha256": "785d31192af847f01c9789a0b2aba1cd5ce6046dee8df483424b623ac463146c",
+        "checks": {
+          "successes": [
+            24,
+            0,
+            0
+          ]
+        }
+      },
+      "trajectory_pca": {
+        "actor": "representation",
+        "status": "completed",
+        "reason": "repeated states on a common time axis",
+        "sha256": "7fa587e66add55918e981e5f7355856e1f6525847cd4fc92e7ce585de9a2cd62",
+        "checks": {
+          "pc12": 0.43669351420757685
+        }
+      },
+      "condition_geometry": {
+        "actor": "representation",
+        "status": "completed",
+        "reason": "aligned condition identities",
+        "sha256": "4f1a7c7faa98a5ff180d66a594270ae8fb58d48dcb817092ea984a999dc05761",
+        "checks": {
+          "pc12": 0.5596480941524652
+        }
+      },
+      "factor_geometry": {
+        "actor": "representation",
+        "status": "completed",
+        "reason": "verified full L,D,S design",
+        "sha256": "5822a59306447e78a1bcf469f1a921157deff24899dde223f33ea8e639813553",
+        "checks": {
+          "L_rank": 2,
+          "D_rank": 0,
+          "S_rank": 0
+        }
+      },
+      "connectivity": {
+        "actor": "representation",
+        "status": "completed",
+        "reason": "recurrent current derivative at reference delay, separately per condition",
+        "sha256": "feec8caec63bb0da732ba5568c1db36bd7192f09457ab75f9a2352eaf47d5e6d",
+        "checks": {
+          "quantity": "current derivative dI/dx at delay 40"
+        }
+      },
+      "vector_field": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "executable state equation and two coordinates",
+        "sha256": "d907302541aed846ca7959b023bb2747fdec793ae2f7f3df73ee340c1d9a4367",
+        "checks": {
+          "grid_rhs_checks": 1323,
+          "scalar_checks": 15,
+          "offplane": [
+            0.9999233871238151,
+            0.9992864871840047,
+            0.9989043520116053
+          ]
+        }
+      },
+      "fixed_points": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "equation at fixed input",
+        "sha256": "b30409b115f997665a1f40c99cadc9a26d31db1c7de928531f1e82abfc0815e3",
+        "checks": {
+          "reached": 1,
+          "projected_sites": 1
+        }
+      },
+      "linearization": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "fixed or slow candidates",
+        "sha256": "4ef01f221e7b78e938a5066ac76f0f1a4167e5c063a5991e1a6b5a5fde9b901e",
+        "checks": {
+          "max_fd": 5.2981942498236316e-11
+        }
+      },
+      "perturbation": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "stable equilibrium and admissible displacements",
+        "sha256": "e5342249a718f0047fdbfb10485b188a308b75526f622dc12d11d35454494b7d",
+        "checks": {
+          "returns": 4,
+          "trials": 8
+        }
+      },
+      "cue_response": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "observed input switch",
+        "sha256": "062d99feb15f71a4efd616fc34877f5c464f57072ca65c5683342c4c3535cc9f",
+        "checks": {
+          "cue_fd": 1.1143659230666124e-09
+        }
+      }
+    },
+    "B43003": {
+      "replay": {
+        "actor": "dynamics",
+        "status": "completed",
+        "reason": "known frozen forward model and stimulus schedule",
+        "sha256": "810991ed3f2fcfa973dbebba2dab89f17e7c617bcba75ccd013e2621d0bfca17",
+        "checks": {
+          "successes": [
+            24,
+            0,
+            0
+          ]
+        }
+      },
+      "trajectory_pca": {
+        "actor": "representation",
+        "status": "completed",
+        "reason": "repeated states on a common time axis",
+        "sha256": "4554e38665cb64a57157184ef0dfd506a6b28382b342811319f3f141692d663c",
+        "checks": {
+          "pc12": 0.549720113166851
+        }
+      },
+      "condition_geometry": {
+        "actor": "representation",
+        "status": "completed",
+        "reason": "aligned condition identities",
+        "sha256": "e2cf9b1ad876a7832d5006abe0e16f0051c403ff596a92527c6b4cc6cc8669cd",
+        "checks": {
+          "pc12": 0.49761931047284763
+        }
+      },
+      "factor_geometry": {
+        "actor": "representation",
+        "status": "completed",
+        "reason": "verified full L,D,S design",
+        "sha256": "e54394b4ac8d07c3ec18147d99a1c74a41c3da6ea1f521cf0e0f5ef098ccd817",
+        "checks": {
+          "L_rank": 2,
+          "D_rank": 0,
+          "S_rank": 0
+        }
+      },
+      "connectivity": {
+        "actor": "representation",
+        "status": "completed",
+        "reason": "recurrent current derivative at reference delay, separately per condition",
+        "sha256": "463afe607164f0531287264617f82dedb86593bbd27577f28eb76a26e62937b4",
+        "checks": {
+          "quantity": "current derivative dI/dx at delay 40"
+        }
+      },
+      "vector_field": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "executable state equation and two coordinates",
+        "sha256": "c30944733999401140d2a5b4911088bd99390a19b782164712fbb72e8fe2ea93",
+        "checks": {
+          "grid_rhs_checks": 1323,
+          "scalar_checks": 15,
+          "offplane": [
+            0.9997951981481039,
+            0.9997046293925317,
+            0.9993754255366354
+          ]
+        }
+      },
+      "fixed_points": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "equation at fixed input",
+        "sha256": "d445ea8bbd56e4b475b93e7f464bacf78a6f7318c7c46116caeaf74180759809",
+        "checks": {
+          "reached": 1,
+          "projected_sites": 1
+        }
+      },
+      "linearization": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "fixed or slow candidates",
+        "sha256": "7f727dcb1da9ebd1b09d79991df96781d4b498e7f2c378491051d0c203bb7996",
+        "checks": {
+          "max_fd": 2.1409963502220634e-12
+        }
+      },
+      "perturbation": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "stable equilibrium and admissible displacements",
+        "sha256": "edf42e570229bd89d6489e9d5b0cbff8186143594e8d73c65a928d3aa14e9960",
+        "checks": {
+          "returns": 4,
+          "trials": 4
+        }
+      },
+      "cue_response": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "observed input switch",
+        "sha256": "88f5cfa7f861a8da139c9f559773efe05e4acebcf82bd92e6c1225a46f663409",
+        "checks": {
+          "cue_fd": 1.6514529322085722e-09
+        }
+      }
+    },
+    "C43001": {
+      "replay": {
+        "actor": "dynamics",
+        "status": "completed",
+        "reason": "known frozen forward model and stimulus schedule",
+        "sha256": "cb85bb3b6c13bea33cfe1c9eb519a7d8ac7e738824b6b83b4cc1f68261888345",
+        "checks": {
+          "successes": [
+            24,
+            24,
+            24
+          ]
+        }
+      },
+      "trajectory_pca": {
+        "actor": "representation",
+        "status": "completed",
+        "reason": "repeated states on a common time axis",
+        "sha256": "400b90b92dd825c368f767b127daf5cad480b513cdfd0a24c851d206cdc61d4b",
+        "checks": {
+          "pc12": 0.5354048932839137
+        }
+      },
+      "condition_geometry": {
+        "actor": "representation",
+        "status": "completed",
+        "reason": "aligned condition identities",
+        "sha256": "3f7e2ae1be3489f23b5714e4a836a12a74e52573c1880847007e8a484b737ee6",
+        "checks": {
+          "pc12": 0.5354048942087111
+        }
+      },
+      "factor_geometry": {
+        "actor": "representation",
+        "status": "completed",
+        "reason": "verified full L,D,S design",
+        "sha256": "cfe8501ba08316f3e27dd17b3af579543f3bb4b7839505fa57836862bab4c6df",
+        "checks": {
+          "L_rank": 2,
+          "D_rank": 1,
+          "S_rank": 1
+        }
+      },
+      "connectivity": {
+        "actor": "representation",
+        "status": "completed",
+        "reason": "recurrent current derivative at reference delay, separately per condition",
+        "sha256": "0704f1a9d28d6a6732cdf795fb6efead2f8ba8fcdcfc34c39851f6c33b7d0f74",
+        "checks": {
+          "quantity": "current derivative dI/dx at delay 40"
+        }
+      },
+      "vector_field": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "executable state equation and two coordinates",
+        "sha256": "b3342b7e70e2f9c198c2d295fea88bc5fde907708084f06eed2cbbfb8365d75c",
+        "checks": {
+          "grid_rhs_checks": 1323,
+          "scalar_checks": 15,
+          "offplane": [
+            1.0041806495396089e-08,
+            0.8961212679036087,
+            0.8709960526119387
+          ]
+        }
+      },
+      "fixed_points": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "equation at fixed input",
+        "sha256": "85d1ecd3d480e553370e1ec27265a20454851bd016c7d880b5069235cfc67676",
+        "checks": {
+          "reached": 24,
+          "projected_sites": 6
+        }
+      },
+      "linearization": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "fixed or slow candidates",
+        "sha256": "8e3805452b9da85bf7911d98344f40f9d81305a794a883ea24827d61920ce9fa",
+        "checks": {
+          "max_fd": 1.530181754063613e-11
+        }
+      },
+      "perturbation": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "stable equilibrium and admissible displacements",
+        "sha256": "42c337271d577ac7e4c567f28768bff34851df37a9614d83bbfc44f7a3cad158",
+        "checks": {
+          "returns": 100,
+          "trials": 100
+        }
+      },
+      "cue_response": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "observed input switch",
+        "sha256": "f4e5e92091cdc653a31ea454ad291fa8b36d246f8eb86d90e56cc2754c3f7d82",
+        "checks": {
+          "cue_fd": 1.0715727573084555e-10
+        }
+      }
+    },
+    "C43002": {
+      "replay": {
+        "actor": "dynamics",
+        "status": "completed",
+        "reason": "known frozen forward model and stimulus schedule",
+        "sha256": "6e92f80d8d798e3733e094ac1f735f5e00b0a76873653beb2b3e26417a23a686",
+        "checks": {
+          "successes": [
+            24,
+            24,
+            24
+          ]
+        }
+      },
+      "trajectory_pca": {
+        "actor": "representation",
+        "status": "completed",
+        "reason": "repeated states on a common time axis",
+        "sha256": "6a2a3e3208609915837335862f63c193367ef0fd82ef29e43984db436b2a988f",
+        "checks": {
+          "pc12": 0.5348137428615088
+        }
+      },
+      "condition_geometry": {
+        "actor": "representation",
+        "status": "completed",
+        "reason": "aligned condition identities",
+        "sha256": "ed541c7f3a11af296e8039eab436c373851678633a554edce77dcb4a3e3b416d",
+        "checks": {
+          "pc12": 0.5348137437809853
+        }
+      },
+      "factor_geometry": {
+        "actor": "representation",
+        "status": "completed",
+        "reason": "verified full L,D,S design",
+        "sha256": "582dab783da2066e8bbe534de05a24caa1c81539638e28f132464d13768d24ab",
+        "checks": {
+          "L_rank": 2,
+          "D_rank": 1,
+          "S_rank": 1
+        }
+      },
+      "connectivity": {
+        "actor": "representation",
+        "status": "completed",
+        "reason": "recurrent current derivative at reference delay, separately per condition",
+        "sha256": "d4374f62254fcc38046f8590a88bce29031a9d405ef431514a20aa2b531507d0",
+        "checks": {
+          "quantity": "current derivative dI/dx at delay 40"
+        }
+      },
+      "vector_field": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "executable state equation and two coordinates",
+        "sha256": "2f54819624bde4241d05f85e968fee569641dafd569069388aa2050db4e10e96",
+        "checks": {
+          "grid_rhs_checks": 1323,
+          "scalar_checks": 15,
+          "offplane": [
+            1.6891635583528114e-08,
+            0.9127066549435904,
+            0.8984233448506479
+          ]
+        }
+      },
+      "fixed_points": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "equation at fixed input",
+        "sha256": "f5d48121e06535f4e0c04c98713fc1faf4599c46de6fafbb026c517108ec7c7a",
+        "checks": {
+          "reached": 24,
+          "projected_sites": 6
+        }
+      },
+      "linearization": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "fixed or slow candidates",
+        "sha256": "5b6fe51daebc4f091e1b4591ce1ebe01215a8a5be5b769566e9f625803379537",
+        "checks": {
+          "max_fd": 3.161232868505622e-11
+        }
+      },
+      "perturbation": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "stable equilibrium and admissible displacements",
+        "sha256": "233c15420b011e93c3af779439c931300e30e28fca513d23596da622c0e5e9cb",
+        "checks": {
+          "returns": 100,
+          "trials": 100
+        }
+      },
+      "cue_response": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "observed input switch",
+        "sha256": "e98e2488206ea696b1483fa18f8678491f46eed515d7e00f4ccb0a4c21294d78",
+        "checks": {
+          "cue_fd": 3.056305962075888e-10
+        }
+      }
+    },
+    "C43003": {
+      "replay": {
+        "actor": "dynamics",
+        "status": "completed",
+        "reason": "known frozen forward model and stimulus schedule",
+        "sha256": "e0481555261184c11d14a4ee84264e2e617e2bf92e9d3f864eaea124a04ef5cf",
+        "checks": {
+          "successes": [
+            24,
+            24,
+            24
+          ]
+        }
+      },
+      "trajectory_pca": {
+        "actor": "representation",
+        "status": "completed",
+        "reason": "repeated states on a common time axis",
+        "sha256": "d1338b3239ed6ef56957803e103bd7cc3340143e669fce59d9a9c43f450d5803",
+        "checks": {
+          "pc12": 0.5359300310814564
+        }
+      },
+      "condition_geometry": {
+        "actor": "representation",
+        "status": "completed",
+        "reason": "aligned condition identities",
+        "sha256": "4a549cd2341b7eb8e979a14f01938a57d39cae194c96f921eb7b379c0052a707",
+        "checks": {
+          "pc12": 0.5359300369569159
+        }
+      },
+      "factor_geometry": {
+        "actor": "representation",
+        "status": "completed",
+        "reason": "verified full L,D,S design",
+        "sha256": "2a5c5cac51f212b349b374b2f96bf07251896e636f60dff545f7905fc038b595",
+        "checks": {
+          "L_rank": 2,
+          "D_rank": 1,
+          "S_rank": 1
+        }
+      },
+      "connectivity": {
+        "actor": "representation",
+        "status": "completed",
+        "reason": "recurrent current derivative at reference delay, separately per condition",
+        "sha256": "adaa711dc75f17662e918a8dd12b121083c2ee92bdbd2477b6474fcd67ae07f0",
+        "checks": {
+          "quantity": "current derivative dI/dx at delay 40"
+        }
+      },
+      "vector_field": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "executable state equation and two coordinates",
+        "sha256": "6aad1e8d546473296189bbfd2ac20e81973db3bf543b14c1db2be11204afb83a",
+        "checks": {
+          "grid_rhs_checks": 1323,
+          "scalar_checks": 15,
+          "offplane": [
+            2.934914993440694e-08,
+            0.9209312840334993,
+            0.8967296629071142
+          ]
+        }
+      },
+      "fixed_points": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "equation at fixed input",
+        "sha256": "9b8d8b6fc722d7b439824897dd82f4eaa30d865a0fc48be381cefc5280433756",
+        "checks": {
+          "reached": 24,
+          "projected_sites": 6
+        }
+      },
+      "linearization": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "fixed or slow candidates",
+        "sha256": "6070eab5dc52dde9bbc445df99b9a42ab4879351e40975a0ce24229506d9f658",
+        "checks": {
+          "max_fd": 2.6475852369731938e-11
+        }
+      },
+      "perturbation": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "stable equilibrium and admissible displacements",
+        "sha256": "4b8eebd3d929dffa90550087de0e23aacec96319e888f79f68e227baca698eb8",
+        "checks": {
+          "returns": 100,
+          "trials": 100
+        }
+      },
+      "cue_response": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "observed input switch",
+        "sha256": "ad035886bda530daa0a1c9b09bb1dcc9dad771b0ddfadbbec22aa9f7851e9491",
+        "checks": {
+          "cue_fd": 3.542979869205435e-10
+        }
+      }
+    },
+    "D43001": {
+      "replay": {
+        "actor": "dynamics",
+        "status": "completed",
+        "reason": "known frozen forward model and stimulus schedule",
+        "sha256": "ad6e0da1de7224db5cbf1b24aa6cedce57484dc8daccd7c613103b6d078ce953",
+        "checks": {
+          "successes": [
+            24,
+            24,
+            24
+          ]
+        }
+      },
+      "trajectory_pca": {
+        "actor": "representation",
+        "status": "completed",
+        "reason": "repeated states on a common time axis",
+        "sha256": "a077717ccdd3532d1a03fd4f22de63a4d3887a4971aef3ab7fd78a806ee27b19",
+        "checks": {
+          "pc12": 0.532686324631563
+        }
+      },
+      "condition_geometry": {
+        "actor": "representation",
+        "status": "completed",
+        "reason": "aligned condition identities",
+        "sha256": "740dedc3dceda52b59298e0357e1ba9dd00066cae970b09e84c1c454eb3eff0f",
+        "checks": {
+          "pc12": 0.5326863246636111
+        }
+      },
+      "factor_geometry": {
+        "actor": "representation",
+        "status": "completed",
+        "reason": "verified full L,D,S design",
+        "sha256": "d1978eadd2d605c8b532406dbdb86f9a67a3681261c4babbb27b9aa8b2a8c7ba",
+        "checks": {
+          "L_rank": 2,
+          "D_rank": 1,
+          "S_rank": 1
+        }
+      },
+      "connectivity": {
+        "actor": "representation",
+        "status": "completed",
+        "reason": "recurrent current derivative at reference delay, separately per condition",
+        "sha256": "10a3c532066eb95199f71c78f875852828f86127e0847bc057a01e7968280364",
+        "checks": {
+          "quantity": "current derivative dI/dx at delay 40"
+        }
+      },
+      "vector_field": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "executable state equation and two coordinates",
+        "sha256": "78f951cdce01bf55240c9efeaa80ffe0e21a848394917a4d91a44c2ae66512dd",
+        "checks": {
+          "grid_rhs_checks": 1323,
+          "scalar_checks": 15,
+          "offplane": [
+            2.381678989653302e-08,
+            0.9425066216668884,
+            0.9250432349588447
+          ]
+        }
+      },
+      "fixed_points": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "equation at fixed input",
+        "sha256": "b6811a94181c96d28aa4f26cdebb7463976ed9303921c5c46ee94d62b1189c21",
+        "checks": {
+          "reached": 24,
+          "projected_sites": 6
+        }
+      },
+      "linearization": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "fixed or slow candidates",
+        "sha256": "25cfa24aee405c360d0f8d6165fcae4df2f1d28116cf8d4a6863fd5afd3ceb65",
+        "checks": {
+          "max_fd": 3.091950883540151e-11
+        }
+      },
+      "perturbation": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "stable equilibrium and admissible displacements",
+        "sha256": "6f51bd58b21966365f2f75d85d1e6830d196971cf2e607bba50fd32b5b684966",
+        "checks": {
+          "returns": 100,
+          "trials": 100
+        }
+      },
+      "cue_response": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "observed input switch",
+        "sha256": "6794acc4705ea72fe0be64507eb90916eb90c5f21fa59b55d83c61c78de453c2",
+        "checks": {
+          "cue_fd": 7.165212396043107e-11
+        }
+      }
+    },
+    "D43002": {
+      "replay": {
+        "actor": "dynamics",
+        "status": "completed",
+        "reason": "known frozen forward model and stimulus schedule",
+        "sha256": "fdc64205ddd6c6dca9ede817a2c4405ea5e98fc10b01289dc2998fe61dfa7b5a",
+        "checks": {
+          "successes": [
+            24,
+            24,
+            24
+          ]
+        }
+      },
+      "trajectory_pca": {
+        "actor": "representation",
+        "status": "completed",
+        "reason": "repeated states on a common time axis",
+        "sha256": "e2790ea76ed743d10084feee3f2a8c3dd70aad0094460eb18ff3c61841d08af4",
+        "checks": {
+          "pc12": 0.5291584276847039
+        }
+      },
+      "condition_geometry": {
+        "actor": "representation",
+        "status": "completed",
+        "reason": "aligned condition identities",
+        "sha256": "462ecaaa70951790c022095edb9c394cef06f1f582966a9cb7950435ff4ac22f",
+        "checks": {
+          "pc12": 0.529158427744583
+        }
+      },
+      "factor_geometry": {
+        "actor": "representation",
+        "status": "completed",
+        "reason": "verified full L,D,S design",
+        "sha256": "447e8a118d11f57960b93f296c31dde306d78dbb99901b4334b32503879bc7d5",
+        "checks": {
+          "L_rank": 2,
+          "D_rank": 1,
+          "S_rank": 1
+        }
+      },
+      "connectivity": {
+        "actor": "representation",
+        "status": "completed",
+        "reason": "recurrent current derivative at reference delay, separately per condition",
+        "sha256": "3d91c6654e29f998e77deb25b436cf19908b58390cd7ae891723422cc8e92843",
+        "checks": {
+          "quantity": "current derivative dI/dx at delay 40"
+        }
+      },
+      "vector_field": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "executable state equation and two coordinates",
+        "sha256": "f778913304aa5b79650728259db512b9c48c6d1c3add7bf719d9d645c20064f8",
+        "checks": {
+          "grid_rhs_checks": 1323,
+          "scalar_checks": 15,
+          "offplane": [
+            4.879961263969739e-08,
+            0.9544755408457767,
+            0.9210786726849427
+          ]
+        }
+      },
+      "fixed_points": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "equation at fixed input",
+        "sha256": "91188df820211ebae4c34e6ea01f785792814a519a2fcfc5180ef35ef23aa074",
+        "checks": {
+          "reached": 24,
+          "projected_sites": 6
+        }
+      },
+      "linearization": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "fixed or slow candidates",
+        "sha256": "61a07fc90dc421e7c9a72b520af200258b8e39705a98a9e0c9abaa76ea08f901",
+        "checks": {
+          "max_fd": 3.547466986222175e-11
+        }
+      },
+      "perturbation": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "stable equilibrium and admissible displacements",
+        "sha256": "4ae9854ca7a48ae9f55c44b4f469a892919dfb35ef515a25fbb729a76cbc03eb",
+        "checks": {
+          "returns": 100,
+          "trials": 100
+        }
+      },
+      "cue_response": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "observed input switch",
+        "sha256": "254be3391f2e5518036a028f7f566041b409c158b74245f2ab27160dca93c264",
+        "checks": {
+          "cue_fd": 7.955511030547479e-11
+        }
+      }
+    },
+    "D43003": {
+      "replay": {
+        "actor": "dynamics",
+        "status": "completed",
+        "reason": "known frozen forward model and stimulus schedule",
+        "sha256": "877de2af55d221df3979428e729a6dca8bfb074224905a546cfc492dccf9a9ea",
+        "checks": {
+          "successes": [
+            24,
+            24,
+            24
+          ]
+        }
+      },
+      "trajectory_pca": {
+        "actor": "representation",
+        "status": "completed",
+        "reason": "repeated states on a common time axis",
+        "sha256": "98db963b3d786c53ae25b3ab36bebbb7a475e3d0a870cc97273f0c4da9ff9ebd",
+        "checks": {
+          "pc12": 0.532049685344689
+        }
+      },
+      "condition_geometry": {
+        "actor": "representation",
+        "status": "completed",
+        "reason": "aligned condition identities",
+        "sha256": "eb10d600cf8a7330123457fcab860d5852a5dd042ee8562d4a6d25cd0056181a",
+        "checks": {
+          "pc12": 0.5320496855768917
+        }
+      },
+      "factor_geometry": {
+        "actor": "representation",
+        "status": "completed",
+        "reason": "verified full L,D,S design",
+        "sha256": "4709bbc6505dc1011a427b10bfde36bbadec81fdead419246a752fed5ea4fad2",
+        "checks": {
+          "L_rank": 2,
+          "D_rank": 1,
+          "S_rank": 1
+        }
+      },
+      "connectivity": {
+        "actor": "representation",
+        "status": "completed",
+        "reason": "recurrent current derivative at reference delay, separately per condition",
+        "sha256": "49358e56f078819efcb1b624c689c3b0994f63dd9645ced8dcf4659d9531b6b8",
+        "checks": {
+          "quantity": "current derivative dI/dx at delay 40"
+        }
+      },
+      "vector_field": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "executable state equation and two coordinates",
+        "sha256": "9609e526cd9639d3ecf41a799ed1cb1454a8941fd300912cce102f38dea3e241",
+        "checks": {
+          "grid_rhs_checks": 1323,
+          "scalar_checks": 15,
+          "offplane": [
+            7.155116953650922e-08,
+            0.9571712456814367,
+            0.9365922065383333
+          ]
+        }
+      },
+      "fixed_points": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "equation at fixed input",
+        "sha256": "6a11417951ec86098189105942ee918d526a6ff69b3a26c0642472b92bd648d1",
+        "checks": {
+          "reached": 24,
+          "projected_sites": 6
+        }
+      },
+      "linearization": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "fixed or slow candidates",
+        "sha256": "05fabc648694281e2b3118e54deb4bc4e2391e7d989d3adfc5571aa7521447cf",
+        "checks": {
+          "max_fd": 2.5624227698416032e-11
+        }
+      },
+      "perturbation": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "stable equilibrium and admissible displacements",
+        "sha256": "4ea3f1412878c23a9d9e51c820187d8c004ce57fe93d2b7e3cefb6bf3c906036",
+        "checks": {
+          "returns": 100,
+          "trials": 100
+        }
+      },
+      "cue_response": {
+        "actor": "intervention",
+        "status": "completed",
+        "reason": "observed input switch",
+        "sha256": "4b9a4b82326539f431690ff8579328fe2c89e4b96e955b89df6d746dd53f096f",
+        "checks": {
+          "cue_fd": 1.5868764919809174e-10
+        }
+      }
+    }
+  }
+}

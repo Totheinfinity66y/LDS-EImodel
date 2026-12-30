@@ -1,3 +1,16 @@
+## 0.4 · 自动分析及条件向量场
+
+在 Python 中使用 `from lds_tools.api import analyze_dynamics, vector_field`。同名工具已注册到 CLI 和 FastMCP。
+
+| 入口 | 参数 | 输出 |
+| --- | --- | --- |
+| `analyze_dynamics` | `checkpoint` 为根目录内相对 NPZ 路径，`question` 默认为“自动分析”，`seed` 默认为 17 | 运行目录、总体状态和按方法统计的审查数 |
+| `vector_field` | `checkpoint` | 只执行所需回放和固定背景下的条件场，记录原坐标、锚点、外部驱动、全维变化量与面外比例 |
+
+每次在 `LDS_ROOT/runs/lds-tools/<id>` 下新建目录。`LDS_ROOT` 默认是当前工作目录。NeuroLab 使用调用方指定的新目录。解压总量限 512 MiB，禁用 pickle。详见[数据条件、判据与复现](AUTOMATION.md)。
+
+`plan.json` 记录决策理由，`audit.json` 给出每个模型的逐项数值核验，`report.json` 给出文件校验值。主证据为各模型目录的 NPZ。图件在 `figures/` 下，兼容别名 `plot.*` 仅展示第一个模型。多模型任务以 `report.html`、`models.csv` 和 `groups.json` 为准。
+
 ## 0.3 · paper_panels
 
 FastMCP、CLI、Python 共用 `paper_panels(checkpoint, protocol="weights3", repeats=100, seed=42)`。每张图单独输出 PNG、PDF、SVG。plot.* 是 Fig2C_VAF 或 LDS_1C 的兼容别名。report.json 记录输入校验值、参数和文件清单。

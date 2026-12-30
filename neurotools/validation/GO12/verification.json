@@ -1,0 +1,13 @@
+{
+  "status": "ok",
+  "question": "为什么有些网络长时间等待后还能按提示复述，而另一些会失败？",
+  "models": 12,
+  "methods_per_model": 10,
+  "verified": 120,
+  "trajectory_pca": 12,
+  "sections": 36,
+  "grid_samples": 15876,
+  "bus_events": 19,
+  "plan_sha256": "6349af080aed8024ff7bfe10e067b62f4e864f68797e162db66ff2ed92e674de",
+  "models_csv_sha256": "650572b70203222497d3c466d7ef69f5f738239c559bf50bb4418ac44ee002e9"
+}

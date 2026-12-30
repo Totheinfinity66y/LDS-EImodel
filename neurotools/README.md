@@ -4,6 +4,20 @@
 
 [论文与复现记录](REPRODUCTION.md) · [接口与数组约定](API.md) · [具体数值](figures/metrics.json) · [上游版本](examples/sources.json) · [绘图计划](PLAN.md)
 
+## 0.4 版 · 从研究问题开始
+
+分析等待期、记忆、GO 提示和网络动力学时，将原问题交给 **`analyze_dynamics`**。程序先识别数据和可用方程，再决定需要执行的分析。独立审查会检查漏项、数值和图件。原有 12 个工具继续可用，另增加单独的 `vector_field`。调用单项工具只会运行该项。
+
+[快速使用和适用范围](AUTOMATION.md) · [运行前计划](validation/GO12/plan.json) · [逐模型复核](validation/GO12/audit.json) · [12 个冻结模型结果](validation/GO12/models.csv)
+
+在已安装 Neurotools 且数据位于工作目录时，最短调用如下。
+
+```bash
+lds-analyze analyze_dynamics students.npz
+```
+
+与 NeuroLab 连接时，直接向原有 `neuro ask` 入口提交问题和归档即可。下文中的旧版命令仍适用于单项研究。
+
 ## 0.3 版
 
 新增第 12 个工具 [paper_panels](API.md)，输出 Xie Fig. 2 与 Bondanelli Fig. 1 的独立面板。另附六篇论文的[离线脚本和证据边界](PANELS.md)。公开目录只含代码与说明，本轮原图与网络输出保留在本地。
